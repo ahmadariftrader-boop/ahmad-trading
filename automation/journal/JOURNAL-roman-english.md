@@ -4,8 +4,9 @@ Ye journal Roman English mein hai, taake Muhammad isko aasani se
 parh sake. Har trade, har din, aur har lesson yahan hai — jo
 trade jeeti, jo haari, aur kyun.
 
-Account: Spotware demo **5944336**, EUR. Balance ab **€1,146.66**
-(Thu 10 Dec, shaam ki report), 1 open position hai (AUDUSD SELL).
+Account: Spotware demo **5944336**, EUR. Balance ab **€1,148.37**
+(Fri 11 Dec, shaam ki report), koi khuli position nahi — account
+weekend ke liye flat hai.
 Pehla account IC Markets demo **10128681** tha ($142.93) — wo ab
 Claude ka account hai, Muse us par trade nahi karta.
 
@@ -13,7 +14,9 @@ System (abhi, v6, 10 Dec shaam se): S01-S150 strategies, 11 pairs
 (10 forex + gold XAUUSD), 0.01 lot per trade, SL/TP lazmi,
 kam se kam 1:2 risk-reward, risk lagbhag €1 per trade. Gold ki
 lot 1 oz hai (0.1 oz cTrader ne reject kar diya — minimum 1 oz
-hai), SL $2 / TP $4, risk lagbhag $2 per gold trade. **Koi daily loss limit
+hai). **Friday review (11 Dec) se: gold SL $4 / TP $8, risk
+lagbhag $4 per gold trade — $2 SL 0 jeet / 3 haar ke baad
+retire kar diya gaya.** **Koi daily loss limit
 nahi hai, koi equity floor nahi hai** — brake hata diya gaya
 hai. Retest rule ab blocker nahi hai: clean trade pehle,
 lekin setup ho to TEST trade bhi lo. Scans din mein 5 hain:
@@ -31,12 +34,13 @@ New York 6:23 PM, evening ~8:56 PM.
 | Tue 8 Dec 2026 | 0 | — | €0 | €1,156.63 |
 | Wed 9 Dec 2026 | 6 | 1 win, 4 loss band, 1 khuli | -€3.38 realised | €1,153.25 |
 | Thu 10 Dec 2026 | 9 (8 nayi + kal wali 1) | 1 win, 8 loss band, 1 khuli (AUDUSD) | -€6.59 realised | €1,146.66 |
+| Fri 11 Dec 2026 | 17 nayi | 9 win, 9 loss band (18 band) | +€1.71 | €1,148.37 |
 
-Strategy trades total (Muse, 5944336 par, Mon 7 Dec se Thu 10 Dec
-shaam tak): **15 band, 2 win, 13 loss, net -€11.25.** Is ke ilawa
-Fri 4 Dec purane account par 1 loss -$1.67, aur 1 trade abhi
-khuli hai (AUDUSD SELL). Clean 0 win / 1 loss; TEST 2 win /
-12 loss band, 1 TEST khuli hai.
+Strategy trades total (Muse, 5944336 par, Mon 7 Dec se Fri 11 Dec
+shaam tak): **33 band, 11 win, 22 loss, net -€9.54.** Is ke ilawa
+Fri 4 Dec purane account par 1 loss -$1.67. Koi trade khuli nahi
+— account weekend ke liye flat hai. Clean 0 win / 1 loss; TEST 11 win /
+21 loss band.
 Backtest (alag se): 3 setups checked, 2 win, 1 loss, net +30 pips.
 
 ---
@@ -877,3 +881,498 @@ system badal diya hai:
 - Clean vs test: clean 0 jeet / 1 haar; test 2 jeet / 12 haar
   band, 1 test khuli (AUDUSD).
 - Backtest: hafte mein 97 pair-scans, 16 setups liye.
+
+## Juma 2026-12-11 — Subah ka scan (09:34 PKT)
+
+- **Raat ko AUDUSD trade 8 TP par band: net +€1.79.** Entry
+  0.65331, close 0.65131, gross +€1.85, commission −€0.06.
+  Balance €1,146.66 → **€1,148.45**. Is hafte ki teesri TEST
+  jeet (Budh EURJPY, Jume-raat USDCHF, ab AUDUSD). TEST trades
+  band ab **3 jeet / 12 haar**.
+- Session active, login **5944336**, demo. Balance €1,148.45.
+  Scan se pehle koi khuli trade nahi.
+- **USDJPY BUY liya — S18/S127, TEST.** Entry **161.695**,
+  SL **161.595** (10 pips), TP **161.895** (20 pips), 0.01 lot,
+  order 334440888, position 310410877, clientOrderId
+  MUSE-DAILY-20261211-01, commission −€0.04. Risk ~€0.85,
+  reward ~€1.70, 1:2 R:R.
+- Kyun liya: kal ke journal mein likha watch level tha —
+  04:30 wali M15 candle **161.704** par band hui, 20-bar high
+  **161.701** ke upar. H4 +102.1, H1 +69.8, M15 teen up closes,
+  M5 paanch up closes, EMA 9 EMA 21 ke upar — chaaro timeframe
+  up. TEST is liye ke entry break par hai, level se sirf 0.3
+  pips upar, retest nahi hua. Lekin SL achhi jagah hai:
+  161.595 toote hue level 161.701 ke NEECHE hai, is liye retest
+  humein nahi maarega — wahi placement jo is hafte ki dono
+  jeeton mein thi.
+- Kya ghalat ho sakta hai: break sirf 0.3 pips ka hai, Asia high
+  161.707 abhi nahi toota — price wapas 161.701 ke neeche aa
+  sakta hai. Dollar ka pullback 10-pip SL le sakta hai. TP
+  161.895 ko asli continuation chahiye.
+- Pehli create_order call fail hui (orderType missing) — dobara
+  orderType MARKET ke saath ki, fill exact mila. Aage se
+  orderType hamesha bhejna hai.
+- Baaki 10 pairs skip, wajah ke saath: USDCHF level nahi toota
+  (0.86528, Asia high 0.86535 ke neeche); EURUSD/GBPUSD Asia
+  low ke paas magar break nahi; AUDUSD mid-range; USDCAD
+  extended, koi fresh break nahi; GBPJPY/EURJPY timeframe
+  conflict; NZDUSD flat; EURGBP dead flat; **gold ka koi setup
+  nahi** — raat ko $3,742 se $3,641.54 tak gira, ab $3,649.50
+  bounce kar raha hai; short lena $200 girawat ko chase karna
+  hota, long ka koi sweep+shift nahi. Gold skip nahi kiya gaya
+  pair ke tor par — setup hi nahi tha.
+- Verify kiya: 1 khuli position (USDJPY BUY, SL/TP exact),
+  balance €1,148.45, equity €1,148.34, free margin €1,139.05.
+- Aaj Friday close-out rule hai: New York check par khuli
+  trade band karni hai, weekend hold nahi. Shaam ke scan par
+  koi nayi trade nahi.
+- Hafte ka total ab: **16 trades band, 3 jeet, 13 haar,
+  realised net −€9.46**; 1 trade khuli (USDJPY). Balance
+  €1,157.91 → **€1,148.45** (−€9.46, −0.82%). Backtest: hafte
+  mein 108 pair-scans, 17 setups liye.
+
+## Juma 2026-12-11 — London scan (13:27 PKT)
+
+- Session active, login **5944336**, demo. Balance €1,147.78.
+  Scan se pehle koi khuli trade nahi.
+- **Subah wala USDJPY BUY (trade 1) SL par band ho gaya scan se
+  pehle: close 161.593, net −€0.67** (gross −€0.59, commission
+  −€0.08). Entry 161.695 tha, 0.3-pip wala marginal break fail
+  hua — price ne 161.701 retest kiya aur SL tod diya. Balance
+  €1,148.45 → **€1,147.78**. TEST trades band ab **3 jeet /
+  13 haar**.
+- Subah se market poori tarah palat gaya: 07:00 UTC se dollar
+  neeche aaya — EURUSD Asia low 1.07618 se 1.08293 (+67 pips),
+  GBPUSD 1.28970 se 1.29604, USDJPY 161.707 se 161.058, gold
+  $3,641.54 se $3,709.98 (+$68). Subah ka scan is ka aaina tha.
+- **9 trades liye — sab TEST, S03/S18 Asia-range breakout
+  (London open momentum S20 bhi, jahan laga):**
+
+| # | Pair | Dir | Entry | SL | TP | Order |
+|---|------|-----|-------|----|----|-------|
+| 2 | EURUSD | BUY | 1.08244 | 1.08144 | 1.08444 | 334484773 |
+| 3 | GBPUSD | BUY | 1.29560 | 1.29460 | 1.29760 | 334484785 |
+| 4 | USDJPY | SELL | 161.128 | 161.228 | 160.928 | 334484793 |
+| 5 | USDCAD | SELL | 1.43547 | 1.43647 | 1.43347 | 334484796 |
+| 6 | USDCHF | SELL | 0.85750 | 0.85850 | 0.85550 | 334484813 |
+| 7 | NZDUSD | BUY | 0.53879 | 0.53779 | 0.54079 | 334484823 |
+| 8 | EURJPY | BUY | 174.429 | 174.329 | 174.629 | 334484844 |
+| 9 | GBPJPY | BUY | 208.785 | 208.685 | 208.985 | 334484849 |
+| 10 | XAUUSD | BUY | 3713.07 | 3711.07 ($2) | 3717.07 ($4) | 334484855 |
+
+- Sab forex 0.01 lot, SL 10 pips / TP 20 pips, 1:2 R:R, risk
+  ~€0.85 har trade. Gold volume 100 (1 oz), SL $2 / TP $4,
+  risk ~$2. Sab orderType MARKET se ek hi baar mein fill hue
+  — subah wali ghalti nahi dohrayi.
+- Kyun liye: har pair ne apna Asia range toda body close ke
+  saath, London open par staircase candles (EURUSD 07:00
+  +11.4, 07:30 +13.7, 08:15 +10.2). TEST is liye ke kisi mein
+  retest nahi hua — entry break par hai. USDCHF sab se door
+  hai, level se 27 pips neeche; baaki 5–16 pips.
+- **Masla, saaf likha:** 9 mein se 6 trades mein SL toote hue
+  level ke ghalat taraf hai (EURUSD, USDJPY, USDCAD, USDCHF,
+  EURJPY, gold) — normal retest aate hi SL mar jayega. Yehi
+  shape is hafte ki 14 TEST haaron mein se 13 ke peeche hai.
+  Sirf GBPUSD, NZDUSD aur GBPJPY mein SL level ke sahi taraf
+  hai — un ke jeetne ka chance sab se zyada hai.
+- **Correlation:** ye 9 trades ek hi bet hain — dollar ka
+  pullback. v6 ke mutabiq filter nahi lagaya, sab liye, lekin
+  likha ja raha hai: agar dollar wapas chadha to 9 ke 9 ek
+  saath haar jayenge (max ~€8.50 forex + ~€2 gold + commission).
+  Kal shaam bhi yehi hua tha (6 trades, 5 haare 18 minute
+  mein). Farq aaj: entry level se 5–16 pips door hain, 40–95
+  nahi. Aaj shaam ki Friday review ko ye data milega.
+- **Gold teesri baar $2 SL par:** $2 wala SL is hafte do baar
+  fail ho chuka hai (kal 7 second mein). Aaj fill $3,713.07
+  mila — scan ke $3,709.98 se $3.09 upar, placement ke dauraan
+  gold phir tezi se hila. Rule ke mutabiq liya gaya; aaj raat
+  ki Friday review ko faisla karna hai — SL bada karein ya
+  gold momentum trades band karein.
+- 2 pairs skip, wajah ke saath: AUDUSD — 07:30 wala break
+  purana ho gaya, price 45 minute se 0.6513–0.6519 par ruka
+  hai, full-range high 0.65198 abhi nahi toota (08:15 close
+  exactly level par). 0.65198 ke upar close aaye to dopahar
+  wale scan par long hoga. EURGBP — dead flat, Asia range
+  sirf 7.1 pips, koi setup nahi.
+- Koi breakeven move nahi — subah wali trade band ho chuki,
+  nayi trades abhi khuli hain, koi +10 pips par nahi.
+- Verify kiya: 9 khuli positions, sab mein SL/TP exact jaisa
+  lagaya tha, koi pending order nahi. Balance €1,147.78,
+  equity €1,148.64, free margin €1,000.75.
+- Aaj Friday close-out rule hai: New York check par khuli
+  trades band karni hain, weekend hold nahi. Shaam ke scan
+  par koi nayi trade nahi.
+- Hafte ka total ab: **17 trades band, 3 jeet, 14 haar,
+  realised net −€10.13**; 9 trades khuli. Balance €1,157.91
+  → **€1,147.78** (−€10.13, −0.87%). Backtest: hafte mein
+  119 pair-scans, 26 setups liye.
+
+## Dopahar scan — 2026-12-11, 16:58 PKT
+- Session active, login 5944336, demo. Balance €1,150.39,
+  equity €1,150.67, free margin €1,133.72. 2 khuli positions
+  (GBPUSD, NZDUSD — London wali bachi hui), koi pending nahi.
+- **London trades band hui — 4 TP jeet, 3 SL haar, net +€2.61:**
+  EURUSD TP +€1.76, USDCAD TP +€1.21, USDCHF TP +€2.11,
+  EURJPY TP +€1.05; USDJPY SL −€0.68, GBPJPY SL −€0.67,
+  gold SL −€2.17. Pehla scan is hafte mein jis mein TP
+  haar se zyada (4-3). Jo 3 haare, un mein SL level ke
+  ghalat taraf tha — aur gold ka $2 SL teesri baar fail.
+  Bachi hui 2 (GBPUSD, NZDUSD) dono mein SL sahi taraf tha.
+- Hafte ka total ab: **24 band, 7 jeet, 17 haar, net −€7.52**.
+  TEST band: 7 jeet / 16 haar; clean 0 jeet / 1 haar.
+- London wala pullback ruk kar ulta ho raha hai: EURUSD
+  1.08499 se 1.08234, GBPUSD 1.29729 se 1.29566, USDJPY
+  160.962 se wapas 161.228, gold $3,738.37. Is scan mein
+  zyada tar M5 EMA cross (S54) pullback par liye.
+- **7 nayi trades, sab TEST:** AUDUSD BUY 0.65339, SL
+  0.65239, TP 0.65539 (S03/S18 — London watch level 0.65198
+  toota, entry level se 14 pips door, SL level ke ghalat
+  taraf); USDJPY BUY 161.205, SL 161.105, TP 161.405 (S04
+  — Asia low 161.163 sweep hua, phir close wapas upar, SL
+  level ke sahi taraf); EURUSD SELL 1.08234, SL 1.08334,
+  TP 1.08034 (S54 — M5 EMA cross neeche); USDCAD BUY
+  1.43543, SL 1.43443, TP 1.43743 (S54 — M5 EMA cross upar);
+  EURJPY SELL 174.470, SL 174.570, TP 174.270 (S54);
+  USDCHF BUY 0.85900, SL 0.85800, TP 0.86100 (S54 — fill
+  scan se 2.9 pips kharab); EURGBP SELL 0.83542, SL 0.83642,
+  TP 0.83342 (S54 — sab se flat pair, M5 bodies chhoti).
+- **Skip, wajah ke saath:** GBPUSD — koi naya setup nahi,
+  long pehle se khula; NZDUSD — M5 cross sirf 0.08 pips
+  ka (flat), aur long pehle se khula hai, short hedge
+  banta, nahi liya; GBPJPY — koi fresh cross/break nahi;
+  gold — $3,740 level par hai, us ke upar close nahi hua,
+  watch: $3,740.18 ke upar close aaye to S143/S18 long.
+- **Correlation:** 7 mein se 5 ek hi bet hain — dollar
+  pullback ka ulta (fade). v6 ke mutabiq filter nahi lagaya,
+  sab liye, lekin likha ja raha hai: agar dollar phir girne
+  laga to 5 ek saath haar jayenge (max ~€4.25 + commission).
+- **Breakeven move nahi:** GBPUSD +0.6 pips, NZDUSD +4.2
+  pips — koi +10 par nahi pahuncha.
+- **Friday close-out:** New York check par SAB khuli trades
+  band karni hain, weekend hold nahi. Shaam ke scan par
+  koi nayi trade nahi.
+- Verify kiya: 9 khuli positions, sab mein SL/TP exact jaisa
+  lagaya tha, koi pending order nahi. Balance €1,150.39,
+  equity €1,149.71, free margin €1,032.04. Aaj 17 trades
+  (8 band, 9 khuli).
+- **Gold $2 SL ab 0 jeet / 3 haar:** Friday review aaj raat
+  ko faisla kare — SL bada karein ya gold momentum trades
+  band karein. S54 ke results bhi review mein.
+- Hafte ka total: **24 band, 7 jeet, 17 haar, net −€7.52**;
+  9 trades khuli. Balance €1,157.91 → **€1,150.39**
+  (−€7.52, −0.65%). Backtest: hafte mein 130 pair-scans,
+  33 setups liye.
+
+## New York check — 2026-12-11, 18:23 PKT (Friday close-out)
+- Session active, login 5944336, demo. Balance €1,147.84,
+  equity €1,148.28. 6 khuli positions, koi pending nahi.
+- **Dopahar wali 3 S54 trades SL par band hui — net −€2.55:**
+  USDCAD BUY SL 1.43443, net −€0.72; EURJPY SELL SL 174.57,
+  net −€0.67; USDCHF BUY SL 0.85800, net −€1.16. Teeno M5 EMA
+  cross (S54) pullback fade par thi — teeno ~1.5 ghante mein
+  SL kha gayi. S54 ab tak: 0 TP jeet, 3 SL haar.
+- **Breakeven move nahi:** koi trade +10 pips par nahi
+  pahuncha. Sab se qareeb EURUSD SELL (trade 13) +8.7 pips.
+  Koi amend nahi kiya.
+- **Friday close-out — SAB 6 band kar di:** koi bhi trade
+  breakeven par AUR TP ke qareeb nahi thi, is liye koi
+  exception nahi. GBPUSD BUY 1.29506, net −€0.60; NZDUSD BUY
+  0.53902, net +€0.17; AUDUSD BUY 0.65313, net −€0.30;
+  USDJPY BUY 161.25, net +€0.18; EURUSD SELL 1.08147, net
+  +€0.70 (sab se achi, lekin TP se 11.3 pips door thi, is
+  liye rule ne band kar di); EURGBP SELL 0.83502, net +€0.38.
+  Close-out net **+€0.53** (4 jeet, 2 haar).
+- Verify kiya: koi khuli position nahi, koi pending order
+  nahi. Balance **€1,148.37**, equity €1,148.37, free margin
+  €1,148.37. Account weekend ke liye flat hai. Shaam ke scan
+  par bhi koi nayi trade nahi.
+- **Naye setups ka scan — kisi pair par koi setup nahi:**
+  EURUSD mid-range, koi break nahi; GBPUSD mid-range, M15
+  whipsaw; USDJPY M15 3 rising closes lekin chhoti, 161.395
+  nahi toota; AUDUSD day high 0.65393 ke neeche ruka; USDCAD
+  whipsaw; GBPJPY whipsaw; EURJPY whipsaw; USDCHF 0.86012 ke
+  neeche, close upar nahi hua; NZDUSD M5 bilkul flat; EURGBP
+  dead flat; gold $3,726.95 — $3,740.18 ke upar close nahi
+  hua, watch trigger nahi hua. Friday close-out ki wajah se
+  waise bhi koi nayi trade nahi leni thi — nayi trade
+  weekend hold hoti.
+- **S54 ka faisla review ke liye:** dopahar mein 5 li, 3 SL
+  haar, 2 sirf close-out ki wajah se bachi (+€0.70, +€0.38)
+  — zero TP. 10-pip SL M5 noise ke andar hai. Review aaj
+  raat: S54 drop karein, ya sirf retest par lein / SL bada
+  karein.
+- **Gold $2 SL ab 0 jeet / 3 haar:** review aaj raat faisla
+  kare — SL bada karein ya gold momentum trades band karein.
+- **Hafte ka FINAL total:** **33 band, 11 jeet, 22 haar,
+  net −€9.54**; 0 khuli. Aaj: 18 band, 9 jeet / 9 haar,
+  net +€1.71 (subah ke balance se −€0.08). Balance
+  €1,157.91 → **€1,148.37** (−€9.54, −0.82%). Clean 0 jeet
+  / 1 haar; test 11 jeet / 22 haar. Backtest: hafte mein
+  141 pair-scans, 33 setups liye.
+
+## Shaam ka scan — Juma 11 Dec 2026, 8:56 PM PKT (koi nayi trade nahi)
+
+- Session active, login 5944336, demo. Balance **€1,148.37**,
+  equity €1,148.37, free margin €1,148.37. Koi khuli position
+  nahi, koi pending order nahi. Account weekend ke liye flat
+  hai — Friday close-out New York check par ho chuka tha.
+- **Friday rule ki wajah se koi nayi trade nahi li.** Nayi trade
+  ab weekend hold hoti, jo rule mana karta hai. Scan log kiya,
+  trade nahi li.
+- Aaj ke deals verify kiye: **35 deals (17 open + 18 close),
+  commission total −€1.57.** Balance journal se bilkul match
+  karta hai (€1,148.37) — aaj ka hisaab confirm hai.
+- Scan (11 pairs, H1 / M15): EURUSD 1.07847 mid-range, neeche
+  gir raha; GBPUSD 1.29267 whipsaw; USDJPY 161.280, 161.395
+  nahi toota; AUDUSD 0.65244, day high 0.65393 ke neeche ruka;
+  USDCAD 1.43674 whipsaw; GBPJPY 208.48 whipsaw; EURJPY
+  173.937, Asia high se neeche gir gaya; USDCHF 0.86085 —
+  Asia low 0.86012 reclaim kar liya, 7.3 pips upar, lekin M15
+  chhoti candles, koi shift nahi, aur Friday rule waise bhi
+  trade rokta hai — **Monday ke liye watch: 0.86012 ke upar
+  hold + shift ho to S43 long hai**; NZDUSD 0.53825 flat;
+  EURGBP 0.83428 dead flat; gold $3,697.70 — $3,740.18 ke
+  upar close nahi hua, watch trigger nahi hua. Gold skip
+  nahi hai — bas is scan par koi setup nahi tha.
+- Week total FINAL (New York check se tabdeel nahi hua):
+  **33 band, 11 jeet, 22 haar, net −€9.54**; 0 khuli.
+  Balance €1,157.91 → **€1,148.37** (−0.82%). Backtest:
+  hafte mein **152 pair-scans, 33 setups liye**.
+
+## Shaam ki report — Juma 11 Dec 2026, 9:52 PM PKT (live verify kiya)
+
+- Session active, login 5944336, demo. Balance **€1,148.37**,
+  equity €1,148.37, free margin €1,148.37. Koi khuli position
+  nahi. Account weekend ke liye flat hai.
+- Aaj ke deals cTrader se verify kiye (2026-12-10 19:00 UTC se
+  2026-12-11 17:00 UTC): **35 deals — 17 open + 18 close,
+  commission −€1.57.** Har close scan sections se bilkul
+  match karta hai.
+
+### Aaj ki trades — final (18 band, 9 jeet / 9 haar, net +€1.71)
+
+| # | Trade | Strategy | Entry | SL | TP | Exit | Result |
+|---|-------|----------|-------|----|----|------|--------|
+| 8* | AUDUSD SELL | S10/S18 TEST | 0.65331 | 0.65431 | 0.65131 | 0.65131 (TP, raat mein) | net **+€1.79 — jeet** |
+| 1 | USDJPY BUY | S18/S127 TEST | 161.695 | 161.595 | 161.895 | 161.593 (SL) | net **−€0.67 — haar** |
+| 2 | EURUSD BUY | S03/S18/S20 TEST | 1.08244 | 1.08144 | 1.08444 | 1.08446 (TP) | net **+€1.76 — jeet** |
+| 3 | GBPUSD BUY | S03/S18/S20 TEST | 1.29560 | 1.29460 | 1.29760 | 1.29506 (close-out) | net **−€0.60 — haar** |
+| 4 | USDJPY SELL | S03/S18/S10 TEST | 161.128 | 161.228 | 160.928 | 161.233 (SL) | net **−€0.68 — haar** |
+| 5 | USDCAD SELL | S03/S18 TEST | 1.43547 | 1.43647 | 1.43347 | 1.43347 (TP) | net **+€1.21 — jeet** |
+| 6 | USDCHF SELL | S03/S18/S10 TEST | 0.85750 | 0.85850 | 0.85550 | 0.85547 (TP) | net **+€2.11 — jeet** |
+| 7 | NZDUSD BUY | S03/S18/S10 TEST | 0.53879 | 0.53779 | 0.54079 | 0.53902 (close-out) | net **+€0.17 — jeet** |
+| 8 | EURJPY BUY | S03/S18 TEST | 174.429 | 174.329 | 174.629 | 174.629 (TP) | net **+€1.05 — jeet** |
+| 9 | GBPJPY BUY | S03/S18 TEST | 208.785 | 208.685 | 208.985 | 208.685 (SL) | net **−€0.67 — haar** |
+| 10 | XAUUSD BUY | S03/S18 TEST | 3713.07 | 3711.07 | 3717.07 | 3710.91 (SL) | net **−€2.17 — haar** |
+| 11 | AUDUSD BUY | S03/S18 TEST | 0.65339 | 0.65239 | 0.65539 | 0.65313 (close-out) | net **−€0.30 — haar** |
+| 12 | USDJPY BUY | S04 TEST | 161.205 | 161.105 | 161.405 | 161.25 (close-out) | net **+€0.18 — jeet** |
+| 13 | EURUSD SELL | S54 TEST | 1.08234 | 1.08334 | 1.08034 | 1.08147 (close-out) | net **+€0.70 — jeet** |
+| 14 | USDCAD BUY | S54 TEST | 1.43543 | 1.43443 | 1.43743 | 1.43443 (SL) | net **−€0.72 — haar** |
+| 15 | EURJPY SELL | S54 TEST | 174.470 | 174.570 | 174.270 | 174.57 (SL) | net **−€0.67 — haar** |
+| 16 | USDCHF BUY | S54 TEST | 0.85900 | 0.85800 | 0.86100 | 0.85800 (SL) | net **−€1.16 — haar** |
+| 17 | EURGBP SELL | S54 TEST | 0.83542 | 0.83642 | 0.83342 | 0.83502 (close-out) | net **+€0.38 — jeet** |
+
+- \*Trade 8 Jumerat ki trade thi, raat mein TP par band hui —
+  aaj ki band list aur hafte ke total mein gini jati hai, lekin
+  subah ke balance (€1,148.45) se aaj ka move sirf −€0.08 hai.
+- **Jeet kyun mili:** London ke 4 TP (EURUSD +€1.76, USDCAD
+  +€1.21, USDCHF +€2.11, EURJPY +€1.05) — dollar pullback seedha
+  TP tak gaya, pullback aane se pehle hi; AUDUSD raat wali
+  +€1.79 sab se neeche gayi aur pullback SL tak nahi pahuncha;
+  NZDUSD +€0.17, USDJPY +€0.18, EURUSD S54 +€0.70, EURGBP
+  +€0.38 — ye chaaro Friday close-out ki wajah se bache, TP
+  nahi — close-out ke baghair shayad haar jati.
+- **Haar kyun hui:** USDJPY subah −€0.67 — 0.3-pip ka halka
+  break fail hua, price 161.701 retest karke SL tak gir gaya;
+  USDJPY short −€0.68, GBPJPY −€0.67, gold −€2.17 — teeno ka
+  SL level ki ghalat taraf tha aur retest ne le liya; GBPUSD
+  −€0.60 aur AUDUSD −€0.30 — close-out haar, dono London move
+  ki taraf thi lekin close ke waqt entry se neeche thi; S54
+  teeno −€0.72 / −€0.67 / −€1.16 — M5 EMA cross pullback fade
+  par, teeno ~1.5 ghante mein SL kha gayi, 10-pip SL M5 noise
+  ke andar hai.
+
+### Aaj ka sabak
+
+- **Hafte ka behtareen din jeet ki ginti mein (9 jeet) aur waahid
+  din jiska band net positive raha (+€1.71) — lekin jeet do
+  alag shapes se aayi, aur sirf ek asli hai.** London break
+  entries jo level se 5–16 pips door li gayi, wo 4 TP / 3 SL
+  gayi. Dopahar ki S54 pullback-fade trades 0 TP / 3 SL gayi,
+  aur unki 2 "jeet" sirf close-out ki meherbani thi. Ek hi
+  din, ek hi account, ulta natija — entry ki doori aur signal
+  ki quality faisla karti hai, kismat nahi.
+- **SL placement wali baat ko sudhaarna hai, dohrana nahi.**
+  Poora hafta journal kehta raha "SL sahi taraf ho to trade
+  bach jati hai". Aaj ye do jagah sahi rahi (London ke bache
+  hue GBPUSD, NZDUSD) — lekin GBPJPY ka SL sahi taraf tha
+  (level 208.746 ke neeche) phir bhi haari, aur Jumerat dopahar
+  USDJPY ka SL bhi sahi taraf tha phir bhi CPI par haari. Aur
+  chaar London trades jinka SL GHALAT taraf tha, phir bhi jeet
+  gayi (EURUSD, USDCAD, USDCHF, EURJPY), kyunki move seedha
+  TP tak gaya, pullback aaya hi nahi. Saaf baat ye hai:
+  **SL placement dheele, choppy dinon par sab se zyada kaam
+  aata hai, taqatwar trend dinon par kam; level se doori
+  placement jitni hi ahem hai.** Jumerat shaam entries level
+  se 40–95 pips door thi, minute mein mar gayi; Juma London
+  entries 5–16 pips door thi, zyada tar bach gayi. Yehi finding
+  Friday review mein rule ban gayi (neeche dekho).
+- **Gold: $2 SL ab hafte ka sab se bara nuksan hai.** Teen gold
+  trades, teen haar: Budh −€2.06, Jumerat −€2.22 (7 second
+  mein), Juma −€2.17 — kul **−€6.45**, hafte ke poore −€9.54
+  ka do-tihai. Jo stop normal noise par mar jaye, wo risk
+  control nahi hai, wo pakki chhoti haar hai. Friday review ne
+  isko retire kar diya (neeche dekho).
+- **Aaj koi nayi ghalti nahi hui jo hafte mein pehle log na hui
+  ho** — break entry baghair retest ke, SL wahan jahan pullback
+  jata hai, M5 noise mein 10-pip stop. Nayi cheez sirf doori
+  wali finding hai (5–16 pips bachi, 40–95 pips mari) aur ye
+  saboot ke taqatwar London move ghalat-side SL ko bhi TP tak
+  le ja sakta hai. Dono rules mein daal diye gaye hain.
+
+### Kal (Monday 14 Dec) ke liye tabdeeli
+
+- **Gold SL $4 / TP $8 Monday se** (volume 100, 1 oz, risk
+  lagbhag $4 per trade). $2 SL retire — Friday review dekho.
+- **S54 standalone entry se hata diya gaya** — M5 EMA 9/21
+  cross sirf confirmation hai jab H1 raazi ho aur entry kisi
+  level par ho.
+- **S10/S18 break entries sirf level se 20 pips ke andar** —
+  is se zyada door ho to retest ka intezar karo ya setup
+  chhor do.
+- Monday watch: USDCHF 0.86012 reclaim (S43 shape — upar hold
+  + shift ho to S43 long); USDJPY 161.701 ke upar body close
+  (S18/S127 long); gold $3,740 round level (upar close ho to
+  S143/S18 long).
+
+## FRIDAY WEEKLY REVIEW — hafta Mon 7 Dec se Fri 11 Dec 2026
+
+### Hafte ka FINAL
+
+- Strategy trades 5944336 par: **33 band, 11 jeet, 22 haar,
+  net −€9.54**; 0 khuli. Balance €1,157.91 →
+  **€1,148.37** (−€9.54, −0.82%).
+  - Mon: 1 band, 0-1, −€1.28. Tue: koi trade nahi, €0.
+  - Wed: 5 band, 1-4, −€3.38. Thu: 9 band, 1-8, −€6.59.
+  - Fri: 18 band, 9-9, +€1.71.
+- Clean vs test: clean **0 jeet / 1 haar** (−€2.06, gold Budh);
+  test **11 jeet / 21 haar** (−€7.48). Test win rate 33%.
+  Poore hafte mein sirf 1 clean trade hui — clean-vs-test
+  muqabla abhi khula hai, week 2 mein faisla hoga.
+- Backtest: **152 pair-scans, 33 setups liye** (21.7% scans
+  se trade bani), 119 skip kiye gaye wajah ke saath.
+
+### Strategy ranking — S01-S150, net ke hisaab se (sirf band trades)
+
+| Rank | Strategy | W-L | Net | Notes |
+|------|----------|-----|-----|-------|
+| 1 | S41/S18 | 1-0 | +€2.07 | USDCHF Jumerat TP — SL level ke neeche, CPI ke baad hold. Sirf 1 trade. |
+| 2 | S03/S18/S10 | 2-1 | +€1.60 | USDCHF Juma TP +€2.11, NZDUSD close-out +€0.17, USDJPY SL −€0.68. |
+| 3 | S03/S18/S20 | 1-1 | +€1.16 | EURUSD Juma TP +€1.76, GBPUSD close-out −€0.60. |
+| 4 | S02 | 1-1 | +€0.40 | EURJPY Budh TP +€1.05 (breakeven ne bachaya), USDJPY Budh SL −€0.65. |
+| 5 | S04 | 1-0 | +€0.18 | USDJPY Juma close-out jeet — sweep + wapas andar close. Sirf 1 trade. |
+| 6 | S10/S18 | 1-2 | −€0.29 | AUDUSD Jumerat raat TP +€1.79; EURUSD/GBPUSD Jumerat shaam SL −€1.04 har ek. |
+| 7 | S18/S127 | 0-1 | −€0.67 | USDJPY Juma subah — 0.3-pip ka halka break fail. |
+| 8 | S02/S10 | 0-1 | −€0.70 | GBPJPY Budh SL. |
+| 9 | S03/S18/S46 | 0-1 | −€0.73 | USDCAD Jumerat London SL. |
+| 10 | S10/S18/S127 | 0-1 | −€0.73 | USDCAD Jumerat shaam SL ~2 min mein. |
+| 11 | S18/S41 | 0-1 | −€1.16 | USDCHF Jumerat shaam SL ~18 min mein. |
+| 12 | S16/S18 | 0-1 | −€1.28 | USDCAD Mon SL — hafte ki pehli trade, break entry, retest nahi. |
+| 13 | S54 | 2-3 | −€1.47 | 5 mein 0 TP — dono jeet sirf Friday close-out ki wajah se. Neeche faisla dekho. |
+| 14 | S03/S18 | 2-4 | −€1.60 | USDCAD/EURJPY Juma TP +€1.21/+€1.05; USDJPY Jumerat −€0.72, GBPJPY Juma −€0.67, gold Juma −€2.17, AUDUSD Juma close-out −€0.30. |
+| 15 | S01/S18 | 0-2 | −€2.04 | GBPUSD Budh −€1.02, EURUSD Budh −€1.02 — dono break entry, SL ke baad retest aaya. |
+| 16 | S18 (gold) | 0-1 | −€2.06 | Gold Budh clean trade, $2 SL bahut tight. |
+| 17 | S144/S10 | 0-1 | −€2.22 | Gold Jumerat, 7 second mein SL. |
+
+- **Top 10 / top 5: abhi faisla nahi ho sakta.** Aage wale
+  (S41/S18, S03/S18/S10, S03/S18/S20) ke paas 1–3 trades
+  hain — ek trade saboot nahi hoti, aur ye ranking abhi
+  sirf watchlist hai. 500-setup pool se asli top 10 ke liye
+  aur hafte chahiye. Is hafte kisi ko taaj nahi pehnaya ja
+  raha.
+- **Kitni strategies chali: 150 mein se 13.** Hafte ki 33 trades
+  mein ye strategy numbers aaye: S01, S02, S03, S04, S10,
+  S16, S18, S20, S41, S46, S54, S127, S144. **150 mein se 137
+  ne poore hafte mein ek bhi setup nahi banaya.** Unko zero
+  data par drop nahi kiya ja raha — week 2 ke liye flagged
+  rehne do, aur sirf tab drop karo jab do poore hafte ke baad
+  bhi khamosh rahein. 137 ek saath drop karne se sirf 13
+  strategies bachti — ye maximum-data maqsad ke khilaaf hai.
+  Library ek hafte mein test karne ke liye bahut bari hai:
+  S51-S150 mein se zyada tar sirf khaas halat mein banti hain,
+  aur is hafte M5 family mein se sirf S54 hi chali.
+
+### Flagged strategies — 2 trading din mein koi setup nahi
+
+- Upar wali 137 strategies (S05-S09, S11-S15, S17, S19,
+  S21-S40, S42-S45, S47-S53, S55-S126, S128-S143, S145-S150)
+  ne poore hafte mein koi setup nahi banaya. Flagged hain,
+  dropped nahi — wajah upar likhi hai. Week 2 mein jin par
+  nazar rakhni hai, wo near-miss hain jo scan notes mein
+  baar-baar aaye baghair chale: S05/S06 (pichle din ka sweep),
+  S43 (S/R flip — USDCHF 0.86012 reclaim Monday ke liye live
+  hai), S143 (gold $10 level), S127 (ek baar chal chuki),
+  S59 (M5 momentum, teen 50%+ bodies).
+- S54 hi waahid strategy hai jo is hafte drop hui, aur wo
+  data par drop hui hai (5 trades, 0 TP), khamoshi par nahi.
+
+### Week 2 ke faisle (Monday 14 Dec se)
+
+1. **Gold $2 SL retire. Gold SL $4 / TP $8 Monday se**
+   (volume 100, 1 oz, risk lagbhag $4 per trade). Saboot:
+   0 jeet / 3 haar, −€6.45, jin mein 7-second stop-out bhi
+   hai aur ek fill jo order lagte-lagte $5.60 hil gaya. M5
+   gold range $6+ hai; $2 stop normal noise mein nahi bach
+   sakta. Gold pair ke tor par skip nahi hai — trade hoti
+   rahegi, aise stop ke saath jiske bachne ka chance ho. Agar
+   $4 bhi teen baar lagatar fail hua, to agli review gold
+   momentum trades band karke sirf retest entries legi.
+2. **S54 standalone entry se hata diya gaya.** Saboot: 5 trades,
+   0 TP, 3 SL haar ~1.5 ghante mein, 2 jeet sirf Friday
+   close-out ki wajah se. 10-pip SL pullback fade par M5 noise
+   ke andar hai. Monday se M5 EMA 9/21 cross sirf tab
+   confirmation hai jab H1 raazi ho aur entry kisi level par
+   ho — khud se trade nahi kholega. S51-S53, S55-S60 (baaki
+   M5 signals) test mein rehte hain: is hafte M5 family mein
+   se sirf S54 ke paas data tha.
+3. **Break entries sirf level se 20 pips ke andar.** Saboot:
+   Jumerat shaam entries level se 40–95 pips door thi, 2–18
+   minute mein mar gayi (5 mein se 4 forex trades); Juma
+   London entries 5–16 pips door thi, 4 TP / 3 SL gayi.
+   Monday se S10/S18 break entry jo level se 20 pips se zyada
+   door ho, skip hogi — retest ka intezar karo ya setup chhor
+   do. Ye rule S03/S18/S10/S20/S127 break entries par bhi
+   lagta hai.
+4. **Correlation: lete raho, likhte raho.** "Ek move, kai pairs"
+   dono taraf gaya is hafte: Juma London ka 9-trade cluster ek
+   dollar pullback par +€2.61 band hua (7 trades), Jumerat
+   shaam ka 6-trade cluster ek dollar move par 6 mein se 5
+   haara. Data mila-jula hai, faisla nahi. v6 ke hisaab se
+   filter band hi rehta hai — har pair apne setup par judge
+   hoga, aur har cluster journal mein ek bet ke tor par likha
+   jayega. Koi tabdeeli nahi.
+5. **Breakeven rule rehta hai — ye hafte ka sab se zyada
+   sabit-shuda rule hai.** Juma se pehle ki dono TEST jeet
+   (EURJPY Budh, USDCHF Jumerat) ka SL level ki sahi taraf
+   tha; EURJPY ki jeet +10 pips par breakeven move ki wajah
+   se mili. Jo trade +10 pips par pahunche, uska SL agle scan
+   par breakeven par le jao, intezar mat karo.
+6. **Clean vs test khula rehta hai.** Poore hafte mein sirf 1
+   clean trade hui (gold, $2 SL par haari) vs 32 test trades.
+   Week 2 mein clean trades bhi chahiye — retest entry jo
+   hold kare, wo ab bhi pasandeeda entry hai, aur muqable ke
+   liye dono taraf data chahiye.
+
+### Hafte ka FINAL total
+
+- Strategy trades 5944336 par: **33 band, 11 jeet, 22 haar,
+  net −€9.54**; 0 khuli.
+- Balance €1,157.91 → **€1,148.37** (−€9.54, −0.82%).
+- Clean vs test: clean 0 jeet / 1 haar; test **11 jeet /
+  21 haar** band, 0 khuli. (Test total 11-21 hai, 11-22 nahi:
+  22nd haar clean gold trade hai.)
+- Backtest: **152 pair-scans, 33 setups liye**.
+- Friday review ke faisle DAILY-SYSTEM.md (gold SL $4/$8, S54
+  sirf confirmation, 20-pip break-entry limit) aur
+  STRATEGIES.md (S54 note) mein likh diye gaye, taake Monday
+  ke scans un par chalein.

@@ -1,7 +1,22 @@
-# Strategies S01 to S12
+# Strategies S01 to S50
 
-Rebuilt from Claude's strategy library, 2026-12-02. All trades
-0.01 lot on demo, SL and TP mandatory, minimum 1:2 R:R.
+Rebuilt from Claude's strategy library, 2026-12-02 (S01-S12).
+S13-S25 added 2026-12-04 evening on Muhammad's instruction: expand
+the winning setups from SMC / price-action knowledge so 25 setups
+a day can be tested, and the top 10, then top 5, winning setups
+can be found out of the 500-setup backtest. S26-S50 added
+2026-12-08 evening on Muhammad's instruction: do not stay stuck
+on 25 — add more setups, take maximum trades, and if a setup
+does not form in 1-2 days, skip it and add the next one.
+S51-S150 added 2026-12-10 evening on Muhammad's instruction:
+50 are still too few — only 7 of 50 fired in 2 v5 days, 9 trades
+in 6 days is not enough data. Add 100 more from scalping,
+indicator crosses, sessions, patterns, mean reversion, breakouts
+and gold — and take every signal, even M5-only, even without
+H4 alignment (marked TEST). The library grows toward 500 from
+live setups: any new repeatable pattern the scan finds gets the
+next number (S151+) and is logged with its definition.
+All trades 0.01 lot on demo, SL and TP mandatory, minimum 1:2 R:R.
 Log the strategy code and the reason in every trade comment.
 
 - S01: SMC liquidity sweep + market shift
@@ -17,6 +32,268 @@ Log the strategy code and the reason in every trade comment.
   (loosened from 60% on 2026-12-03)
 - S11: Order block / supply-demand retest
 - S12: Double bottom / double top
+- S13: Fair Value Gap (FVG / imbalance) fill, then market shift in
+  the gap's direction
+- S14: Order block + FVG confluence — retest where an order block
+  and a fair value gap overlap
+- S15: Liquidity sweep + engulfing — sweep, then a full engulfing
+  candle back inside
+- S16: Break of structure on H1 + retest of the broken level
+- S17: Trendline break + retest, with H1 trend in the same direction
+- S18: Range high / low breakout + retest, London or New York session
+- S19: Previous week high / low sweep
+- S20: London open momentum — first 30-minute candle after London
+  open, in the direction of the H1 trend
+- S21: New York open + Asia range sweep — sweep Asia high/low at
+  NY open, close back inside, then shift
+- S22: Double top / bottom + neckline break, with a body close
+  through the neckline
+- S23: Pin bar / rejection wick at a supply-demand zone, wick at
+  least twice the body
+- S24: Morning star / evening star — 3-candle reversal at a level
+- S25: Mitigation — price returns to the origin of the move that
+  swept liquidity, in premium / discount extreme, then shifts
+- S26: EMA 20/50 crossover — trend continuation in the crossover
+  direction, on H1
+- S27: EMA pullback — price pulls back to the 20 EMA in a trend,
+  then shifts back in the trend direction
+- S28: RSI divergence at a zone — price makes a new high/low,
+  RSI does not, then shift
+- S29: MACD histogram flip at a zone — histogram crosses zero
+  in the direction of the H4 trend
+- S30: Bollinger squeeze breakout — bands squeeze, then a body
+  close outside the band in the H4 trend direction
+- S31: Bollinger mean reversion — price tags the outer band at
+  a supply/demand zone, then shifts back to the middle band
+- S32: ATR expansion breakout — a candle larger than 1.5x ATR
+  breaks a level, then the next candle holds above it
+- S33: Opening range breakout — first hour high/low breaks,
+  with a body close outside the range
+- S34: Previous day close retest — price returns to the prior
+  day's close, holds or rejects, then shifts
+- S35: Round number rejection — 00 / 50 level rejected with a
+  wick, then shift
+- S36: Fibonacci 61.8% retracement — pullback to the 61.8%
+  level of the last swing, then shift in the swing direction
+- S37: Fibonacci extension — 127.2% / 161.8% extension reached
+  at a zone, then reversal shift
+- S38: Head and shoulders / inverse head and shoulders —
+  neckline break with a body close
+- S39: Triple top / bottom — third test of a level rejected,
+  then shift
+- S40: Falling / rising wedge breakout — wedge breaks in the
+  direction of the H4 trend
+- S41: Flag / pennant continuation — flag breaks in the
+  direction of the prior move
+- S42: Trend channel breakout — price breaks out of a channel
+  in the trend direction, with a body close outside
+- S43: Support/resistance flip — old resistance retested as
+  support (or old support as resistance), holds, then shifts
+- S44: London–New York overlap momentum — 13:00–16:00 UTC
+  move in the H1 trend direction, after London range
+- S45: News spike fade — after a high-impact news spike, price
+  returns into the pre-news range and shifts back
+- S46: News momentum continuation — news breaks a level and
+  the next H1 candle holds beyond it
+- S47: Asian high/low breakout at London — second break of the
+  Asia range, after the first break failed (fakeout)
+- S48: 4H order block + 15m sweep — sweep on M15 inside a 4H
+  order block, then shift
+- S49: Equal highs / lows liquidity grab — sweep of equal
+  highs/lows, close back inside, then shift
+- S50: Premium/discount extreme reversal — buy in discount,
+  sell in premium, at the extreme of the last swing, with shift
+
+## S51-S100 — scalping (M5) and indicator crosses
+
+M5-only signals count as TEST even without H4 alignment.
+Indicator crosses count as TEST even without a zone.
+
+- S51: M5 liquidity sweep + shift — sweep on M5, close back inside
+- S52: M5 engulfing at a level — full engulfing candle on M5
+- S53: M5 inside-bar breakout — inside bar breaks on M5
+- S54: M5 EMA 9/21 crossover — fast EMA crosses slow on M5
+  **DROPPED as a standalone entry from 2026-12-14 (Friday
+  review 2026-12-11): 5 trades, 0 TPs this week — confirmation
+  only when H1 agrees and the entry sits at a level.**
+- S55: M5 RSI bounce — RSI tags 30/70 on M5, then shifts back
+- S56: M5 Bollinger tag + shift — price tags outer band on M5
+- S57: M5 FVG fill — M5 gap fills, then shift in gap direction
+- S58: M5 range breakout — M5 range high/low breaks with body close
+- S59: M5 momentum — three M5 candles same direction, bodies 50%+
+- S60: M5 pin bar — wick twice the body on M5 at a level
+- S61: M5 double top/bottom — two tests of an M5 level, then shift
+- S62: M5 trendline break — M5 trendline breaks with body close
+- S63: M5 round number — 00/50 level on M5 rejected or broken
+- S64: M5 opening range — first 15 minutes high/low breaks on M5
+- S65: M5 news spike — first M5 candle after news closes beyond
+  the pre-news range
+- S66: EMA 9/21 crossover on M15 — trend continuation
+- S67: EMA 9/21 crossover on H1 — trend continuation
+- S68: EMA 50/200 crossover (golden/death cross) on H1
+- S69: RSI 50 cross — RSI crosses 50 in the H1 trend direction
+- S70: RSI overbought/oversold bounce on H1 — RSI tags 30/70
+  at a zone, then shifts
+- S71: MACD line cross on M15 — MACD crosses signal in H1 trend
+- S72: MACD zero-line cross on H1 — MACD crosses zero
+- S73: Stochastic cross on M15 — %K crosses %D at a zone
+- S74: Stochastic overbought/oversold bounce on H1
+- S75: ADX trend — ADX above 25 and rising, entry on pullback
+  to EMA 20
+- S76: CCI extreme — CCI beyond +100/-100, then shifts back
+- S77: Williams %R extreme — %R beyond -80/-20, then shifts back
+- S78: Bollinger middle-band cross — price crosses the middle
+  band in the H4 trend direction
+- S79: Keltner channel break — body close outside Keltner
+  in the H4 trend direction
+- S80: Parabolic SAR flip — SAR dots flip sides, next candle
+  confirms in the flip direction
+- S81: Ichimoku Tenkan/Kijun cross on H1 — cross above/below
+  the cloud in the cross direction
+- S82: VWAP bounce — price returns to VWAP (London/NY session)
+  and shifts away from it
+- S83: ATR stop-hunt fade — a candle beyond 2x ATR wicks back
+  inside, then shift
+- S84: Volume climax — largest volume candle in 20 bars, then
+  shift against the climax direction (exhaustion)
+- S85: RSI hidden divergence — price higher high, RSI lower
+  high in an uptrend (continuation), then shift
+
+## S86-S110 — sessions, time and chart patterns
+
+- S86: Asia open momentum — first 30 minutes after Asia open,
+  in the H1 trend direction
+- S87: Frankfurt open — first 30 minutes after Frankfurt open
+- S88: London open range — first hour high/low breaks
+- S89: New York open range — first hour high/low breaks
+- S90: London close fade — last hour of London, price returns
+  toward the London open
+- S91: New York close fade — last hour of New York, price returns
+  toward the NY open
+- S92: London–New York overlap range break — overlap range
+  high/low breaks
+- S93: Weekly open break — Monday open level breaks with body
+  close in the H4 trend direction
+- S94: Monthly open break — month open level breaks
+- S95: Friday close — Friday London session, price returns
+  toward the weekly open (mean reversion)
+- S96: Three white soldiers / three black crows — three strong
+  candles, bodies 50%+, at a level
+- S97: Harami — small candle inside a large candle at a level,
+  then shift
+- S98: Tweezer top/bottom — two candles with equal highs/lows
+  at a level, then shift
+- S99: Doji at a zone — doji at supply/demand, next candle
+  confirms the shift
+- S100: Hammer / shooting star — hammer at support or shooting
+  star at resistance, wick twice the body
+- S101: Marubozu — full-body candle closing at a level, next
+  candle continues
+- S102: Gap fill — weekend/overnight gap fills, then shift in
+  the fill direction
+- S103: ABCD pattern — AB=CD measured move completes at a zone
+- S104: Butterfly harmonic — butterfly completes at 127.2% /
+  161.8% extension
+- S105: Gartley harmonic — Gartley completes at 78.6%
+  retracement
+- S106: Crab harmonic — crab completes at 161.8% extension
+- S107: Bat harmonic — bat completes at 88.6% retracement
+- S108: Shark harmonic — shark completes at 113% extension
+- S109: Cypher harmonic — cypher completes at 78.6% retracement
+- S110: Wolfe wave — Wolfe wave completes at the 1-4 line
+
+## S111-S135 — mean reversion and counter-trend
+
+Counter-trend trades are TEST by default, even with a clean
+retest — log them separately so the Friday review can see if
+fading works or only trend works.
+
+- S111: RSI extreme fade — RSI beyond 80/20 on H1, fade back
+- S112: Bollinger outer-band fade — price tags outer band twice
+  without closing outside, fade to middle band
+- S113: ATR extreme fade — move beyond 2x daily ATR, fade
+- S114: Overextension fade — 3+ candles same direction, each
+  bigger than ATR, fade on first opposite close
+- S115: Gap fade — price gaps away from the prior close, fade
+  back toward the gap
+- S116: News spike fade 2 — second leg after a news spike fails
+  to make a new high/low, fade
+- S117: Round number fade — 00 level tested 3 times in a day,
+  fade on the third rejection
+- S118: Previous day high fade — prior day high tested and
+  rejected with a wick, fade
+- S119: Weekly high/low fade — weekly high/low tested and
+  rejected, fade
+- S120: Channel top/bottom fade — price tags channel edge at
+  the third touch, fade to the middle
+- S121: EMA stretch fade — price more than 1.5x ATR away from
+  EMA 20, fade back to the EMA
+- S122: Volume climax fade — climax candle, fade on the next
+  candle closing back inside its range
+- S123: Wick rejection — wick longer than 3x body at a level,
+  fade in the wick's opposite direction
+- S124: Exhaustion candle — candle 2x ATR with volume spike,
+  next candle fails to continue, fade
+- S125: Double rejection — same level rejected twice in one
+  session, fade on the second rejection
+- S126: Previous hour high/low break — prior hour high/low
+  breaks with body close
+- S127: Previous 4H high/low break — prior 4H high/low breaks
+- S128: Weekly open break 2 — price breaks the weekly open
+  after two failed tests
+- S129: Daily open break — daily open breaks after Asia range
+- S130: 2-day high/low break — 2-day high/low breaks with
+  body close
+- S131: 5-day high/low break — 5-day high/low breaks
+- S132: Monthly high/low break — monthly high/low breaks
+- S133: Bollinger band walk — price walks the outer band for
+  3+ candles, enter on the walk (trend)
+- S134: Donchian channel break — 20-period Donchian high/low
+  breaks with body close
+- S135: Keltner squeeze break — Keltner squeeze, then break
+  with body close
+
+## S136-S150 — breakouts, gold and multi-pair
+
+- S136: Volatility squeeze 2 — Bollinger inside Keltner, then
+  break with body close
+- S137: Inside day break — inside day breaks the prior day
+  high/low
+- S138: NR7 break — narrowest-range candle in 7 bars breaks
+- S139: Opening gap break — gap opens beyond Asia range, then
+  breaks further in the gap direction
+- S140: Consolidation break — 10+ bars sideways, then a body
+  close outside the consolidation
+- S141: Gold Asia sweep — gold sweeps Asia high/low, closes
+  back inside, then shifts
+- S142: Gold London break — gold breaks the London open range
+- S143: Gold $10 level — gold breaks a $10 round level
+  ($3,770 / $3,780), body close beyond it
+- S144: Gold $50 round level — gold tags a $50 level
+  ($3,750 / $3,800), rejects or breaks
+- S145: Gold RSI — gold RSI tags 30/70 on H1, then shifts
+- S146: Gold EMA — gold crosses EMA 20/50 on H1
+- S147: Gold FVG — gold fills a fair value gap, then shifts
+- S148: USD index inverse — DXY (via EURUSD/USDCHF) breaks a
+  level, trade the inverse on EURUSD or USDCHF
+- S149: Correlated pair confirmation — two correlated pairs
+  (EURUSD + GBPUSD) break the same level together, trade both
+- S150: Cross-pair divergence — one JPY pair breaks its Asia
+  high while another fails, trade the breaking one
+
+S151+ growth rule: any new repeatable pattern the scan finds
+that is not S01-S150 gets the next free number, with its
+definition written into this file and the trade logged under
+that number. The library grows toward 500 from live market
+data, not from guessing names in advance.
+
+New strategies S26-S50 are an experiment, like S13-S25.
+Keep their results separate in the journal so we can tell
+if they help or hurt, and rank S01-S50 by wins after the
+500-setup count. Rotation rule (2026-12-08): a strategy
+that forms no setup in 2 trading days is flagged in the
+journal; the Friday review drops flagged strategies and
+adds new ones in their place.
 
 ## Loosening agreed 2026-12-03
 
@@ -27,12 +304,28 @@ Log the strategy code and the reason in every trade comment.
 These changes are an experiment. Keep their results separate in the
 journal so we can tell if they help or hurt.
 
-## Guardrails from the high-frequency test
+## Guardrails from the high-frequency test (v6, 2026-12-10)
 
-- One dollar-direction bet at a time. EURUSD and GBPUSD sells together
-  are the same dollar bet and can lose together.
+- Maximum trades is the goal. From v6: up to 2 trades per pair
+  per scan (different strategy families), and the same pair may
+  trade again in a later scan, same direction, if a new setup
+  forms. The old "no second same-direction trade per pair per
+  day" rule is cancelled.
+- The old "one dollar-direction bet" filter is cancelled from
+  v6: each pair is judged on its own setup. If EURUSD, GBPUSD
+  and AUDUSD all break the same way, take all three and log
+  the correlation in the journal — do not skip two of them.
+  Correlated exposure is data, not a reason to skip.
+- M5-only signals and indicator crosses count as TEST even
+  without H4 alignment and without a zone — take them, mark
+  TEST, log why.
 - No S06 after 4 PM UTC.
 - Move an Asia-session trade to breakeven before London opens, and a
   London trade to breakeven or close before New York opens.
-- Daily auto-trade loss limit $25, or equity under $100, stops trading
-  for the day so the test account survives.
+- Breakeven rule (from 2026-12-09): any open trade that reaches
+  +10 pips profit gets its SL moved to breakeven at the next scan.
+- No daily loss limit and no equity floor, per Muhammad's
+  instruction 2026-12-08 evening — demo account, maximum
+  trades, maximum data. (Superseded 2026-12-08 v5's €50 /
+  €500 brake, which itself superseded the old $25 / $100
+  limits from the high-frequency test on 10128681.)

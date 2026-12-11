@@ -1,52 +1,189 @@
-# Daily System — autonomous, v2
+# Daily System — autonomous, v6 (maximum trades)
 
-Updated 2026-12-04, on Muhammad's instruction: no laptop, no daily
-commands from him. Muse decides the time, pair and strategy from
-the course and the PDF, takes the trades itself on schedule, and
-reports the results. Demo only.
+Updated 2026-12-10 evening, on Muhammad's instruction: 6 din mein
+sirf 9 trades band hui hain, 1 jeet — ye kaafi nahi hai. Reason:
+50 strategies mein se sirf 7 ne 2 din mein setup diya (baaki sab
+wahi sweep/break/retest ke mukhtalif naam hain), din mein sirf
+3 baar market dekhi ja rahi thi, aur caps/filter trades rok rahe
+the (1 trade per pair per scan, same direction dobara nahi,
+ek USD move = ek bet). Is liye v6: strategies S01-S150 (100
+nayi: scalping, indicator crosses, sessions, patterns, mean
+reversion, breakouts, gold), scans din mein 5, caps aur
+correlation filter khatm, M5/indicator signals bhi TEST ke
+tor par lo. Library S151+ se live setups se 500 ki taraf
+badhegi.
+No laptop, no daily commands from him. Muse decides the time,
+pair and strategy, takes the trades itself on schedule, and
+reports the results. Demo only. Claude's system on 10128681
+is ended — ignore it, only Muse's system on 5944336 runs now.
 
 ## Account
 
-- IC Markets demo 10128681, USD, balance $144.60 on 2026-12-04
-- cTrader Remote MCP in Muse, trading mode
+- Spotware demo 5944336, EUR, balance €1,157.91 on 2026-12-04
+  after closing the old EURUSD BUY 0.05 lot (see below).
+  The old IC Markets demo 10128681 ($142.93) is Claude's account
+  now — Muse does not trade it any more.
+- cTrader Remote MCP in Muse, trading mode, login 5944336
 - GitHub repo: ahmadariftrader-boop/ahmad-trading, branch main
 - Goal: pass a funded account challenge after 1-2 weeks of good
   demo results with low drawdown. No live money before that.
 
+Old position closed 2026-12-04 21:31 PKT on Muhammad's instruction:
+EURUSD BUY 0.05 lot, entry 1.11939 (23 Oct 2026), close 1.08347,
+gross -€165.76, swap -€46.45, commission -€0.46, net -€212.67.
+Lesson: never hold a trade with no SL, and never let swap eat
+an account for six weeks.
+
 ## Schedule (PKT, Mon to Fri)
 
-- 13:00 — London scan and trade. Check balance, open positions,
-  H4 / H1 / M15 / M5 for EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD.
-  Rank every S01-S12 setup found. Take the best 1 trade.
-- 18:00 — New York check. If the London trade is still open,
-  check SL / TP, move to breakeven if it is in profit, or close
-  if the idea is dead. If no trade was taken at 13:00, scan again
-  and take the best 1 trade then.
-- 21:00 — Daily report to Muhammad in Roman English, plus journal
+- 09:00 — Morning scan and trades. Asia close setups. New cron
+  `daily-trade-morning`.
+- 13:27 — London scan and trades. Check balance, open positions,
+  H4 / H1 / M15 / M5 for all 11 pairs (see below).
+  Take every setup that forms — clean or test trade (see rule).
+- 16:58 — Afternoon scan and trades. Same scan again, for setups
+  that formed after London. New cron `daily-trade-afternoon`.
+- 18:23 — New York check. Manage all open trades (breakeven if
+  in profit, close if the idea is dead). Scan again and take
+  every new setup that formed since the afternoon scan.
+- 20:30 — Evening scan and trades. Last setups of the day, for
+  setups that formed after New York. New cron `daily-trade-evening`.
+- Friday close-out: on Fridays, close any still-open position
+  at the New York check. Do not hold over the weekend.
+  Weekend gaps are not worth it on a demo account.
+- 21:52 — Daily report to Muhammad in Roman English, plus journal
   update pushed to GitHub.
 
-Crons: `daily-trade-london`, `daily-trade-new-york`,
-`daily-trade-report`. Owner: goal get-a-funded-trading-account.
+Crons: `daily-trade-morning`, `daily-trade-london`,
+`daily-trade-afternoon`, `daily-trade-new-york`,
+`daily-trade-evening`, `daily-trade-report`. Owner: goal
+get-a-funded-trading-account.
 
-## Trade rule — one trade a day, must take it
+## Pairs (11)
 
-- 1 trade per trading day, 0.01 lot, market, SL and TP mandatory,
-  minimum 1:2 R:R. Example: SL 10 pips, TP 20 pips, risk about $1.
-- Pick the best setup across all 5 pairs and all 12 strategies.
-  Strongest first: trend aligned on H4/H1, liquidity sweep,
-  body-close market shift, pullback to a valid zone.
-- If no setup is clean, still take the best available one and
-  mark it in the journal as a learning trade, with why it was weak.
-  Do not skip the day. Do not take a second trade to recover a loss.
-- Daily loss limit $3 (about 2%). Equity under $100 stops all
-  trading until Muhammad reviews it.
+EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD, GBPJPY, EURJPY,
+USDCHF, NZDUSD, EURGBP, XAUUSD (gold). All verified tradable
+on Spotware 5944336 on 2026-12-08. Gold price checked 8 Dec
+night: about $3,772.75 per oz.
+
+## Gold lot rule (from Muhammad, 2026-12-08 night)
+
+- Gold is NOT skipped. It trades on the same S01-S50 setups
+  as every other pair.
+- Gold lot is reduced: volume 10 (0.1 oz = 0.001 lot), NOT
+  the 0.01 lot (volume 100000) used for forex. At volume 10,
+  a $1 gold move is $0.10, so SL $10 / TP $20 keeps the
+  risk at about $1 per trade, same as forex.
+- **VERIFIED 2026-12-09 afternoon: volume 10 is REJECTED on this
+  account — minimum gold volume is 1.00 oz (volume 100).
+  The working rule is the fallback below: volume 100 (0.01 lot
+  = 1 oz), SL $4 / TP $8, risk about $4 per gold trade. Do not
+  waste a call on volume 10 again.**
+- **FRIDAY REVIEW 2026-12-11: the $2 SL is RETIRED — 0 wins / 3
+  losses this week (−€6.45), including a 7-second stop-out.
+  M5 gold ranges are $6+, so a $2 stop dies on normal noise.
+  From Monday 2026-12-14, gold uses SL $4 / TP $8
+  (relativeStopLoss 400000, relativeTakeProfit 800000).
+  If $4 also fails three times in a row, the next review stops
+  gold momentum trades and only takes gold retest entries.**
+- Gold SL/TP are in dollars, not pips: SL $10, TP $20
+  (1:2). In create_order, relativeStopLoss = 10 x 100000 =
+  1000000, relativeTakeProfit = 20 x 100000 = 2000000.
+  (These are the intended values for volume 10; the working
+  rule uses relativeStopLoss 400000, relativeTakeProfit
+  800000 — $4 SL / $8 TP from Monday 2026-12-14, per the
+  Friday review. The old $2/$4 values (200000/400000) are
+  retired.)
+- If cTrader rejects volume 10 as below the minimum, fall
+  back to volume 100 (0.01 lot = 1 oz) with a tight SL $2 /
+  TP $4 (relativeStopLoss 200000, relativeTakeProfit 400000)
+  and note the fallback in the journal. Do NOT skip the
+  gold trade just because the small lot was rejected.
+  **2026-12-09: this fallback IS now the working rule —
+  volume 10 is rejected on this account, so go straight to
+  volume 100. 2026-12-11 Friday review: the SL is now $4 /
+  TP $8 (see above) — the $2 SL is retired.**
+- If the account runs low, Muhammad will top up the demo
+  account himself — that is his call, not the system's.
+
+## Trade rule — maximum trades, no skipping (v6)
+
+- No limit on the number of trades per day. Take every setup
+  that forms across S01-S150 at every scan, 0.01 lot each for
+  forex (volume 100000), market, SL and TP mandatory, minimum
+  1:2 R:R. Example: SL 10 pips, TP 20 pips, risk about €1 per
+  trade. Gold is the exception: volume 100 (1 oz), SL $4,
+  TP $8 — see the Gold lot rule above.
+- Two kinds of trade, both logged:
+  - CLEAN: retest holds, entry on the retest, SL behind the
+    retest level. This is the preferred entry.
+  - TEST: no clean retest yet, but the setup is there (break,
+    sweep, shift, or indicator signal). Take it anyway as a
+    test trade, mark it TEST in the journal, with why it is
+    not clean. This is how we learn whether the retest rule
+    actually helps — by comparing clean vs test results.
+  - M5-only signals and indicator crosses (S51-S85) count as
+    TEST even without H4 alignment and without a zone. Take
+    them, mark TEST, log the signal. Counter-trend fades
+    (S111-S125) are TEST by default.
+  - **Friday review 2026-12-11: S54 is dropped as a standalone
+    entry.** An M5 EMA 9/21 cross only counts as confirmation
+    when H1 agrees with the direction and the entry sits at a
+    level. It no longer opens a trade on its own (5 trades,
+    0 TPs this week).
+  - **Break-entry distance limit (Friday review 2026-12-11):
+    an S03/S10/S18/S20/S127 break entry more than 20 pips
+    past the broken level is skipped** — wait for the retest
+    or skip the setup. Thursday evening entries 40–95 pips
+    past the level died in 2–18 minutes; Friday London
+    entries 5–16 pips past the level went 4 TP / 3 SL.
+- The old hard rule ("no entry without a retest, no exceptions")
+  is cancelled as a blocker from 2026-12-08. It stays as a
+  preference: clean trades first, test trades second, but a
+  scan never ends with zero trades if a setup exists on any
+  of the 11 pairs. If truly no setup exists on any pair at
+  any scan, log all 11 pairs with reasons — that is the only
+  case where a scan takes no trade.
+- Practical limit (v6): up to 2 trades per pair per scan
+  (different strategy families), and the same pair may trade
+  again in a later scan, same direction, if a new setup forms.
+  The old "no second same-direction trade per pair per day"
+  rule is cancelled. The old "one USD move = one bet" filter
+  is cancelled: each pair is judged on its own setup — if
+  EURUSD, GBPUSD and AUDUSD all break the same way, take all
+  three and log the correlation. With 11 pairs and 5 scans a
+  day, that is at most about 110 trades a day in theory,
+  realistically 5-20.
+- Breakeven rule (from 2026-12-09): any open trade that reaches
+  +10 pips profit gets its SL moved to breakeven at the next scan.
+- Rotation: a strategy that forms no setup in 2 trading days
+  is flagged in the journal; the Friday review drops flagged
+  strategies and adds new ones in their place. Do not stay
+  stuck on setups that do not form. New patterns found live
+  get the next number (S151+) with their definition written
+  into STRATEGIES.md — the library grows toward 500 from
+  live data.
 - Stay out 15 minutes before and after high-impact news.
-- One dollar-direction bet at a time. No Martingale, no averaging.
+- No Martingale, no averaging.
+- Money brake: NONE, per Muhammad's instruction 2026-12-08
+  evening. No daily loss limit, no equity floor. This is a
+  demo account and maximum trades / maximum data are the
+  goal, so trading continues even on a losing day, until
+  the account itself cannot open a trade any more. The only
+  stop is the account running out of margin.
+- Goal of this phase: maximum data. Test all 150 strategies
+  live, plus the 500-setup backtest, and find the top 10
+  winning setups, then the top 5. Every trade — win or lose,
+  clean or test — gets its reason logged.
 
 ## Learning from mistakes
 
-Every trade, win or lose, gets a journal entry the same day:
+Every trade, win or lose, gets a journal entry the same day,
+in Roman English:
 - Strategy, pair, direction, entry, SL, TP, exit, P&L, balance
+- The combined Roman English journal
+  automation/journal/JOURNAL-roman-english.md is updated with
+  every trade, so Muhammad can read the whole story in one place.
 - Why it was taken, what the chart actually did
 - Mistake, if any: wrong pair, early entry, missed sweep,
   news, SL too tight, TP too far, or discipline break
@@ -71,5 +208,5 @@ counts the setups seen, win or lose.
   decision from Muhammad after the demo test passes.
 - If cTrader session expires, or a trade call fails, check the
   current state with a read before retrying. Never double-place.
-- If the account hits the daily loss limit or equity under $100,
-  stop, report, and wait for Muhammad.
+- No daily loss limit and no equity floor, per Muhammad's
+  instruction 2026-12-08 evening — demo account, maximum data.
