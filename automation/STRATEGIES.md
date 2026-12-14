@@ -41,6 +41,10 @@ Log the strategy code and the reason in every trade comment.
 - S16: Break of structure on H1 + retest of the broken level
 - S17: Trendline break + retest, with H1 trend in the same direction
 - S18: Range high / low breakout + retest, London or New York session
+  **Break-entry rules (Friday review 2026-12-11 + 2026-12-12):
+  entry more than 20 pips past the level — skip; break less
+  than 1 pip past the level — skip; SL would sit on the wrong
+  side of the broken level — skip or wait for the retest.**
 - S19: Previous week high / low sweep
 - S20: London open momentum — first 30-minute candle after London
   open, in the direction of the H1 trend

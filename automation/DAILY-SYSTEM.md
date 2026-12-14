@@ -137,6 +137,16 @@ night: about $3,772.75 per oz.
     or skip the setup. Thursday evening entries 40–95 pips
     past the level died in 2–18 minutes; Friday London
     entries 5–16 pips past the level went 4 TP / 3 SL.
+  - **MARGINAL BREAK rule (2026-12-12, Muhammad's decision):
+    a break less than 1 pip past the level is NOT a trade —
+    skip it.** Fri 11 Dec morning USDJPY broke 161.701 by
+    only 0.3 pips and lost −€0.67.
+  - **WRONG-SIDE SL rule (2026-12-12, Muhammad's decision):
+    if the 10-pip SL would sit on the wrong side of the
+    broken level, so a normal retest of the level would hit
+    the SL, do NOT take the break entry — skip it or wait
+    for the retest and enter clean.** This was the shape
+    behind most of the week's TEST losses.
 - The old hard rule ("no entry without a retest, no exceptions")
   is cancelled as a blocker from 2026-12-08. It stays as a
   preference: clean trades first, test trades second, but a
@@ -210,3 +220,73 @@ counts the setups seen, win or lose.
   current state with a read before retrying. Never double-place.
 - No daily loss limit and no equity floor, per Muhammad's
   instruction 2026-12-08 evening — demo account, maximum data.
+
+## Live watcher (from 2026-12-14 evening, Muhammad's instruction)
+
+Fixed scans alone miss setups that form and die between scans, so
+entries are now driven by a live watcher, not only by the 5 scans:
+
+- Hook `ctrader-live-watcher` polls public prices for all 11
+  symbols every 60 seconds, Mon-Thu 09:00-23:00 PKT and Fri
+  09:00-18:23 PKT. Script: ~/hooks/scripts/ctrader-live-watcher.sh
+  (+ .py), state: ~/hooks/state/ctrader-live-watcher.json.
+- Triggers (expanded 2026-12-14 19:16 PKT on Muhammad's
+  instruction: wake for every setup that can be detected
+  mechanically, not only Asia break/retest/sweep). The watcher
+  fetches 5 days of M15 public candles per symbol and detects:
+  Asia-range break >= 1 pip (armed from 07:00 UTC, S03/S18),
+  retest approach after a break (S06/S18), M15 sweep of Asia
+  high/low with close back inside (S01/S04, gold S141);
+  EMA 9/21 and 20/50 crosses on M15 (S66/S54, S26);
+  RSI(14) 50 cross (S69), 30/70 bounce (S55/S70), divergence
+  vs last swing (S28); MACD histogram sign flip (S29/S71);
+  Bollinger(20,2) squeeze breakout (S30) and mean-reversion
+  touch + close back inside (S31/S56); candle patterns on the
+  last closed M15 — engulfing (S08/S15), pin bar (S23),
+  morning/evening star (S24); structure — H1 swing break/BOS
+  (S16), M15 swing break (S02), double top/bottom neckline
+  break (S22), previous-day high/low break and sweep
+  (S05/S19), round-number rejection (S35, gold S144), FVG
+  return (S13/S57), equal highs/lows sweep (S49). Every
+  trigger carries its strategy family in the wake payload.
+  Wake discipline: indicator/pattern triggers max once per
+  symbol+type+direction per 2 hours; structure/break triggers
+  once per day per direction; max 6 wakes per rolling hour;
+  all triggers from one poll batched into one wake.
+- Honest limit: not all 150 setups can be detected
+  mechanically from public M15 candles. Still
+  agent-judgement-only (covered by the scheduled-scan
+  backstop and by the worker's glance at all 11 pairs on
+  every wake): order-block / supply-demand quality (S11,
+  S14, S48), premium/discount and mitigation (S25, S50),
+  trendline/channel/wedge/flag shapes (S17, S40-S42),
+  head-and-shoulders and triple top/bottom (S38, S39),
+  Fibonacci levels (S36, S37), harmonics and Wolfe wave
+  (S103-S110), session/time plays (S09, S20, S21, S33, S44,
+  S86-S95), news plays (S45, S46, S65, S116), M5-only
+  scalping signals (S51-S65 — watcher sees M15, not M5),
+  volume-based signals (S84, S122, S124 — public feed volume
+  is unreliable), multi-pair confirmation (S148-S150), and
+  the remaining indicator variants (S67, S68, S70-S83,
+  S85) beyond the EMA/RSI/MACD/Bollinger families above.
+  32 of the 150 strategy codes now have a mechanical
+  trigger; the rest rely on scan judgement. The watcher is
+  a detector, not the decision: the worker still verifies on
+  cTrader and applies every rule before trading.
+- On wake, the worker verifies on cTrader (public prices differ
+  slightly), manages open trades (breakeven at +10 pips), applies
+  every rule above, takes every valid setup, journals in Roman
+  English, and reports to chat only when a trade is taken/managed
+  or the session is dead.
+- The 5 scheduled scans are management plus backstop only:
+  manage open trades (breakeven at +10 pips, Friday close-out
+  where the job has it), and take only valid S01-S150 setups the
+  watcher's triggers do not cover. ANTI-DUPLICATE: a scan (or the
+  watcher) never opens a second trade on the same pair, direction
+  and setup/level that is already open, already taken today, or
+  already judged today, unless there is a documented material
+  change (new level, new strategy family, or price returned and
+  formed a fresh trigger); continue the clientOrderId sequence
+  from today's journal/deals and never reuse an ID; if the setup
+  is already open, manage it only. Entries no longer wait for
+  scan times.
