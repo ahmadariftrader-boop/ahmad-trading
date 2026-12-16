@@ -3775,3 +3775,1748 @@ ho aur opposite trade open na ho — warna hedge hai.
   SL level ke ghalat side par parta tha. Feed aur
   cTrader ka gold farq (~$15) phir saamne aaya; feed
   trigger hai, entry nahi.
+
+### 2026-12-15 21:59 PKT watcher — AUDUSD FVG duplicate, 0 trade
+
+AUDUSD BUY S13/S57 FVG trigger (level 0.644226, feed
+0.6443) cTrader par verify hua: spot 0.64418/0.64420,
+aur usi level par #59 BUY 0.64422 (SL 0.64322 /
+TP 0.64622) pehle se open hai — anti-duplicate par
+skip. EURUSD #49 pehle se breakeven par, NZDUSD +8.2
+pips (+10 se neeche), koi naya breakeven/close nahi.
+Gold 3702.42 range ke beech, GBPJPY 207.958 par 208.00
+rejection shift nahi. Balance €1,126.06, equity
+€1,127.80, 6 positions open. Agli clientOrderId -61.
+
+### 2026-12-15 22:00 watcher — NZDUSD breakeven, EURGBP + gold TEST BUY
+
+- NZDUSD BUY #47 +10.2 pips par SL breakeven 0.53529
+  (TP 0.53729) kar diya; EURUSD pehle se breakeven par.
+- #61 EURGBP BUY S29/S71 TEST 0.83785, SL 0.83685,
+  TP 0.83985 — MACD flip, level 0.83803 H1 close,
+  clean retest nahi is liye TEST.
+- #62 XAUUSD BUY S08/S15 TEST 3704.74, SL 3700.74,
+  TP 3712.74 (1 oz, $4/$8) — M15 engulfing, level 3700
+  reclaim, entry level se ~$4.7 oopar is liye TEST.
+- Skip: GBPUSD S23 pin cTrader par confirm nahi (M15/H1
+  rising); USDJPY aur USDCHF SELL triggers open trades
+  ke duplicate thay. Balance €1,126.06, equity €1,128.71,
+  8 positions open.
+
+### 15 Dec 22:01 watcher — gold duplicate skip, GBPUSD BUY #63
+- Trigger XAUUSD BUY S66/S54 EMA cross (feed 3721, level
+  3716.59) cTrader par confirm nahi: spot ~3702, feed se
+  ~$19 neeche, aur gold BUY #62 3704.74 pehle se open hai
+  — duplicate/chase skip, S54 confirmation-only hai.
+- Trade #63 GBPUSD BUY S02 TEST entry 1.28482, SL 1.28382,
+  TP 1.28682 (level 1.28464 previous high comment mein).
+  M15 pullback ke baad previous high ke oopar close;
+  TEST kyun ke clean retest nahi, din ke high ke qareeb hai.
+- Unit ghalti: SL/TP pehle 100/200 pips lagay, fill verify
+  par pakray aur foran amend karke 10/20 pips kar diye,
+  verify hua. 14 Dec wali ghalti repeat — note kar liya.
+- GBPJPY 208 ke oopar lekin swing high 208.049 break nahi,
+  EURJPY TP ke baad chase nahi. Balance €1,126.06,
+  equity €1,127.09, 9 positions open.
+
+## Live watcher wake (2026-12-15 22:08 PKT) — USDJPY breakeven, GBPUSD Asia break duplicate/marginal skip, 0 nayi trade
+
+- Trigger (public feed): GBPUSD BUY asia_break S03/S18,
+  Asia level 1.284885, feed price 1.285.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,126.06**, equity €1,127.54 final verify par,
+  free margin €985.10, 9 positions open, koi pending
+  order nahi.
+- **Management — USDJPY SELL #55 breakeven:** spot 161.840
+  par trade entry 161.981 se ~+14.1 pips par thi, is liye
+  amend_position se SL **161.981** (breakeven) kar diya,
+  TP **161.781** dobara bheja aur verify hua (position
+  311083213). EURUSD BUY aur NZDUSD BUY pehle se
+  breakeven SL par hain. Baaki koi trade +10 pips par
+  nahi, koi idea dead nahi, koi close nahi.
+- **GBPUSD BUY S03/S18 skip — duplicate + marginal break:**
+  cTrader spot 1.28491, Asia level 1.284885 se sirf
+  ~0.3 pip oopar — marginal break rule (<1 pip) par
+  trade nahi banti. Usi pair/direction par #63 S02 TEST
+  BUY 1.28482 (SL 1.28382 / TP 1.28682) pehle se open
+  hai, koi fresh level/material change nahi.
+- Baaki pairs glance: GBPJPY 207.948 ab bhi 208.00 ke
+  neeche (judged), EURJPY 174.258 TP ke baad chase nahi,
+  gold 3704.06 par #62 BUY open hai. Baaki pairs par
+  positions open hain, koi naya setup nahi bana.
+- Correlation log: EURUSD/GBPUSD/NZDUSD/AUDUSD/EURGBP/
+  gold BUY, USDCAD/USDCHF/USDJPY SELL — USD-short
+  exposure. Filter cancelled hai, sirf log kiya.
+- Verify: 9 positions, sab SL/TP sahi, balance
+  **€1,126.06**, equity €1,127.54. Agli clientOrderId
+  -64 hogi.
+- Lesson: feed ka 1.285 cTrader par asal break nahi
+  tha (sirf ~0.3 pip past level) aur wohi level open
+  trade ka tha — duplicate aur marginal rules ne sahi
+  roka; asal kaam USDJPY breakeven tha.
+## Live watcher wake (22:15 PKT) — EURJPY S23 TEST SELL #64, 5 triggers duplicate/skip
+
+- Triggers (public feed): GBPUSD BUY morning_star S24 +
+  m15_swing_break S02/S16, EURJPY SELL pin_bar S23,
+  USDCHF SELL ema9_21_cross S66/S54, NZDUSD BUY
+  morning_star S24, XAUUSD BUY round_number_rejection S144
+  (feed level 3720, feed price 3725.8).
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,126.06**, equity €1,128.61 final verify par,
+  free margin €976.17, 10 positions open (1 nayi mila kar),
+  koi pending order nahi. Ek verify call par 401 aaya tha,
+  dobara check par session active confirm hua — transient tha.
+- Management: EURUSD BUY, NZDUSD BUY aur USDJPY SELL
+  pehle se breakeven SL par hain (+10 se oopar). Baaki:
+  USDCHF SELL ~+6.3, GBPUSD BUY ~+0.7, EURGBP BUY ~+0.6,
+  AUDUSD BUY ~-0.7, USDCAD SELL ~-2.6 pips, gold BUY
+  ~-$0.12. Koi naya breakeven nahi, koi idea dead nahi,
+  koi close nahi.
+- **Trade #64 — EURJPY SELL S23 TEST** entry **174.225**,
+  SL **174.325**, TP **174.025** (0.01 lot, 10/20 pips,
+  position 311103228). Level comment mein likha: 174.303
+  day high. cTrader M15 pin bar: high 174.303, close
+  174.249, body chhota aur oopar wick lambi — day high se
+  rejection, phir current M15 174.217 tak neeche. SL pin
+  high ke oopar sahi side par hai. TEST is liye: H1 trend
+  ab bhi oopar hai, ye counter-trend fade hai, clean
+  retest/shift H1 par nahi bana; #58 BUY TP ke baad ye
+  fresh pin level hai, chase re-entry nahi.
+- **GBPUSD BUY S24 + S02/S16 skip — duplicate:** usi pair/
+  direction par #63 S02 TEST BUY 1.28482 pehle se open hai;
+  cTrader spot 1.28489, M15 close 1.28504 ke baad wohi
+  move hai, fresh level nahi.
+- **USDCHF SELL S66/S54 skip — duplicate:** usi pair/
+  direction par #57 S31/S56 TEST SELL 0.86825 open hai;
+  spot 0.86762, koi fresh level nahi. S54 waisay bhi
+  confirmation-only hai.
+- **NZDUSD BUY S24 skip — duplicate:** #47 BUY 0.53529
+  breakeven SL par open hai; spot 0.53630 wohi move hai.
+- **Gold BUY S144 skip — duplicate, feed level cTrader par
+  nahi:** feed 3725.8 / level 3720, cTrader spot 3704.62 —
+  ~$21 ka farq, 3720 level cTrader chart par hai hi nahi.
+  Usi direction par #62 S08/S15 TEST BUY 3704.74 open hai.
+- Baaki pairs glance: GBPJPY 207.923, highs 208.025/208.049
+  ke neeche — SELL par SL ~208.023 sweep high ke neeche
+  parta (wrong-side, judged setup, material change nahi).
+  EURUSD/AUDUSD/EURGBP BUY aur USDCAD SELL positions open
+  hain, koi naya S01-S150 setup nahi bana.
+- Correlation log: EURUSD/GBPUSD/NZDUSD/AUDUSD/EURGBP/gold
+  BUY ek taraf, USDCAD/USDCHF/USDJPY/EURJPY SELL — zyada
+  tar USD-short/JPY-long exposure. Filter cancelled hai,
+  sirf log kiya.
+- Verify: get_positions 10 positions, sab ke SL/TP sahi
+  (EURJPY SL 174.325 / TP 174.025), koi pending order
+  nahi. Balance **€1,126.06**, equity €1,128.61.
+  Agli clientOrderId -65 hogi.
+- Lesson: 6 triggers mein sirf EURJPY asal fresh setup tha
+  — baaki sab open trades ke duplicate thay aur gold ka
+  feed level phir cTrader se ~$21 door tha. Pin S23 ka
+  record aaj kamzor raha hai, is liye ye TEST counter-trend
+  fade Friday review mein alag ginna hoga.
+
+## Live watcher wake (22:55 PKT) — USDCHF breakeven, 9 triggers duplicate/chase/wrong-side skip, 0 nayi trade
+
+- Triggers (public feed): EURUSD BUY engulfing S08/S15,
+  USDCAD SELL engulfing S08/S15, GBPJPY SELL RSI50 S69 +
+  MACD flip S29/S71 + double-top neckline S22, EURJPY SELL
+  RSI bounce S55/S70, EURGBP BUY engulfing S08/S15 +
+  morning star S24, XAUUSD BUY M15 swing break S02/S16
+  (feed level 3726, feed price 3728.2).
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,136.34**, equity €1,139.62 final verify par,
+  free margin €1,040.90, 7 positions open, koi pending
+  order nahi. EURUSD BUY, USDJPY SELL aur gold BUY apne
+  TP levels ke paar ja kar band ho chuki hain (positions
+  list mein nahi, balance €1,126.06 se €1,136.34).
+- **Management — USDCHF SELL #57 breakeven:** spot 0.86694
+  par trade entry 0.86825 se ~+13.1 pips par thi, is liye
+  amend_position se SL **0.86825** (breakeven) kar diya,
+  TP **0.86625** dobara bheja aur verify hua (position
+  311083222). NZDUSD BUY pehle se breakeven par hai
+  (+13.1 pips). Baaki: GBPUSD BUY ~+8.7 (+10 se neeche),
+  USDCAD SELL ~+3.4, EURGBP BUY ~+2.6, AUDUSD BUY ~+0.3,
+  EURJPY SELL ~-2.0 pips. Koi idea dead nahi, koi close nahi.
+- **EURUSD BUY S08/S15 skip — TP ke baad chase:** cTrader
+  spot 1.07753, M15 closes 1.07648 → 1.07684 → 1.07751,
+  din ka high 1.07763. Pehli EURUSD BUY ka TP 1.07705
+  hit ho chuka hai; ye wohi move hai, fresh level ya
+  pullback/retest nahi bana — chase re-entry rule par skip.
+- **USDCAD SELL S08/S15 skip — duplicate:** usi pair/
+  direction par S26 TEST SELL 1.44072 pehle se open hai;
+  spot 1.44038, M15 closes neeche hain lekin ye wohi
+  move hai, fresh level nahi.
+- **GBPJPY SELL S69/S29/S71/S22 skip — neckline hold nahi,
+  wrong-side SL:** cTrader spot 207.899; M15 low 207.785
+  ke baad close 207.898 neckline 207.852 ke oopar wapas
+  aa gaya, yani double-top neckline break hold nahi hua.
+  SELL par 10-pip SL ~207.999 sweep highs 208.025/208.049
+  ke neeche parta (wrong-side). Aaj baar baar judged setup
+  hai, material change nahi.
+- **EURJPY SELL S55/S70 skip — duplicate:** #64 S23 TEST
+  SELL 174.225 pehle se open hai; spot 174.240, M15
+  174.168 se bounce kar ke 174.239 close — doosri SELL
+  averaging hoti.
+- **EURGBP BUY S08/S15 + S24 skip — duplicate:** #61
+  S29/S71 TEST BUY 0.83785 open hai; spot 0.83811 din ke
+  high 0.83825 ke qareeb, wohi move hai.
+- **Gold BUY S02/S16 skip — feed level cTrader par nahi,
+  TP ke baad chase:** feed level 3726 / price 3728.2,
+  cTrader spot 3717.39 — ~$11 ka farq, 3726 level cTrader
+  chart par hai hi nahi. #62 gold BUY ka TP 3712.74 hit
+  ho chuka hai aur price us se ~$4.6 oopar hai baghair
+  fresh level/retest ke — gold chase re-entry pehle bhi
+  mehngi pari hai, skip.
+- Baaki pairs glance: GBPUSD 1.28569 (#63 BUY open, +8.7),
+  USDJPY 161.704 TP ke neeche, fresh setup nahi, AUDUSD/
+  NZDUSD par positions open hain. Koi naya S01-S150 setup
+  nahi bana.
+- Correlation log: GBPUSD/NZDUSD/AUDUSD/EURGBP BUY ek taraf,
+  USDCAD/USDCHF/EURJPY SELL — zyada tar USD-short/JPY-long
+  exposure. Filter cancelled hai, sirf log kiya.
+- Verify: get_positions 7 positions, sab ke SL/TP sahi
+  (USDCHF SL ab breakeven 0.86825 / TP 0.86625), koi
+  pending order nahi. Balance **€1,136.34**, equity
+  €1,139.62. Agli clientOrderId -65 hogi.
+- Lesson: 9 triggers mein asal kaam USDCHF breakeven tha —
+  baaki ya open trades ke duplicate thay, ya EURUSD/gold
+  ki tarah TP hit honay ke baad wohi move chase karne ki
+  dawat thi. GBPJPY neckline break close par hold nahi
+  hua; feed trigger hai, entry nahi.
+
+## Live watcher wake (23:00 PKT) — GBPUSD breakeven, USDJPY SELL #65 + GBPJPY BUY #66, 9 triggers duplicate/skip
+
+- Triggers (public feed): GBPUSD BUY h1_bos S16 +
+  round_number_rejection S35, USDJPY SELL ema20_50_cross
+  S26 + h1_bos S16, AUDUSD BUY morning_star S24, USDCAD
+  BUY pin_bar S23, GBPJPY BUY rsi50_cross S69, EURJPY BUY
+  engulfing S08/S15 + fvg_return S13/S57, USDCHF SELL
+  h1_bos S16 + double_top_neckline S22.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,136.34**, equity €1,138.96 final verify par,
+  free margin €1,019.02, 9 positions open (2 nayi mila kar),
+  koi pending order nahi.
+- **Management — GBPUSD BUY #63 breakeven:** spot 1.28592
+  par trade entry 1.28482 se +11.0 pips par thi, is liye
+  amend_position se SL **1.28482** (breakeven) kar diya,
+  TP **1.28682** dobara bheja aur verify hua (position
+  311099272). NZDUSD BUY aur USDCHF SELL pehle se
+  breakeven SL par hain. Baaki: USDCAD SELL ~+4.2,
+  AUDUSD BUY ~+1.8, EURGBP BUY ~+0.4, EURJPY SELL
+  ~-2.4 pips. Koi idea dead nahi, koi close nahi.
+- **Trade #65 — USDJPY SELL S16/S26 TEST** entry **161.734**,
+  SL **161.834**, TP **161.534** (0.01 lot, 10/20 pips,
+  position 311123639). Level comment mein likha: 161.761
+  H1 BOS. cTrader M15 closes 161.931 → 161.844 → 161.817
+  → 161.738 → 161.686, H1 close 161.686 level ke neeche,
+  EMA20/50 cross bhi SELL. Entry level se sirf ~2.7 pips
+  past hai, SL 161.834 level ke oopar sahi side par hai.
+  TEST is liye: clean retest hold nahi bana. Pehli USDJPY
+  SELL ka TP 161.781 hit ho chuka tha; ye us ke baad
+  fresh BOS level hai, material change, chase nahi.
+- **Trade #66 — GBPJPY BUY S69 TEST** entry **207.979**,
+  SL **207.879**, TP **208.179** (0.01 lot, 10/20 pips,
+  position 311123688). Level comment mein likha: 208.049
+  high. cTrader M15 closes 207.828 → 207.904 → 207.968,
+  H1 close oopar, RSI50 cross up confirm. TEST is liye:
+  indicator signal hai, clean retest nahi, aur entry
+  208.025/208.049 rejection highs ke bilkul neeche hai —
+  TP ke liye woh highs break honay hain, note kar liya.
+  Aaj pehle GBPJPY SELL judged tha (wrong-side SL), ab
+  direction flip + fresh RSI trigger material change hai.
+- **GBPUSD BUY S16/S35 skip — duplicate:** #63 BUY
+  1.28482 pehle se open hai (ab breakeven SL par); spot
+  1.28592 wohi move hai, fresh level nahi.
+- **AUDUSD BUY S24 skip — duplicate:** AUDUSD BUY 0.64422
+  pehle se open hai; spot 0.64440 wohi move hai.
+- **USDCAD BUY S23 skip — cTrader par confirm nahi:**
+  spot 1.44030, M15 closes 1.44111 → 1.44098 → 1.44116
+  → 1.44070 → 1.44048 neeche ja rahe hain, pin rejection
+  shift cTrader par nahi bana. Upar se usi pair par SELL
+  1.44072 open hai — counter pin baghair shift ke nahi liya.
+- **EURJPY BUY S08/S15 + S13/S57 skip — open SELL ka hedge,
+  day high ke bilkul neeche:** spot 174.249-174.266, din ka
+  high 174.303 sirf ~4 pips oopar hai, TP us high ke paar
+  parta. #64 S23 TEST SELL 174.225 open hai aur pin high
+  abhi break nahi hua, yani SELL idea dead nahi; BUY
+  lena hedge hota. 174.303 break ho to fresh setup hoga.
+- **USDCHF SELL S16/S22 skip — duplicate:** #57 SELL
+  0.86825 breakeven SL par open hai; spot 0.86685 wohi
+  move hai, fresh level nahi.
+- Baaki pairs glance: gold 3721.96, #62 ka TP 3712.74 hit
+  honay ke baad wohi move hai, fresh level/retest nahi —
+  chase re-entry nahi (22:55 par bhi judged). EURUSD
+  1.07746 TP ke baad wohi move, NZDUSD/EURGBP par
+  positions open hain. Koi naya S01-S150 setup nahi bana.
+- Correlation log: GBPUSD/NZDUSD/AUDUSD/EURGBP/GBPJPY BUY
+  ek taraf, USDCAD/USDCHF/EURJPY/USDJPY SELL — zyada tar
+  USD-short/JPY-mixed exposure. Filter cancelled hai,
+  sirf log kiya.
+- Verify: get_positions 9 positions, sab ke SL/TP sahi
+  (GBPUSD SL ab breakeven 1.28482, USDJPY 161.834/161.534,
+  GBPJPY 207.879/208.179), koi pending order nahi.
+  Balance **€1,136.34**, equity €1,138.96.
+  Agli clientOrderId -67 hogi.
+- Lesson: 11 triggers mein 2 asal fresh TEST setups thay
+  (USDJPY BOS+EMA, GBPJPY RSI flip) — baaki open trades
+  ke duplicate, ek feed pin jo cTrader par tha hi nahi,
+  aur ek EURJPY BUY jo open SELL ko day high ke neeche
+  hedge karta. GBPJPY entry rejection highs ke neeche hai;
+  agar SL gaya to wajah wahi hogi, Friday review mein
+  level-distance ke saath ginna hoga.
+
+## Live watcher wake (23:09 PKT) — GBPJPY breakeven, EURJPY BUY #67, gold feed trigger cTrader par nahi
+
+- Triggers (public feed): XAUUSD BUY asia_break S03/S18
+  (feed level 3733.40, feed price 3741.0) + h1_bos S16
+  (feed level 3734.5).
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,135.02**, equity €1,140.07 final verify par,
+  free margin €1,029.41, 8 positions open (1 nayi mila kar),
+  koi pending order nahi. #64 EURJPY SELL aur #65 USDJPY
+  SELL positions list mein nahi — dono ke SL levels
+  (174.325 / 161.834) M15 highs (174.360 / 161.844) se
+  paar ho chuke hain, balance €1,136.34 se €1,135.02.
+- **Management — GBPJPY BUY #66 breakeven:** spot 208.112
+  par trade entry 207.979 se ~+13.3 pips par thi, is liye
+  amend_position se SL **207.979** (breakeven) kar diya,
+  TP **208.179** dobara bheja aur verify hua (position
+  311123688). NZDUSD BUY, USDCHF SELL aur GBPUSD BUY
+  pehle se breakeven SL par hain. Baaki: USDCAD SELL
+  ~+5.2, AUDUSD BUY ~+4.3, EURGBP BUY ~-0.5 pips.
+  Koi idea dead nahi, koi close nahi.
+- **Gold BUY S03/S18 + S16 skip — feed level cTrader par
+  nahi, TP ke baad chase:** feed 3741.0 / levels
+  3733.40-3734.5, cTrader spot 3725.39 — ~$15.6 ka farq,
+  dono levels cTrader chart par bane hi nahi. cTrader par
+  gold M15 closes 3707.80 → 3719.75 → 3723.78 ke saath
+  oopar hai lekin #62 ka TP 3712.74 hit honay ke baad ye
+  wohi move hai; 3720 round level 23:00 par bhi paar tha
+  aur wahan chase judged tha, ab price aur oopar hai,
+  koi fresh pullback/retest nahi bana — material change
+  nahi, gold chase re-entry nahi li.
+- **Trade #67 — EURJPY BUY S02/S16 TEST** entry **174.346**,
+  SL **174.246**, TP **174.546** (0.01 lot, 10/20 pips,
+  position 311127448). Level comment mein likha: 174.303
+  day high. cTrader M15 close 174.352 day high 174.303 ke
+  oopar, entry level se sirf ~4.3 pips past hai, SL
+  174.246 level ke neeche sahi side par hai. TEST is liye:
+  clean retest hold nahi bana. 23:00 par EURJPY BUY is
+  liye skip hua tha ke pin high 174.303 break nahi hua
+  tha aur #64 SELL open thi — ab high break ho gaya aur
+  SELL SL par band ho chuki hai, ye wohi material change
+  hai jo wahan likha tha, chase nahi.
+- Baaki pairs glance: EURUSD 1.07763 din ke high 1.07778
+  ke qareeb, TP ke baad wohi move, fresh level nahi.
+  USDJPY 161.80, #65 SL ke baad bounce hai, koi fresh
+  BUY/SELL level nahi bana. GBPUSD/NZDUSD/AUDUSD/EURGBP/
+  GBPJPY BUY aur USDCAD/USDCHF SELL positions open hain,
+  koi naya S01-S150 setup nahi bana.
+- Correlation log: GBPUSD/NZDUSD/AUDUSD/EURGBP/GBPJPY/
+  EURJPY BUY ek taraf, USDCAD/USDCHF SELL — zyada tar
+  USD-short/JPY-short exposure. Filter cancelled hai,
+  sirf log kiya.
+- Verify: get_positions 8 positions, sab ke SL/TP sahi
+  (GBPJPY SL ab breakeven 207.979 / TP 208.179, EURJPY
+  174.246/174.546), koi pending order nahi.
+  Balance **€1,135.02**, equity €1,140.07.
+  Agli clientOrderId -68 hogi.
+- Lesson: gold feed phir cTrader se ~$15.6 oopar tha aur
+  us ke Asia/H1 levels chart par thay hi nahi — feed
+  trigger hai, entry nahi. Asal kaam GBPJPY breakeven
+  aur EURJPY day-high break tha, jo 23:00 wali shart
+  (174.303 break) poori honay par liya gaya.
+
+## Live watcher wake (23:15 PKT) — USDJPY BUY #68 TEST, 8 triggers duplicate/hedge skip
+
+- Triggers (public feed): USDJPY BUY RSI bounce S55/S70 +
+  BB mean reversion S31/S56 + engulfing S08/S15, AUDUSD BUY
+  EMA cross S66/S54 + RSI50 S69 + RSI divergence S28 +
+  double-bottom neckline S22, USDCAD SELL MACD flip S29/S71,
+  GBPJPY BUY MACD flip S29/S71, EURGBP SELL engulfing
+  S08/S15 + evening star S24.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,135.02**, equity €1,139.25 final verify par,
+  free margin €1,019.31, 9 positions open (1 nayi mila kar),
+  koi pending order nahi.
+- Management: koi naya breakeven nahi — NZDUSD BUY +14.8,
+  USDCHF SELL +14.0, GBPUSD BUY +13.3 pehle se breakeven SL
+  par hain, GBPJPY BUY +8.3 bhi breakeven par hai. Baaki
+  USDCAD SELL +5.4, AUDUSD BUY +2.7, EURGBP BUY +0.6,
+  EURJPY BUY -0.6 pips. Koi idea dead nahi, koi close nahi.
+- **Trade #68 — USDJPY BUY S08/S15+S55 TEST** entry
+  **161.753**, SL **161.653**, TP **161.953** (0.01 lot,
+  10/20 pips, position 311129557). Level comment mein
+  likha: 161.669 sweep low. cTrader M15 low 161.669 sweep
+  ke baad engulfing close 161.769, RSI bounce aur BB mean
+  reversion bhi BUY — teen families ek hi move par, is
+  liye ek hi trade, baaki do duplicate ginay. SL sweep
+  low ke neeche sahi side par hai. TEST is liye: H4 trend
+  neeche hai (162.138 se gira), ye counter-trend bounce
+  hai, clean retest hold nahi bana, aur TP 161.953 ke
+  qareeb 161.93-161.97 resistance cluster hai — note kar
+  liya. #65 SELL SL ke baad direction flip + closed
+  engulfing material change hai, chase nahi.
+- **AUDUSD BUY x4 skip — duplicate:** AUDUSD BUY 0.64422
+  pehle se open hai; spot 0.64449 wohi move hai. Neckline
+  0.64466 cTrader par abhi break bhi nahi hua, aur S54
+  confirmation-only hai.
+- **USDCAD SELL S29/S71 skip — duplicate:** SELL 1.44072
+  open hai, spot 1.44018 wohi move hai.
+- **GBPJPY BUY S29/S71 skip — duplicate:** #66 BUY 207.979
+  breakeven SL par open hai, spot 208.062 wohi move hai.
+- **EURGBP SELL S08/S15 + S24 skip — open BUY ka hedge:**
+  M15 bearish engulfing close 0.83784 highs 0.83817 par
+  bana, lekin H1/H4 trend oopar hai aur #61 BUY 0.83785
+  open hai, idea dead nahi (spot 0.83791). SELL lena
+  hedge hota; BUY ka SL 0.83685 jaye to fresh setup hoga.
+- Baaki pairs glance: EURUSD 1.07770 din ke high 1.07778
+  ke qareeb, TP ke baad wohi move (23:09 par judged).
+  Gold 3725.53, TP ke baad wohi move, fresh level/retest
+  nahi — chase nahi. GBPUSD/NZDUSD/EURJPY BUY aur USDCHF
+  SELL positions open hain. Koi naya S01-S150 setup nahi.
+- Correlation log: GBPUSD/NZDUSD/AUDUSD/EURGBP/GBPJPY/
+  EURJPY/USDJPY BUY ek taraf, USDCAD/USDCHF SELL — zyada
+  tar USD-short/JPY-mixed exposure. Filter cancelled hai,
+  sirf log kiya.
+- Verify: get_positions 9 positions, sab ke SL/TP sahi
+  (USDJPY 161.653/161.953), koi pending order nahi.
+  Balance **€1,135.02**, equity €1,139.25.
+  Agli clientOrderId -69 hogi.
+- Lesson: 11 triggers mein ek asal fresh setup tha
+  (USDJPY sweep + engulfing) — baaki open trades ke
+  duplicate ya EURGBP ki tarah open BUY ko hedge karne
+  wali counter candle thi. USDJPY TP resistance cluster
+  ke bilkul neeche hai; agar wahan ruk gaya to wajah wahi
+  hogi, Friday review mein ginna hoga.
+
+## Live watcher wake (23:30 PKT) — EURJPY SELL #69, GBPJPY SELL #70, gold SELL #71, 7 triggers hedge skip
+
+- Triggers (public feed): GBPUSD SELL RSI bounce S55/S70 +
+  BB mean reversion S31/S56, AUDUSD SELL S31/S56 + round
+  number S35, USDCAD BUY MACD flip S29/S71 + S31/S56 + S35,
+  GBPJPY SELL S31/S56, EURJPY SELL S31/S56, USDCHF BUY
+  pin bar S23, XAUUSD SELL S55/S70 + S31/S56 (feed 3740.9).
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,134.24**, equity €1,136.33 final verify par,
+  free margin €981.91, 10 positions open (3 nayi mila kar),
+  koi pending order nahi. #66 GBPJPY BUY (breakeven SL
+  207.979) aur #67 EURJPY BUY (SL 174.246) positions list
+  mein nahi — dono band ho chuki hain, balance €1,135.02
+  se €1,134.24.
+- Management: koi naya breakeven nahi — NZDUSD BUY +14,
+  USDCHF SELL +14.3, GBPUSD BUY +9.1 pehle se breakeven SL
+  par hain. Baaki AUDUSD BUY ~+0.5, EURGBP BUY +2,
+  USDCAD SELL -3.7, USDJPY BUY -1 pip. Koi idea dead nahi,
+  koi close nahi.
+- **Trade #69 — EURJPY SELL S31/S56 TEST** entry **174.266**,
+  SL **174.366**, TP **174.066** (0.01 lot, 10/20 pips,
+  position 311134717). Level comment mein likha: 174.361
+  spike high. cTrader M15 high 174.361 close 174.340, phir
+  bearish close 174.262 — 174.303 day high ke neeche wapas,
+  failed break + BB mean reversion. SL spike high ke oopar
+  sahi side par hai. TEST is liye: H1 trend oopar hai, ye
+  counter-trend fade hai, clean retest hold nahi bana.
+  #67 BUY SL ke baad direction flip + bearish close
+  material change hai.
+- **Trade #70 — GBPJPY SELL S31/S56 TEST** entry **207.922**,
+  SL **208.022**, TP **207.722** (0.01 lot, 10/20 pips,
+  position 311134725). Level comment mein likha: 208.049
+  rejection high. cTrader M15 spike 208.118 close 208.075,
+  phir bearish close 207.954 — 208.025/208.049 highs ke
+  neeche wapas. Note: entry neeche fill honay se SL 208.022
+  rejection high 208.049 se thora neeche hai, retest SL ko
+  choo sakta hai — Friday review mein ginna hoga. TEST is
+  liye: counter-trend fade, clean retest hold nahi bana.
+  #66 BUY breakeven band honay ke baad direction flip
+  material change hai.
+- **Trade #71 — XAUUSD SELL S31/S56+S55 TEST** entry
+  **3716.25**, SL **3720.25**, TP **3708.25** (volume 100,
+  1 oz, SL $4 / TP $8, position 311134737). Level comment
+  mein likha: 3726.61 spike high. Feed 3740.9 cTrader se
+  ~$25 oopar tha, is liye feed level nahi liya — trade
+  cTrader par verify ki: M15 spike 3726.61 close 3723.52,
+  phir bearish close 3716.49, RSI/BB rejection shift asal
+  chart par bana. TEST is liye: H1 trend oopar hai, counter-
+  trend fade hai, aur $4 SL spike high 3726.61 se neeche
+  hai — retest risk note kar liya.
+- **GBPUSD SELL S55/S70 + S31/S56 skip — open BUY ka hedge:**
+  spot 1.28569, #63 BUY 1.28482 breakeven SL par +9.1 pips
+  par hai, idea dead nahi. SELL lena hedge hota.
+- **AUDUSD SELL S31/S56 + S35 skip — open BUY ka hedge:**
+  spot 0.64417, M15 high 0.64485 round 0.645 ke neeche
+  raha; AUDUSD BUY 0.64422 open hai, idea dead nahi.
+- **USDCAD BUY S29/S71 + S31/S56 + S35 skip — open SELL ka
+  hedge:** spot 1.44124, M15 close 1.44102 round 1.44 ke
+  oopar wapas aaya lekin SELL 1.44072 open hai aur us ka
+  SL 1.44172 abhi break nahi hua — BUY hedge hota.
+- **USDCHF BUY S23 skip — open SELL ka hedge:** spot
+  0.86684, pin low 0.86653; #57 SELL 0.86825 breakeven SL
+  par +14.3 pips par hai, idea dead nahi.
+- Baaki pairs glance: EURUSD 1.07752 din ke high 1.07789
+  ke qareeb, TP ke baad wohi move, fresh level nahi.
+  USDJPY/NZDUSD/EURGBP par positions open hain. Koi naya
+  S01-S150 setup nahi bana.
+- Correlation log: NZDUSD/EURGBP/GBPUSD/AUDUSD/USDJPY BUY
+  ek taraf, USDCAD/USDCHF/EURJPY/GBPJPY/gold SELL — JPY
+  aur gold fade ek hi spike-rejection move hai. Filter
+  cancelled hai, sirf log kiya.
+- Verify: get_positions 10 positions, sab ke SL/TP sahi
+  (EURJPY 174.366/174.066, GBPJPY 208.022/207.722, gold
+  3720.25/3708.25), koi pending order nahi.
+  Balance **€1,134.24**, equity €1,136.33.
+  Agli clientOrderId -72 hogi.
+- Lesson: 12 triggers mein 3 asal fresh setups thay —
+  teeno spike high se rejection ke baad direction flip
+  thay (EURJPY/GBPJPY/gold), baaki open trades ke opposite
+  hedge thay. Gold feed phir ~$25 oopar tha; trade sirf
+  cTrader ke apne 3726.61 rejection par li gayi.
+
+## Live watcher wake (23:32 PKT) — XAUUSD BUY pin bar S23 skip, koi trade nahi
+
+- Trigger (public feed): XAUUSD BUY pin_bar S23, level
+  3740.20, feed price 3743.8.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,134.24**, equity €1,135.41, free margin
+  €980.99, 10 positions open, koi pending order nahi.
+- Management: koi naya breakeven nahi — NZDUSD BUY +14.1,
+  USDCHF SELL +13.3, GBPUSD BUY +8.1 pehle se breakeven SL
+  par hain. Baaki AUDUSD BUY +0.6, EURGBP BUY +2.3,
+  USDCAD SELL -5.2, USDJPY BUY -1.0, EURJPY SELL -0.9,
+  GBPJPY SELL -1.8 pips, gold SELL -$1.40. Koi idea dead
+  nahi, koi close nahi.
+- **XAUUSD BUY S23 skip — feed level cTrader par nahi,
+  open SELL ka hedge:** feed 3743.8 cTrader spot 3717.65
+  se ~$26 oopar hai, level 3740.20 chart par bana hi nahi
+  (din ka high 3726.61 hai). cTrader par pin bar bhi nahi
+  bana: aakhri band M15 3723.72 se 3716.49 bearish
+  rejection close tha (usi par 23:30 par SELL #71 liya
+  gaya), chalti M15/M5 candle 3716.28 open, 3715.01 low,
+  3717.43 close — neeche wick body se dugni nahi, S23 ki
+  shart poori nahi hoti. BUY lena open gold SELL #71
+  (entry 3716.25, SL 3720.25, TP 3708.25) ka hedge hota,
+  aur us ka idea dead nahi — SL abhi hit nahi hua.
+  Gold kabhi public feed se akela trade nahi hota.
+- Baaki pairs glance: sirf EURUSD par position nahi hai;
+  spot 1.07748 din ke high 1.07789 ke qareeb hai, M15
+  closes 1.07763 / 1.07769 / 1.07751 — TP ke baad wohi
+  move hai, fresh level/break nahi bana (23:09 aur 23:30
+  par judged). Baaki 9 pairs par positions open hain aur
+  koi naya S01-S150 setup nahi bana; USDCAD BUY wali
+  harkat 23:30 par open SELL ke hedge ke tor par judged
+  thi, SL 1.44172 abhi break nahi hua.
+- Correlation log: NZDUSD/AUDUSD/EURGBP/GBPUSD/USDJPY BUY
+  ek taraf, USDCAD/USDCHF/EURJPY/GBPJPY/gold SELL doosri
+  taraf. Filter cancelled hai, sirf log kiya.
+- Verify: get_positions 10 positions, sab ke SL/TP sahi,
+  koi pending order nahi. Balance **€1,134.24**,
+  equity €1,135.41. Agli clientOrderId -72 hogi.
+- Lesson: gold feed phir cTrader se ~$26 oopar tha aur
+  us ka pin-bar level chart par tha hi nahi — feed sirf
+  trigger hai, entry nahi. Asal chart par rejection
+  candle ke baad SELL #71 chal raha hai; us ke khilaf
+  BUY hedge hota, setup nahi.
+# 2026-12-16 journal
+
+## Live watcher wake (00:15 PKT) — management only, session rule, koi nayi entry nahi
+
+- Triggers (public feed, entries_allowed=false): EURUSD SELL
+  rsi_bounce S55/S70, EURUSD BUY pin_bar S23, GBPUSD BUY
+  pin_bar S23, USDCAD SELL rsi50_cross S69, USDCAD SELL
+  equal_highs_sweep S49, XAUUSD SELL round_number_rejection
+  S144, XAUUSD BUY fvg_return S13/S57.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,133.42**, equity €1,134.82, free margin
+  €1,001.63, 8 positions open, koi pending order nahi.
+- Management: koi naya breakeven nahi — NZDUSD BUY 0.53529
+  +10.1 pips aur EURGBP SELL 0.86825 +14.0 pips pehle se
+  breakeven SL par hain. Baaki USDJPY BUY +6.7, USDCHF BUY
+  +2.0, EURJPY SELL +1.7, GBPJPY SELL -0.5, AUDUSD BUY
+  -1.3 pips, gold SELL 3716.25 +$1.29 (gold breakeven
+  +$4 par lagta hai). Koi idea dead nahi, koi close nahi.
+- **Sab 7 triggers skip — session rule:** 00:15 PKT entry
+  window 12:30-23:00 PKT se bahar hai, entries_allowed
+  false hai, is liye setup kitna bhi acha ho nayi entry
+  nahi li gayi. Gold feed 3732.9 cTrader spot 3714.83 se
+  ~$18 oopar bhi tha — gold feed se akela kabhi trade
+  nahi hota.
+- Verify: get_positions 8 positions, sab ke SL/TP sahi,
+  koi pending order nahi. Balance **€1,133.42**,
+  equity €1,134.82.
+
+## Live watcher wake (2026-12-16 07:27 PKT) — management only, session rule, koi nayi entry nahi
+
+- Triggers (public feed, entries_allowed=false): USDJPY BUY
+  bb_mean_reversion S31/S56, USDJPY BUY equal_lows_sweep S49,
+  AUDUSD SELL h1_bos S16, AUDUSD SELL prev_day_break S05/S19,
+  USDCAD BUY m15_swing_break S02/S16, EURJPY SELL
+  ema20_50_cross S26, EURJPY SELL round_number_rejection S35,
+  USDCHF BUY m15_swing_break S02/S16, NZDUSD SELL
+  m15_swing_break S02/S16, EURGBP SELL rsi50_cross S69,
+  XAUUSD SELL m15_swing_break S02/S16, XAUUSD SELL
+  round_number_rejection S144.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,128.17**, equity €1,128.14, free margin
+  €1,108.86, 2 positions open, koi pending order nahi.
+- Management: koi breakeven move nahi — USDJPY BUY 161.753
+  spot bid 161.814 par +6.1 pips (< +10), EURGBP BUY 0.83785
+  bid 0.83788 par +0.3 pips. Dono ke SL/TP sahi hain.
+  Koi idea dead nahi, koi close nahi.
+- **Sab 12 triggers skip — session rule:** 07:27 PKT entry
+  window 12:30-23:00 PKT se bahar hai, entries_allowed
+  false hai, is liye nayi entry nahi li gayi.
+- Verify: get_positions 2 positions, koi pending order
+  nahi. Balance **€1,128.17**, equity €1,128.14.
+
+## Live watcher wake (2026-12-16 08:27 PKT) — management only, session rule, koi nayi entry nahi
+
+- Triggers (public feed, entries_allowed=false): USDJPY BUY
+  engulfing S08/S15, AUDUSD BUY rsi_divergence S28,
+  USDCAD BUY engulfing S08/S15, GBPJPY BUY macd_flip
+  S29/S71, USDCHF BUY h1_bos S16.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,129.23**, equity €1,128.82, free margin
+  €1,118.82, 1 position open, koi pending order nahi.
+  Spot check feed se qareeb tha: USDJPY 161.926,
+  AUDUSD 0.64267, USDCAD 1.44366, GBPJPY 207.666,
+  USDCHF 0.86931.
+- Management: koi breakeven move nahi — EURGBP BUY
+  0.83785 bid 0.83775 par -1.0 pip hai (< +10), SL
+  0.83685 / TP 0.83985 sahi hain. Idea dead nahi,
+  koi close nahi.
+- **Sab 5 triggers skip — session rule:** 08:27 PKT entry
+  window 12:30-23:00 PKT se bahar hai, entries_allowed
+  false hai, is liye nayi entry nahi li gayi.
+- Verify: get_positions 1 position, koi pending order
+  nahi. Balance **€1,129.23**, equity €1,128.82.
+
+## Live watcher wake (2026-12-16 09:33 PKT) — management only, session rule, koi nayi entry nahi
+
+- Triggers (public feed, entries_allowed=false): GBPUSD SELL
+  m15_swing_break S02/S16, USDJPY BUY pin_bar S23, USDJPY
+  SELL round_number_rejection S35, AUDUSD SELL rsi50_cross
+  S69, USDCAD SELL rsi_divergence S28, USDCAD BUY pin_bar
+  S23, GBPJPY SELL rsi50_cross S69, GBPJPY SELL engulfing
+  S08/S15, EURJPY SELL round_number_rejection S35, USDCHF
+  BUY engulfing S08/S15, USDCHF BUY prev_day_break S05/S19,
+  NZDUSD BUY rsi_divergence S28, EURGBP BUY rsi50_cross S69,
+  EURGBP BUY engulfing S08/S15, XAUUSD SELL pin_bar S23.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,129.23**, equity €1,129.03, free margin
+  €1,119.03, 1 position open, koi pending order nahi.
+  Spot check feed se qareeb tha; gold cTrader 3687.27,
+  feed 3711.0 se ~$23.7 neeche tha.
+- Management: koi breakeven move nahi — EURGBP BUY
+  0.83785 bid 0.83793 par +0.8 pip hai (< +10), SL
+  0.83685 / TP 0.83985 sahi hain. Idea dead nahi,
+  koi close nahi.
+- **Sab 15 triggers skip — session rule:** 09:33 PKT entry
+  window 12:30-23:00 PKT se bahar hai, entries_allowed
+  false hai, is liye nayi entry nahi li gayi.
+- Verify: get_positions 1 position, koi pending order
+  nahi. Balance **€1,129.23**, equity €1,129.03.
+
+## Morning scan (2026-12-16 09:34 PKT) — management only, session rule, koi nayi entry nahi
+
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,129.23**, equity €1,129.01, free margin
+  €1,119.01, 1 position open, koi pending order nahi.
+  Aaj (Wed) nayi entries: **0** — session rule ke tehat
+  entries sirf 12:30-23:00 PKT, ye scan management-only hai.
+- Overnight band trades (deals se verify, Wed 00:03-08:15
+  PKT, 8 band, net **-€4.91**): USDCAD SELL 1.44072 SL
+  -€0.72; gold SELL 3716.25 SL 3720.30 par -€3.94;
+  GBPJPY SELL 207.922 SL -€0.87; AUDUSD BUY 0.64422 SL
+  -€0.98; EURJPY SELL 174.266 TP +€0.98; USDCHF SELL
+  0.86825 breakeven -€0.41 (swap/commission); NZDUSD BUY
+  0.53529 breakeven -€0.03; USDJPY BUY 161.753 TP
+  161.955 par +€1.06. Matlab: 2 TP, 4 SL, 2 breakeven.
+  Gold ka ek SL (-€3.94) raat ka sab se bara nuqsan tha —
+  baaki sab mila kar sirf -€0.97.
+- Management: sirf EURGBP BUY 0.83785 (S29/S71 TEST, level
+  0.83803) open hai, spot bid 0.83793 par +0.8 pips —
+  +10 pips wali breakeven shart poori nahi, SL 0.83685 /
+  TP 0.83985 sahi hain. Idea dead nahi, koi close nahi,
+  koi breakeven move nahi.
+- **Koi nayi entry nahi — session rule:** 09:34 PKT entry
+  window 12:30-23:00 PKT se bahar hai. Agli entry window
+  12:30 PKT par khulegi, London scan 13:27 PKT hai.
+- Verify: get_positions 1 position, koi pending order
+  nahi. Balance **€1,129.23**, equity €1,129.01.
+- Lesson: raat bhar ke purane trades mein TP sirf 2 aaye,
+  gold SL ne raat ka result kharab kiya. Session rule ka
+  faida saaf hai — dead session mein nayi entries nahi,
+  sirf purane trades manage hue.
+
+## Live watcher wake (13:27 PKT) — London window, 11 trades liye
+
+- Triggers (public feed, entries_allowed=true, 28): EURUSD
+  SELL asia_break/bb_squeeze/evening_star/m15_swing, GBPUSD
+  SELL prev_day_break, USDJPY BUY asia_break + SELL
+  rsi_divergence, AUDUSD SELL asia_break, USDCAD BUY
+  asia_break/bb_squeeze/h1_bos/prev_day_break, GBPJPY SELL
+  h1_bos/prev_day_break, EURJPY SELL rsi50/bb_mean_reversion/
+  engulfing, USDCHF BUY macd_flip/bb_squeeze, NZDUSD SELL
+  asia_break/prev_day_break + BUY rsi_divergence, EURGBP
+  SELL sweep + BUY pin_bar/h1_bos/prev_day_break, XAUUSD
+  BUY sweep + SELL round_number_rejection.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,131.31**, 0 positions open (purani EURGBP
+  BUY band ho chuki thi), koi pending order nahi. Sab 11
+  pairs ke spot + M15/H1 trendbars check kiye. Gold
+  cTrader par 3670.83 tha, feed 3693.3 se ~$22.5 neeche —
+  gold triggers feed par thay, cTrader par nahi.
+- **11 trades liye** (forex 0.01 lot, sab SL 10 / TP 20
+  pips, 1:2 R:R, label MUSE-DAILY, numbering
+  MUSE-DAILY-20261216-01 se -11):
+  1. EURUSD SELL S24 TEST evening_star, level 1.07446,
+     entry 1.07228, SL 1.07328, TP 1.07028.
+  2. USDJPY BUY S03/S18 CLEAN asia_break, level 162.124,
+     entry 162.144, SL 162.044, TP 162.344 — M15 retest
+     low 162.127 level ke oopar hold hua.
+  3. AUDUSD SELL S03/S18 TEST asia_break, level 0.64115,
+     entry 0.64034, SL 0.64134, TP 0.63834.
+  4. USDCAD BUY S03/S18 TEST asia_break, level 1.44507,
+     entry 1.44544, SL 1.44444, TP 1.44744.
+  5. USDCAD BUY S16 TEST h1_bos, level 1.44463,
+     entry 1.44546, SL 1.44446, TP 1.44746.
+  6. EURJPY SELL S08/S15 TEST engulfing, level 174.133,
+     entry 173.853, SL 173.953, TP 173.653.
+  7. EURJPY SELL S31/S56 TEST bb_mean_reversion,
+     level 174.072, entry 173.864, SL 173.964, TP 173.664.
+  8. USDCHF BUY S29/S71 TEST macd_flip, level-less,
+     entry 0.87132, SL 0.87032, TP 0.87332.
+  9. NZDUSD SELL S03/S18 TEST asia_break, level 0.53405,
+     entry 0.53356, SL 0.53456, TP 0.53156.
+  10. NZDUSD SELL S05/S19 TEST prev_day_break,
+      level 0.53416, entry 0.53355, SL 0.53455, TP 0.53155.
+  11. EURGBP SELL S01/S04 TEST sweep, level 0.84029,
+      entry 0.83967, SL 0.84067, TP 0.83767 — price ne
+      0.84043 sweep karke wapas neeche close diya.
+  Correlation note: USD-strong basket hai (EURUSD/AUDUSD/
+  NZDUSD SELL, USDCAD/USDCHF BUY) — rule ke mutabiq log
+  kiya, skip nahi kiya. 1 CLEAN, 10 TEST (1 level-less).
+- **Skip kiye gaye triggers, wajah ke saath:** EURUSD
+  asia_break/m15_swing/bb_squeeze SELL — price level se
+  10+ pips neeche ja chuka tha, 10-pip SL broken level
+  ke ghalat side par parta (wrong-side SL rule), sirf
+  evening_star TEST liya. GBPUSD prev_day_break SELL —
+  level 1.28139 se ~38 pips neeche, 20-pip limit se
+  bahar. GBPJPY h1_bos/prev_day_break SELL — level se
+  22-28 pips neeche, 20-pip limit se bahar. USDJPY SELL
+  rsi_divergence aur NZDUSD BUY rsi_divergence — liye
+  gaye break trades ke opposite hedge thay, skip.
+  USDCAD bb_squeeze/prev_day_break aur EURJPY rsi50 —
+  2 trades/pair cap poora ho gaya tha. USDCHF
+  bb_squeeze BUY — level 0.87109 se sirf ~0.3 pip oopar,
+  marginal break rule. EURGBP BUY h1_bos/prev_day_break
+  — 12-13 pips past level, SL level ke ghalat side par;
+  pin_bar BUY cTrader M15 par confirm nahi hua (rejection
+  candle thi). XAUUSD dono triggers — cTrader gold
+  3670.83 feed levels 3690.5/3700 se bohat door, gold
+  feed se akela kabhi trade nahi hota; cTrader par koi
+  saaf gold setup nahi tha.
+- Verify: get_positions 11 positions, sab ke SL/TP sahi
+  (10/20 pips), koi pending order nahi. Balance
+  **€1,131.31**, equity €1,130.08, free margin €999.54.
+
+## Live watcher wake (13:28 PKT, Wed 2026-12-16) — GBPUSD SELL liya
+
+- Trigger (public feed, entries_allowed=true): GBPUSD SELL
+  asia_break S03/S18, Asia level 1.27778, feed price 1.2776.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,131.31**, 11 positions open (13:27 wale),
+  koi pending order nahi. GBPUSD cTrader spot 1.27705 —
+  level se 7.3 pips neeche (20-pip limit ke andar, 1 pip
+  se zyada, marginal nahi). M15 closes level ke neeche
+  thay (1.27696, 1.27747), M5 retest high 1.27791 reject
+  hua, H1/H4 downtrend. SL 1.27803 level ke oopar
+  (sahi side) parta hai, normal retest SL nahi marega.
+- Management: koi breakeven nahi — sab 11 open trades
+  +10 pips se neeche thay (sab se zyada USDCHF BUY
+  +4.7 pips). Koi idea dead nahi, koi close nahi.
+- **Trade liya:** GBPUSD SELL S03/S18 TEST asia_break,
+  level 1.27778, entry 1.27703, SL 1.27803 (10 pips),
+  TP 1.27503 (20 pips), 0.01 lot, label MUSE-DAILY,
+  clientOrderId MUSE-DAILY-20261216-12. TEST is liye ke
+  entry retest par nahi, break ke 7.5 pips baad hai.
+  Correlation: USD-strong basket mein ek aur SELL —
+  log kiya, skip nahi kiya. Baaki 10 pairs abhi 13:27
+  wake par judge ho chuke thay, koi naya setup nahi;
+  gold cTrader 3672.19 par koi saaf setup nahi.
+- Verify: get_positions 12 positions, sab ke SL/TP sahi,
+  koi pending order nahi. Balance **€1,131.31**,
+  equity €1,130.88, free margin €988.43.
+
+## London scan (13:27 PKT, Wed 2026-12-16) — watcher ke 12 trades, scan ne duplicate nahi liya
+
+- Balance **€1,131.31**, equity €1,130.96, login
+  5944336 demo. Purani EURGBP BUY TP par band hui,
+  net +€2.08. Sab 11 pairs H4/H1/M15/M5 scan kiye —
+  London mein USD strong move tha.
+- Live watcher usi waqt 12 trades le chuka tha (IDs
+  MUSE-DAILY-20261216-01 se -12: EURUSD SELL 1.07228,
+  USDJPY BUY 162.144 CLEAN, AUDUSD SELL 0.64034,
+  USDCAD BUY 1.44544/1.44546, EURJPY SELL
+  173.853/173.864, USDCHF BUY 0.87132, NZDUSD SELL
+  0.53356/0.53355, EURGBP SELL 0.83967, GBPUSD SELL
+  1.27703; sab SL 10 / TP 20 pips, 1 CLEAN + 11 TEST).
+  Mere scan candidates inhi pair/direction par thay,
+  anti-duplicate rule par scan ne koi nayi entry nahi
+  li. EURUSD order koshish par clientOrderId watcher
+  ke -01 se takraya — cTrader ne original order wapas
+  diya, duplicate nahi bana.
+- GBPJPY Asia low se 33+ pips neeche (20-pip limit se
+  bahar) aur gold Asia low/prev day low ke paas
+  wrong-side SL ke saath tha — dono par valid setup
+  nahi, skip. Management: koi trade +10 pips par nahi
+  tha, koi breakeven/close nahi. Verify: 12 positions
+  open, sab SL/TP sahi, koi pending order nahi.
+
+## Live watcher wake (13:30 PKT) — 4 TEST trades liye
+
+- Triggers (public feed, entries_allowed=true, 20): EURUSD
+  SELL macd_flip S29/S71 + pin_bar S23, GBPUSD BUY
+  bb_mean_reversion S31/S56, USDJPY SELL rsi_bounce
+  S55/S70, AUDUSD BUY bb_mean_reversion S31/S56, USDCAD
+  BUY macd_flip S29/S71, GBPJPY BUY sweep S01/S04 +
+  bb_mean_reversion S31/S56 + round_number_rejection S35,
+  EURJPY SELL ema9_21_cross S66/S54 + m15_swing_break
+  S02/S16, USDCHF SELL sweep/rsi_bounce/bb_mean_reversion,
+  NZDUSD BUY rsi_bounce/bb_mean_reversion, EURGBP SELL
+  rsi_bounce/bb_mean_reversion/engulfing S08/S15, XAUUSD
+  SELL pin_bar S23.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,131.31**, 12 positions open (13:27/13:28
+  walay), koi pending order nahi. Sab 11 pairs ke spot
+  check kiye; EURUSD, GBPJPY, EURGBP, XAUUSD ke M15
+  trendbars bhi. Gold cTrader par 3671.48 tha, feed
+  3693.1 / level 3695.5 se ~$22-24 neeche.
+- Management: koi breakeven nahi — sab 12 open trades
+  +10 pips se neeche thay (sab se zyada USDCHF BUY
+  +4.8 pips). Koi idea dead nahi, koi close nahi.
+- **4 trades liye** (forex 0.01 lot, sab SL 10 / TP 20
+  pips, 1:2 R:R, label MUSE-DAILY, numbering
+  MUSE-DAILY-20261216-13 se -16, sab TEST):
+  13. EURUSD SELL S29/S71 TEST macd_flip, level-less,
+      entry 1.07243, SL 1.07343, TP 1.07043.
+  14. GBPJPY BUY S35 TEST round_number_rejection,
+      level 207.000, entry 207.055, SL 206.955,
+      TP 207.255 — M15 low 206.992 ne 207 round number
+      reject kiya, counter-trend TEST hai.
+  15. GBPJPY BUY S31/S56 TEST bb_mean_reversion,
+      level 207.067, entry 207.051, SL 206.951,
+      TP 207.251.
+  16. EURGBP SELL S08/S15 TEST engulfing, level
+      0.84040, entry 0.83962, SL 0.84062, TP 0.83762 —
+      M15 bearish engulfing 0.84043 high se confirm hua.
+  Correlation note: GBPJPY BUY, GBPUSD SELL aur EURJPY
+  SELL ke khilaf JPY-weak side hai — log kiya, skip
+  nahi kiya. 0 CLEAN, 4 TEST (1 level-less).
+- **Skip kiye gaye triggers, wajah ke saath:** EURUSD
+  pin_bar SELL — level 1.07354 se price 11+ pips neeche
+  ja chuka tha, 10-pip SL level ke ghalat side par
+  parta (wrong-side SL rule), macd TEST liya. GBPUSD
+  BUY, USDJPY SELL, AUDUSD BUY, USDCHF SELL (teeno),
+  NZDUSD BUY (dono) — sab open trades ke opposite
+  hedge thay, skip. USDCAD BUY macd, EURJPY SELL
+  (dono) — 2 trades/pair cap poora ho gaya tha; EURJPY
+  ema cross S66/S54 waisay bhi S54 confirmation-only
+  hai. GBPJPY sweep BUY — 2 trades/pair cap poora,
+  round + bb liye. EURGBP rsi_bounce/bb SELL — cap
+  poora, engulfing liya. XAUUSD pin_bar SELL — cTrader
+  gold 3671.48 feed level 3695.5 se bohat door, gold
+  feed se akela kabhi trade nahi hota; cTrader M15 par
+  koi saaf gold setup nahi tha.
+- Verify: get_positions 16 positions, sab ke SL/TP
+  sahi (10/20 pips), koi pending order nahi. Balance
+  **€1,131.31**, equity €1,130.65, free margin €944.38.
+
+## 2026-12-16 Live watcher wake (13:31 PKT) — 2 TEST trades liye
+
+- Triggers (entries_allowed=true): EURUSD SELL prev_day_break
+  S05/S19 level 1.07285, GBPJPY SELL asia_break S03/S18 level
+  207.085, USDCHF BUY asia_break S03/S18 level 0.87114,
+  XAUUSD SELL asia_break S03/S18 level 3690.5.
+- cTrader verify: login 5944336 demo, balance **€1,131.31**,
+  16 positions open. EURUSD 1.07232, GBPJPY 207.067, USDCHF
+  0.87171, gold 3669.80 (feed level se ~$20.7 neeche).
+  Management: koi trade +10 pips par nahi tha, koi breakeven
+  ya close nahi.
+- **Trades liye** (0.01 lot, SL 10 / TP 20 pips, dono TEST):
+  17. EURUSD SELL S05/S19 prev_day_break, level 1.07285,
+      entry 1.07219, SL 1.07319, TP 1.07019.
+  18. USDCHF BUY S03/S18 asia_break, level 0.87114,
+      entry 0.87181, SL 0.87081, TP 0.87381.
+  Correlation: USD-strong basket — log kiya, skip nahi kiya.
+- **Skip:** GBPJPY SELL — open GBPJPY BUY trades ke opposite
+  hedge. XAUUSD SELL — cTrader gold feed level se bohat door,
+  koi saaf setup nahi.
+- Verify: 18 positions, SL/TP sahi, koi pending order nahi.
+  Balance **€1,131.31**, equity €1,131.78.
+
+## 2026-12-16 Live watcher wake (13:32 PKT) — XAUUSD BUY trigger skip, koi trade nahi
+
+- Trigger (entries_allowed=true): XAUUSD BUY bb_mean_reversion
+  S31/S56, level 3691.12, feed price 3690.6.
+- cTrader verify: login 5944336 demo, balance **€1,131.31**,
+  equity €1,132.58, 18 positions open, koi pending order
+  nahi. Gold cTrader par 3666.17 — feed level se ~$25
+  neeche; gold feed se akela kabhi trade nahi hota. cTrader
+  M15/M5/H1 neeche thay, last M15 close 3666.17 aur low
+  3665.89 naya low tha, koi mean-reversion shift candle
+  confirm nahi hui.
+- Management: koi trade +10 pips par nahi tha (sab se zyada
+  GBPJPY BUY takreeban +5.5 pips), koi breakeven ya close nahi.
+- **Skip:** XAUUSD BUY — feed/cTrader farq aur cTrader par
+  setup confirm nahi. Baaki 10 pairs 13:27-13:31 wakes par
+  judge ho chuke thay, koi naya setup nahi.
+- Verify: 18 positions, SL/TP sahi, balance **€1,131.31**.
+
+## 2026-12-16 Live watcher wake (13:33 PKT) — USDCAD pin_bar skip
+
+- Trigger: USDCAD BUY pin_bar S23, level 1.44440, feed
+  1.44560, entries_allowed=true.
+- cTrader: login 5944336 demo, balance **€1,131.31**,
+  equity €1,132.58, 18 positions open. USDCAD 1.44567,
+  M15 pin candle confirm (low 1.44476), H1/H4 up.
+- Management: koi breakeven nahi (sab +10 pips se neeche,
+  sab se zyada EURJPY SELL +7.1 pips), koi close nahi.
+- **Skip:** USDCAD BUY S23 — 2 USDCAD BUY trades pehle se
+  open hain (1.44544, 1.44546), ye usi move ka pin bar
+  hai, naya fresh level nahi; anti-duplicate/no-chase par
+  skip. Baaki pairs judge ho chuke thay, gold 3664.18 par
+  koi saaf setup nahi. Koi trade nahi liya.
+## Live watcher wake (14:27 PKT) — USDCAD breakeven, 2 EURJPY TEST trades liye
+
+- Triggers (public feed, entries_allowed=true, 12): EURUSD
+  SELL h1_bos S16, GBPUSD BUY engulfing S08/S15, USDJPY
+  SELL macd_flip S29/S71 + pin_bar S23, GBPJPY BUY
+  rsi_bounce S55/S70, EURJPY SELL rsi_divergence S28 +
+  h1_bos S16, USDCHF BUY engulfing S08/S15 + SELL
+  pin_bar S23, EURGBP SELL rsi50_cross S69 + macd_flip
+  S29/S71, XAUUSD SELL h1_bos S16.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,132.10**, equity €1,135.22, 14 positions
+  open, koi pending order nahi. Sab 11 pairs ke spot +
+  M15/H1 trendbars check kiye: EURUSD 1.07185, GBPUSD
+  1.27744, USDJPY 162.083, GBPJPY 207.049, EURJPY
+  173.729, USDCHF 0.87164, EURGBP 0.83906, gold
+  3653.93 (feed 3680.6 se ~$27 neeche).
+- Management: **USDCAD dono BUY breakeven par** —
+  1.44544 wala +10.7 pips par SL 1.44544 / TP 1.44744,
+  1.44546 wala +10.5 pips par SL 1.44546 / TP 1.44746.
+  Baaki sab +10 pips se neeche thay, koi idea dead
+  nahi, koi close nahi.
+- **2 trades liye** (forex 0.01 lot, SL 10 / TP 20 pips,
+  1:2 R:R, label MUSE-DAILY, numbering -19 se -20,
+  dono TEST):
+  19. EURJPY SELL S16 TEST h1_bos, level 173.812,
+      entry 173.747, SL 173.847 (level ke oopar, sahi
+      side), TP 173.547 — price level se ~6.5 pips
+      neeche tha, 20-pip limit ke andar.
+  20. EURJPY SELL S28 TEST rsi_divergence, level
+      174.133, entry 173.742, SL 173.842, TP 173.542.
+  Correlation note: EUR-weak/JPY side, EURUSD/EURGBP
+  SELL basket ke saath hai — log kiya, skip nahi kiya.
+- **Skip kiye gaye triggers, wajah ke saath:** EURUSD
+  S16 SELL — 3 EURUSD SELL pehle se open hain aur
+  10-pip SL level 1.07285 par hi parta (wrong-side
+  SL rule), duplicate/chase. GBPUSD BUY engulfing,
+  USDJPY SELL dono, USDCHF SELL pin_bar — open trades
+  ke opposite hedge, skip. USDCHF BUY engulfing — 2
+  USDCHF BUY pehle se open, cTrader M15 par engulfing
+  confirm bhi nahi hua. EURGBP SELL dono — 2 EURGBP
+  SELL pehle se open, usi move ka duplicate. GBPJPY
+  BUY rsi_bounce — 13:30 wale GBPJPY BUY trades usi
+  207.00 level par SL ho chuke thay, fresh level ke
+  baghair chase re-entry nahi li. XAUUSD SELL h1_bos
+  — cTrader gold 3653.93 feed level 3690.5 se bohat
+  door, gold feed se akela kabhi trade nahi hota;
+  cTrader par price girne ke baad bounce mein tha,
+  koi saaf fresh gold setup nahi. Baaki pairs
+  (AUDUSD/USDCAD/NZDUSD) par open trades usi setup
+  ke thay, koi naya setup nahi.
+- Verify: get_positions 16 positions, sab ke SL/TP
+  sahi (10/20 pips, USDCAD breakeven), koi pending
+  order nahi. Balance **€1,132.10**, equity €1,133.12,
+  free margin €914.04.
+
+## 2026-12-16 Live watcher wake (14:30 PKT) — GBPJPY SELL TEST liya
+
+- Triggers (entries_allowed=true, 9): EURUSD BUY S31/S56 +
+  S08/S15, GBPUSD BUY S23, USDCAD SELL S31/S56, GBPJPY SELL
+  S23 pin_bar level 207.130, EURJPY BUY S55/S70 + S31/S56,
+  USDCHF SELL S08/S15, EURGBP BUY S69.
+- cTrader verify: login 5944336 demo, balance **€1,132.10**,
+  16 positions open. GBPJPY M15 pin high 207.131 close
+  207.052 confirm hua, H1 downtrend. Gold 3658.85, koi saaf
+  setup nahi.
+- Management: koi naya breakeven nahi (USDCAD dono pehle se
+  breakeven), koi close nahi.
+- **Trade liya:** 21. GBPJPY SELL S23 TEST pin_bar, level
+  207.131, entry 207.043, SL 207.143, TP 206.843, 0.01 lot,
+  MUSE-DAILY-20261216-21. Correlation log kiya, skip nahi.
+- **Skip:** baaki 8 triggers open trades ke opposite hedge
+  thay. USDJPY/AUDUSD/NZDUSD par koi naya setup nahi.
+- Verify: 17 positions, sab SL/TP sahi, balance
+  **€1,132.10**, equity €1,134.80, free margin €903.80.
+
+## 2026-12-16 Live watcher wake (14:31 PKT) — AUDUSD/XAUUSD skip, koi trade nahi
+
+- Triggers (entries_allowed=true): AUDUSD BUY rsi_bounce
+  S55/S70, AUDUSD BUY round_number_rejection S35 level
+  0.64000, XAUUSD SELL prev_day_break S05/S19 level 3677.10.
+- cTrader verify: login 5944336 demo, balance **€1,132.10**,
+  equity €1,133.12, 17 positions open, koi pending order
+  nahi. AUDUSD 0.64028, gold 3660.79; dono ke H4/H1/M15/M5
+  aur sab 11 pairs ke spot check kiye.
+- Management: koi naya breakeven nahi (USDCAD dono pehle se
+  breakeven, baaki sab +10 pips se neeche), koi close nahi.
+- **Skip:** AUDUSD BUY dono open AUDUSD SELL 0.64034 ke
+  opposite hedge thay. XAUUSD SELL par cTrader gold level
+  3677.10 se takreeban $16.3 neeche tha — $4 SL level ke
+  ghalat side par parta, entry chase hoti, aur price
+  3648.28 low se bounce mein tha; koi fresh retest/shift
+  nahi. Baaki pairs par koi naya setup nahi.
+- Verify: 17 positions, sab SL/TP sahi, balance
+  **€1,132.10**, equity €1,133.12.
+
+## Live watcher wake (2026-12-16 14:33 PKT) — GBPUSD/GBPJPY retest skip
+
+- Triggers: GBPUSD SELL retest S06/S18 level 1.27778, GBPJPY
+  SELL retest S06/S18 level 207.085 (entries_allowed=true).
+- cTrader verify: session active, login 5944336 demo,
+  GBPUSD 1.27783 aur GBPJPY 207.141 — dono price apne retest
+  level ke oopar wapas thay, retest hold nahi hua. GBPUSD
+  SELL (1.27703) aur GBPJPY SELL (207.043) isi doran SL par
+  band hue. Koi naya breakeven nahi (USDCAD dono pehle se
+  breakeven), koi close nahi kiya.
+- **Skip:** dono triggers — level reclaim ho chuka tha aur
+  fresh level ke baghair SL ke baad chase re-entry rule ke
+  khilaf hai. Baaki pairs par koi naya setup nahi, gold
+  3666.09 par koi saaf setup nahi.
+- Verify: 15 positions open, SL/TP sahi, koi pending order
+  nahi. Balance **€1,130.39**, equity €1,130.09.
+
+## Live watcher wake (2026-12-16 14:34 PKT) — XAUUSD BUY triggers skip
+
+- Triggers: XAUUSD BUY pin_bar S23 level 3667.70 aur BUY
+  prev_day_sweep S05/S19 level 3677.10, feed price 3677.3
+  (entries_allowed=true).
+- cTrader verify: session active, login 5944336 demo, gold
+  3660.89 — feed se takreeban $16.4 neeche, sweep level se
+  takreeban $16.2 neeche. M15 par pin bar confirm nahi hua
+  (pichli candle low 3648.28 close 3656.23 bearish, maujooda
+  candle 3666.83 high se wapas 3660.91), H1/H4 downtrend.
+  Koi naya breakeven nahi (USDCAD dono pehle se breakeven,
+  baaki sab +10 pips se neeche), koi close nahi.
+- **Skip:** dono gold triggers — feed wala setup cTrader par
+  confirm nahi, 3648.28 low se takreeban $12.6 oopar bounce
+  chase hoti aur koi fresh retest/shift level nahi tha;
+  gold feed se akela kabhi trade nahi hota. Baaki pairs par
+  koi naya setup nahi.
+- Verify: 15 positions open, SL/TP sahi, koi pending order
+  nahi. Balance **€1,130.39**, equity €1,131.34.
+
+## 2026-12-16 Live watcher wake (14:36 PKT) — EURJPY retest skip, koi trade nahi
+
+- Trigger (public feed, entries_allowed=true): EURJPY SELL
+  retest S06/S18, level 173.812, feed price 173.798.
+- cTrader verify: session active, login 5944336 demo, balance
+  **€1,130.39**, equity €1,131.30, free margin €924.13, 15
+  positions open, koi pending order nahi. Sab 11 pairs ke
+  spot check kiye: EURUSD 1.07198, GBPUSD 1.27809, USDJPY
+  162.100, AUDUSD 0.64053, USDCAD 1.44634, GBPJPY 207.176,
+  EURJPY 173.767, USDCHF 0.87152, NZDUSD 0.53374, EURGBP
+  0.83874, gold 3660.20. EURJPY ke H4/H1/M15/M5 trendbars
+  bhi check kiye: H1/H4 downtrend, maujooda M15 candle high
+  173.807, close 173.774 — price level 173.812 ke qareeb
+  wapas aaya tha lekin retest rejection/hold abhi confirm
+  nahi hua tha.
+- Management: koi naya breakeven nahi — USDCAD dono BUY pehle
+  se breakeven par thay, baaki sab +10 pips se neeche thay
+  (sab se zyada EURGBP SELL takreeban +9.2 pips). Koi idea
+  dead nahi, koi close nahi.
+- **Skip:** EURJPY SELL S06/S18 retest — isi level 173.812
+  par 14:27 wala S16 SELL (entry 173.747, SL 173.847, TP
+  173.547) pehle se open hai, aur dusra EURJPY SELL S28
+  (entry 173.742) bhi open hai. Ye usi move/setup ka
+  duplicate hai, koi fresh level nahi — anti-duplicate /
+  no-chase rule par teesri same-direction entry nahi li.
+  Baaki 10 pairs 14:27-14:34 wakes par judge ho chuke thay,
+  spot par koi naya S01-S150 setup nahi bana. Gold 3660.20
+  par koi saaf fresh setup nahi; gold feed se akela kabhi
+  trade nahi hota.
+- Verify: 15 positions, sab ke SL/TP sahi (10/20 pips,
+  USDCAD breakeven), koi pending order nahi. Balance
+  **€1,130.39**, equity €1,131.30.
+
+## 2026-12-16 Live watcher wake (16:58 PKT) — 4 TEST trades liye
+
+- Triggers (entries_allowed=true, 12): USDJPY SELL S69,
+  AUDUSD SELL S13/S57 level 0.64045, USDCAD SELL S29/S71 +
+  S24 aur BUY S13/S57 level 1.44612, EURJPY SELL S05/S19
+  level 173.561 + S35 level 173.500, EURGBP BUY S23,
+  XAUUSD BUY S55/S70 + S28 + S29/S71 aur SELL S13/S57.
+- cTrader verify: login 5944336 demo, balance **€1,135.95**,
+  7 positions open thay, koi pending order nahi. Gold
+  cTrader par 3657.48 tha, feed 3677.5 se takreeban $20
+  neeche; M15 bounce 3648.28 low se confirm kiya. Koi naya
+  breakeven nahi (USDCAD BUY pehle se breakeven), koi close
+  nahi.
+- **Trades liye (sab TEST, MUSE-DAILY-20261216-22 se -25):**
+  22. USDJPY SELL S69 rsi50_cross level-less swing 162.137,
+      entry 161.955, SL 162.055, TP 161.755.
+  23. AUDUSD SELL S13/S57 fvg_return level 0.64045,
+      entry 0.64011, SL 0.64111, TP 0.63811.
+  24. USDCAD BUY S13/S57 fvg_return level 1.44612,
+      entry 1.44619, SL 1.44519, TP 1.44819.
+  25. XAUUSD BUY S29/S71 macd_flip level 3648.28,
+      entry 3657.25, SL 3653.25, TP 3665.25 (volume 100).
+  Correlation log kiya, skip nahi kiya.
+- **Skip:** USDCAD SELL dono aur EURGBP BUY open trades ke
+  opposite hedge thay. EURJPY SELL dono par price levels
+  se 13.8-19.9 pips neeche tha aur 10-pip SL level ke
+  ghalat side par parta (wrong-side SL rule). Gold SELL
+  liye gaye BUY ke opposite tha aur feed level cTrader se
+  door tha; baaki gold BUY triggers usi bounce ke thay.
+  Baaki pairs par koi naya fresh setup nahi bana.
+- Verify: 11 positions open, sab SL/TP sahi, koi pending
+  order nahi. Balance **€1,135.95**, equity €1,135.56,
+  free margin €984.85.
+
+## Live watcher wake (17:00 PKT) — 2 TEST trades liye
+
+- Triggers (public feed, entries_allowed=true, 9): EURUSD BUY
+  pin_bar S23 level 1.07043, USDJPY SELL m15_swing_break
+  S02/S16 level 162.016, AUDUSD BUY round_number_rejection
+  S35 level 0.64000, USDCAD BUY pin_bar S23 level 1.44560,
+  GBPJPY SELL m15_swing_break S02/S16 level 206.800,
+  NZDUSD SELL fvg_return S13/S57 level 0.53377, EURGBP BUY
+  rsi50_cross S69 + engulfing S08/S15 level 0.83846,
+  XAUUSD SELL round_number_rejection S144 level 3680.0.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,135.95**, equity €1,135.77, 11 positions
+  open, koi pending order nahi. Sab 11 pairs ke spot +
+  EURUSD/USDJPY/GBPJPY/XAUUSD ke M15/H1/M5 check kiye:
+  EURUSD 1.07024 (M15 pin candle low 1.07011, close
+  1.07035, day low ke qareeb; H1 downtrend, is liye TEST),
+  USDJPY 161.942 (level 162.016 se takreeban 7.4 pips
+  neeche, M15/H1 neeche), GBPJPY 206.494 (level 206.800
+  se takreeban 30.6 pips neeche), gold 3656.68 (feed
+  level 3680 se takreeban $23 neeche).
+- Management: koi naya breakeven nahi — USDCAD pehla BUY
+  pehle se breakeven par tha, baaki sab +10 pips se
+  neeche thay. Koi idea dead nahi, koi close nahi.
+- **2 trades liye** (forex 0.01 lot, SL 10 / TP 20 pips,
+  1:2 R:R, label MUSE-DAILY, numbering -26 se -27, dono
+  TEST — retest/zone confirm ke baghair):
+  26. EURUSD BUY S23 TEST pin_bar, level 1.07011
+      (cTrader pin low), entry 1.07017, SL 1.06917
+      (level ke neeche sahi side), TP 1.07217.
+  27. USDJPY SELL S02/S16 TEST m15_swing_break, level
+      162.016, entry 161.946, SL 162.046 (level ke
+      oopar sahi side), TP 161.746. Ye 16:58 wale
+      USDJPY SELL S69 se alag family aur fresh level
+      hai, is liye dusri entry li.
+  Correlation note: EURUSD BUY aur USDJPY SELL dono
+  USD-weak side hain — log kiya, skip nahi kiya.
+- **Skip kiye gaye triggers, wajah ke saath:** AUDUSD
+  BUY S35 aur EURGBP BUY dono (S69, S08/S15) — open
+  AUDUSD/EURGBP SELL trades ke opposite hedge. USDCAD
+  BUY S23 aur NZDUSD SELL S13/S57 — dono pairs mein 2
+  same-direction trades pehle se open hain, usi move
+  ka duplicate, fresh level nahi. GBPJPY SELL S02/S16
+  — price broken level se takreeban 30.6 pips neeche
+  tha, 20-pip break-distance limit se bahar aur
+  10-pip SL level ke ghalat side par parta
+  (wrong-side SL rule), chase entry hoti. XAUUSD SELL
+  S144 — cTrader gold 3656.68 feed level 3680 se
+  takreeban $23 neeche, gold feed se akela kabhi
+  trade nahi hota, aur open gold BUY ke opposite
+  hedge banta; cTrader par koi saaf fresh gold SELL
+  setup nahi tha. Baaki pairs (GBPUSD/EURJPY/USDCHF)
+  par spot check mein koi naya fresh S01-S150 setup
+  nahi bana jo open trades se alag ho.
+- Verify: get_positions 13 positions, sab ke SL/TP
+  sahi (forex 10/20 pips, gold $4/$8, USDCAD pehla
+  BUY breakeven), koi pending order nahi. Balance
+  **€1,135.95**, equity €1,133.01, free margin €962.96.
+
+## 2026-12-16 Afternoon scan (16:58 PKT) — watcher 6 trades, scan 3 breakeven
+
+- cTrader verify: login 5944336 demo, balance
+  **€1,135.95**. Scan ke doran watcher ne 6 TEST trades
+  liye (IDs -22 se -27: USDJPY SELL S69 161.955,
+  AUDUSD SELL S13/S57 0.64011 level 0.64045, USDCAD BUY
+  S13/S57 1.44619 level 1.44612, gold BUY S29/S71
+  3657.25 level 3648.28, EURUSD BUY S23 1.07017 level
+  1.07011, USDJPY SELL S02/S16 161.946 level 162.016).
+  Aaj kul 27 entries, next ID -28.
+- Scan: sab 11 pairs H4/H1/M15/M5 + spot check kiye.
+  Scan ke candidates watcher trades ke opposite hedge
+  thay, anti-duplicate par koi nayi entry nahi li.
+  GBPUSD/GBPJPY/EURJPY SELL breaks par SL level ke
+  ghalat side par parta tha (wrong-side SL rule).
+- **Management:** AUDUSD SELL 0.64034 aur EURGBP SELL
+  0.83967/0.83962 breakeven par kiye (teeno +10 pips
+  se oopar gaye thay, TP waisay hi). USDCAD pehle se
+  breakeven. USDCHF BUY +13.6 pips gaya tha lekin
+  price entry se neeche aa chuka tha, is liye original
+  SL/TP rakha — breakeven wala lamha watcher se miss
+  hua, lesson note kiya.
+- Verify: 13 positions open, sab SL/TP sahi, koi
+  pending order nahi. Balance **€1,135.95**, equity
+  €1,132.78, free margin €962.73.
+
+## Live watcher wake (2026-12-16 17:01 PKT) — EURUSD SELL fvg_return skip, koi trade nahi
+
+- Trigger (public feed, entries_allowed=true): EURUSD SELL
+  fvg_return S13/S57, level 1.07101, feed price 1.07080.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,135.95**, equity €1,132.88, free margin
+  €962.83, 13 positions open, koi pending order nahi.
+  Sab 11 pairs ke spot check kiye: EURUSD 1.07029,
+  GBPUSD 1.27495, USDJPY 161.957, AUDUSD 0.64000,
+  USDCAD 1.44599, GBPJPY 206.485, EURJPY 173.340,
+  USDCHF 0.87082, NZDUSD 0.53342, EURGBP 0.83947,
+  gold 3654.29. EURUSD ke H4/H1/M15/M5 trendbars bhi
+  check kiye: H1/H4 downtrend, lekin M15 price din ke
+  low 1.07011 ke oopar 1.07015-1.07053 range mein base
+  bana raha tha, FVG level 1.07101 tak return confirm
+  nahi hua.
+- Management: koi naya breakeven nahi — AUDUSD pehla
+  SELL, USDCAD pehla BUY aur dono EURGBP SELL pehle se
+  breakeven par thay, baaki sab +10 pips se neeche thay
+  (sab se zyada USDCAD pehla BUY takreeban +5.5 pips).
+  Koi idea dead nahi, koi close nahi.
+- **Skip:** EURUSD SELL S13/S57 — cTrader price 1.07029
+  level 1.07101 se takreeban 7.2 pips neeche aur din ke
+  low 1.07011 ke qareeb tha, yani FVG return par
+  rejection confirm nahi hua aur entry low par chase
+  hoti. Is ke ilawa 17:00 wala EURUSD BUY S23 (entry
+  1.07017, level 1.07011) pehle se open hai; SELL us ke
+  opposite hedge banta, is liye skip kiya. Baaki 10
+  pairs 16:58-17:00 wakes par judge ho chuke thay,
+  spot par koi naya fresh S01-S150 setup nahi bana jo
+  open trades se alag ho. Gold 3654.29 par open gold
+  BUY ke opposite koi saaf fresh SELL setup nahi tha;
+  gold feed se akela kabhi trade nahi hota.
+- Verify: 13 positions, sab ke SL/TP sahi (forex 10/20
+  pips, gold $4/$8, breakeven wale entry par), koi
+  pending order nahi. Balance **€1,135.95**, equity
+  €1,132.88.
+
+## 2026-12-16 Live watcher wake (17:08 PKT) — USDCHF BUY TEST liya
+
+- Trigger: USDCHF BUY fvg_return S13/S57, level 0.87101,
+  entries_allowed=true. cTrader verify: session active,
+  login 5944336 demo, balance **€1,129.38**, 5 positions
+  open. USDCHF spot 0.87148, H4/H1 uptrend, M15/M5 price
+  FVG level ke qareeb 0.87089-0.87099 low se bounce kar
+  raha tha. Sab 11 pairs ke spot check kiye, gold
+  3638.66.
+- Management: koi breakeven nahi — sab open trades
+  +10 pips se neeche thay. Koi close nahi.
+- **Trade liya:** USDCHF BUY S13/S57 TEST fvg_return,
+  level 0.87101, entry 0.87151, SL 0.87051 (10 pips),
+  TP 0.87351 (20 pips), 0.01 lot, label MUSE-DAILY,
+  clientOrderId MUSE-DAILY-20261216-28. TEST is liye
+  ke entry level se takreeban 5 pips oopar hai. Pehle
+  open USDCHF BUY S29/S71 se alag family/fresh level.
+- Baaki 10 pairs par koi naya fresh setup nahi bana;
+  gold par cTrader par saaf setup confirm nahi hua,
+  gold feed se akela kabhi trade nahi hota.
+- Verify: 6 positions, sab ke SL/TP sahi (10/20 pips),
+  koi pending order nahi. Balance **€1,129.38**,
+  equity €1,129.06.
+
+## 2026-12-16 18:23 PKT — Live watcher, 6 TEST trades
+
+Balance €1,129.38, equity €1,127.84, 12 positions open
+(ek USDCHF BUY New York scan ne ID -28 par liya tha).
+Watcher trades (sab TEST, forex SL 10 / TP 20 pips, gold
+SL $4 / TP $8): USDCAD SELL S05/S19 level 1.44547 entry
+1.44452 SL 1.44552 TP 1.44252; GBPJPY BUY S29/S71 level
+206.379 entry 206.787 SL 206.687 TP 206.987; EURJPY BUY
+S23 level 173.381 entry 173.466 SL 173.366 TP 173.666;
+EURGBP SELL S28 level 0.83981 entry 0.83889 SL 0.83989
+TP 0.83689; XAUUSD SELL S29/S71 level 3634.89 entry
+3639.51 SL 3643.51 TP 3631.51 (cTrader par downtrend
+confirm, feed se akela nahi); GBPUSD BUY S08/S15 level
+1.27593 entry 1.27597 SL 1.27497 TP 1.27797. Skip:
+AUDUSD BUY aur USDCHF SELL open trades ke opposite
+hedge, GBPJPY SELL / EURGBP BUY fvg opposite hedge,
+baaki triggers usi move ke thay. Koi breakeven nahi
+bana, koi close nahi.
+
+## 2026-12-16 18:23 PKT — New York scan, 1 breakeven + 1 TEST trade
+
+Balance €1,129.38, equity €1,127.38, 13 positions open.
+Watcher scan ke doran 7 TEST trades le gaya (IDs -28 se
+-34, tafseel oopar), scan ne un ka duplicate nahi liya.
+Management: USDCHF pehla BUY 0.87132 breakeven par
+(SL 0.87132, TP 0.87332) — pehle +13.6 pips gaya tha.
+Scan trade: USDJPY BUY S02/S16 TEST swing_reclaim,
+level 162.016, entry 162.068, SL 161.968, TP 162.268,
+clientOrderId MUSE-DAILY-20261216-35 — price ne swing
+level reclaim kiya, H1/H4 uptrend, retest confirm nahi
+is liye TEST. USDCAD SELL aur gold SELL candidates
+watcher pehle le gaya tha, duplicate skip. Sab SL/TP
+verify (forex 10/20 pips, gold $4/$8), koi pending
+order nahi.
+  ne nahi liya tha).
+
+## Live watcher wake (19:08 PKT) — 2 TEST trades liye, 1 breakeven
+
+- Triggers (public feed, entries_allowed=true, 11): USDJPY BUY
+  S35 level 162.00, AUDUSD SELL S23 level 0.64066, USDCAD BUY
+  S06/S18 retest level 1.44507 + S31/S56 bb level 1.44400,
+  GBPJPY SELL S35 level 207.00, EURJPY SELL S23 level 173.584,
+  NZDUSD SELL S24 level 0.53407 + BUY S13/S57 level 0.53363,
+  XAUUSD BUY S55/S70 + S31/S56 + S08/S15 (feed gold 3663.7).
+- cTrader verify: session active, login 5944336 demo, balance
+  **€1,124.59**, equity €1,126.05, 10 positions open shuru mein,
+  koi pending order nahi. Sab 11 pairs spot + trigger pairs
+  H1/M15/M5 check: EURUSD 1.07023, GBPUSD 1.27649, USDJPY
+  162.068, AUDUSD 0.64012, USDCAD 1.44500, GBPJPY 206.876,
+  EURJPY 173.449, USDCHF 0.87198, NZDUSD 0.53353, EURGBP
+  0.83842, gold 3640.53 (feed se takreeban $23 neeche — gold
+  feed levels istemal nahi kiye, cTrader M15 par 3625.40 low
+  se 3641.91 tak ka bounce confirm kiya).
+- **Management — 1 breakeven:** GBPJPY BUY 206.787 (S29/S71,
+  level 206.379) M15 high 206.979 tak +19.2 pips gaya tha —
+  SL entry 206.787 par, TP 206.987 waisa hi, amend verify hua.
+  Note: EURJPY BUY 173.466 high 173.590 tak +12.4 pips gaya
+  tha lekin check par price 173.449 entry se neeche tha, ab
+  breakeven karna trade foran band kar deta, is liye original
+  SL 173.366 / TP 173.666 rakha. Baaki trades +10 pips se
+  neeche thay, koi idea dead nahi, koi close nahi.
+- **2 trades liye** (dono TEST, label MUSE-DAILY, 1:2 R:R):
+  36. USDCAD BUY S06/S18 TEST retest, level 1.44507, entry
+      1.44486, SL 1.44386 (10 pips, BB level 1.44400 ke
+      neeche sahi side), TP 1.44686 (20 pips), 0.01 lot.
+      M15 low 1.44365 se bounce, price retest level ke
+      qareeb. TEST is liye ke H1 abhi 1.44736 high se
+      neeche ki move mein hai, saaf retest-hold confirm
+      nahi. S31/S56 usi move ka dusra trigger tha, ek hi
+      trade liya.
+  37. XAUUSD BUY S08/S15 TEST engulfing, level 3625.40
+      (cTrader day low), entry 3637.97, SL 3633.97 ($4),
+      TP 3645.97 ($8), volume 100 (1 oz). M15 3625.40 low
+      se engulfing bounce 3641.91 close tak cTrader par
+      confirm. TEST is liye ke entry low se $12.57 oopar
+      hai aur H1 downtrend ke khilaf bounce hai. Feed ke
+      rsi/bb triggers usi bounce ke thay, ek hi trade liya.
+  Correlation note: USDCAD BUY USD-strong, gold BUY us ke
+  opposite side — log kiya, skip nahi kiya.
+- **Skip kiye gaye triggers, wajah ke saath:** USDJPY BUY S35
+  aur AUDUSD SELL S23 — open USDJPY BUY 162.068 (level
+  162.016) aur AUDUSD SELL 0.64011 (level 0.64045) ka usi
+  move par duplicate, entry price takreeban wahi. GBPJPY
+  SELL S35 aur EURJPY SELL S23 — open GBPJPY/EURJPY BUY
+  trades ke opposite hedge. NZDUSD SELL S24 — 2 NZDUSD SELL
+  pehle se open, duplicate; NZDUSD BUY S13/S57 un ke
+  opposite hedge. Baaki pairs (EURUSD/GBPUSD/USDCHF/EURGBP)
+  par spot check mein koi naya fresh S01-S150 setup nahi
+  bana jo open trades se alag ho.
+- Verify: get_positions 12 positions, sab ke SL/TP sahi
+  (forex 10/20 pips, gold $4/$8, GBPJPY breakeven), koi
+  pending order nahi. Balance **€1,124.59**, equity
+  €1,125.35, free margin €956.19. Aaj kul entries 37,
+  next clientOrderId -38 hoga.
+
+## 2026-12-16 Live watcher wake (19:09 PKT) — AUDUSD BUY fvg_return skip, koi trade nahi
+
+- Trigger (public feed, entries_allowed=true): AUDUSD BUY
+  fvg_return S13/S57, level 0.64027, feed price 0.64030.
+- cTrader verify: session active, login 5944336 demo,
+  balance **€1,124.59**, equity €1,126.33, free margin
+  €957.17, 12 positions open, koi pending order nahi.
+  Sab 11 pairs ke spot check kiye: EURUSD 1.07022,
+  GBPUSD 1.27642, USDJPY 162.050, AUDUSD 0.64006,
+  USDCAD 1.44467, GBPJPY 206.842, EURJPY 173.431,
+  USDCHF 0.87184, NZDUSD 0.53354, EURGBP 0.83844,
+  gold 3640.21. AUDUSD H4/H1 downtrend, M15 sideways
+  0.63972-0.64047, M5 shift upar confirm nahi.
+- Management: koi naya breakeven nahi, sab open trades
+  +10 pips se neeche (GBPJPY BUY pehle se breakeven).
+  Koi idea dead nahi, koi close nahi.
+- **Skip:** AUDUSD BUY S13/S57 — cTrader price 0.64006
+  FVG level 0.64027 se takreeban 2.1 pips neeche, shift
+  confirm nahi; aur open AUDUSD SELL S13/S57 (entry
+  0.64011, level 0.64045) ke opposite hedge banta.
+  Baaki 10 pairs par koi naya fresh setup open trades
+  se alag nahi bana; gold BUY pehle se open hai.
+- Verify: 12 positions, SL/TP sahi, balance
+  **€1,124.59**, equity €1,126.33. Next clientOrderId
+  -38 hoga.
+
+## 2026-12-16 Live watcher wake (19:12 PKT) — EURJPY SELL fvg_return skip
+
+- Trigger EURJPY SELL S13/S57, level 173.419, feed 173.423,
+  entries_allowed=true. cTrader: login 5944336 demo,
+  balance **€1,124.59**, equity €1,123.28, 12 positions,
+  EURJPY spot 173.412, gold 3636.47.
+- Management: koi naya breakeven nahi (sab +10 pips se
+  neeche, GBPJPY pehle se breakeven), koi close nahi.
+- **Skip:** open EURJPY BUY S23 entry 173.466 level
+  173.381 ke opposite hedge, 19:08 par isi wajah se
+  skip ho chuka tha, material change nahi. Baaki pairs
+  par koi naya fresh setup open trades se alag nahi.
+  Aaj kul entries 37, next clientOrderId -38 hoga.
+
+## 2026-12-16 Live watcher wake (19:15 PKT) — 1 TEST trade liya
+
+- Triggers (12, entries_allowed=true): GBPUSD/USDJPY SELL pin_bar
+  S23, USDCAD SELL sweep S01/S04 + BUY pin_bar S23, GBPJPY SELL
+  S23/S24, EURJPY SELL S24/S35, USDCHF SELL S49, EURGBP SELL
+  prev_day_sweep S05/S19 level 0.83850, gold BUY S23/S144 (feed
+  3662.6).
+- cTrader: login 5944336 demo, balance €1,124.59 shuru mein, 12
+  positions, gold cTrader par 3636.62 (feed se $26 neeche). Koi
+  breakeven nahi (sab +10 pips se neeche); EURJPY BUY 173.466
+  check ke doran SL par band hua, balance €1,123.90.
+- **Trade:** EURGBP SELL S05/S19 TEST prev_day_sweep, level
+  0.83850, entry 0.83808, SL 0.83908, TP 0.83608, 0.01 lot,
+  MUSE-DAILY-20261216-38. H1 neeche, M15 close 0.83837 level ke
+  neeche, entry level se 4.2 pips neeche, SL level ke oopar
+  sahi side. Open EURGBP SELL S28 se alag family/fresh level.
+- Skip: GBPUSD/USDJPY/USDCAD/GBPJPY/EURJPY/USDCHF SELL triggers
+  open BUY trades ke opposite hedge; USDCAD BUY aur gold BUY
+  open trades ke duplicate (gold feed level cTrader se $23
+  door). Baaki pairs par koi naya fresh setup nahi.
+- Verify: 12 positions, SL/TP sahi, koi pending nahi. Balance
+  **€1,123.90**, equity €1,124.82. Next clientOrderId -39.
+
+## 2026-12-16 Live watcher wake (19:20 PKT) — gold breakeven, 1 TEST trade
+
+- Trigger USDJPY SELL S13/S57 fvg_return, level 162.025,
+  entries_allowed=true. cTrader: login 5944336 demo, balance
+  €1,123.90 shuru mein, 12 positions, USDJPY spot 162.013,
+  gold 3642.24. H4/H1 uptrend, M15/M5 FVG level ke neeche.
+- **Breakeven:** gold BUY 3637.97 (S08/S15, level 3625.40)
+  +$4.48 par SL entry 3637.97 par, TP 3645.97 waisa hi.
+  Check ke doran GBPJPY BUY breakeven par aur USDJPY BUY
+  162.068 SL par band hue, balance **€1,123.15**.
+- **Trade:** USDJPY SELL S13/S57 TEST fvg_return, level
+  162.025, entry 161.978, SL 162.078 (level ke oopar sahi
+  side), TP 161.778, 0.01 lot, MUSE-DAILY-20261216-39.
+  Open BUY SL par band honay ke baad hedge nahi raha
+  (material change); TEST is liye ke H4/H1 uptrend ke
+  khilaf counter-trend entry hai.
+- Verify: 11 positions, SL/TP sahi, koi pending nahi.
+  Balance **€1,123.15**, equity €1,129.89. Next
+  clientOrderId -40 hoga.
+
+## 2026-12-16 19:23 PKT watcher — gold SELL skip, GBPUSD breakeven
+
+- Trigger: XAUUSD SELL pin_bar S23, feed level 3664.30.
+  cTrader par gold 3644.53 (feed se takreeban $15
+  neeche), M15 candle 3636.72 se 3644.00 close —
+  rejection confirm nahi, aur SELL open gold BUY
+  3637.97 (breakeven par) ke opposite hedge tha,
+  is liye skip. Baaki 10 pairs par koi naya fresh
+  setup nahi bana jo open trades se alag ho.
+- **Breakeven:** GBPUSD BUY 1.27597 (S08/S15, level
+  1.27593) +12.5 pips par SL entry 1.27597 par,
+  TP 1.27797 waisa hi, amend verify hua.
+- Verify: 11 positions, SL/TP sahi, koi pending
+  nahi. Balance **€1,123.15**, equity €1,127.54.
+  Next clientOrderId -40 hoga.
+
+## 2026-12-16 Live watcher wake (20:17 PKT) — AUDUSD breakeven, 3 TEST trades liye
+
+- Triggers (entries_allowed=true, 16): EURUSD/GBPUSD SELL engulfing
+  S08/S15, USDJPY BUY S31/S56 + BUY S08/S15 + SELL S16, AUDUSD SELL
+  S28/S29/S35, USDCAD BUY S28/S29/S35 level 1.44500, USDCHF BUY
+  S30/S31/S08, NZDUSD SELL S30, XAUUSD SELL S144 feed level 3670.
+- cTrader: login 5944336 demo, balance **€1,128.88**, 7 open shuru
+  mein. Spot: EURUSD 1.06904, GBPUSD 1.27573, USDCAD 1.44683,
+  gold 3629.87 (feed se takreeban $26 neeche).
+- **Breakeven:** AUDUSD SELL 0.64011 +10.5 pips par SL entry
+  0.64011, TP 0.63811. Baaki +10 se neeche, koi close nahi.
+- **Trades (TEST, 0.01 lot, SL 10 / TP 20 pips):** 40. EURUSD SELL
+  S08/S15 engulfing level 1.07080, entry 1.06934, SL 1.07034, TP
+  1.06734. 41. GBPUSD SELL S08/S15 engulfing level 1.27750, entry
+  1.27616, SL 1.27716, TP 1.27416. 42. USDCAD BUY S35/S29
+  round_rejection level 1.44500, entry 1.44631, SL 1.44531, TP
+  1.44831. Teeno USD-strong correlation log kiya.
+- **Skip:** USDJPY/AUDUSD/USDCHF/NZDUSD triggers duplicate cap ki
+  wajah se (un pairs par position pehle se open). Gold SELL skip —
+  feed level 3670 cTrader par nahi, price day-low 3625.40 support
+  ke qareeb, chase hoti.
+- Verify: 10 positions, balance **€1,128.88**, equity €1,131.08.
+  Aaj kul entries 42, next clientOrderId -43 hoga.
+
+## 2026-12-16 Live watcher wake (20:23 PKT) — GBPUSD BUY skip (duplicate cap)
+
+- Trigger (entries_allowed=true): GBPUSD BUY fvg_return S13/S57,
+  feed level 1.27650, feed price 1.27650.
+- cTrader: login 5944336 demo, balance **€1,128.88**, equity
+  €1,130.64, 10 positions open, koi pending nahi. GBPUSD spot
+  1.27647, M15/H1 range 1.2755-1.2778 mein.
+- **Management:** koi trade +10 pips par nahi (EURGBP pehla SELL
+  +9.2 sab se qareeb, AUDUSD pehle se breakeven), koi close nahi.
+- **Skip:** GBPUSD BUY — duplicate cap: GBPUSD SELL 1.27616
+  (S08/S15, level 1.27750) pehle se open hai, jab tak woh band na
+  ho usi pair par naya entry nahi. Free pairs GBPJPY/EURJPY range
+  bounce aur gold 3632.24 (day-low 3625.40 ke qareeb) par koi
+  naya fresh setup nahi bana.
+- Verify: 10 positions, SL/TP sahi, balance **€1,128.88**.
+  Aaj kul entries 42, next clientOrderId -43 hoga.
+
+## 2026-12-16 Live watcher wake (20:24 PKT) — XAUUSD SELL engulfing skip
+
+- Trigger XAUUSD SELL engulfing S08/S15, feed level 3667.20,
+  entries_allowed=true. cTrader par session active login
+  5944336, balance **€1,128.88**, equity €1,131.90, 10
+  positions open, koi pending nahi. Gold spot 3632.78 se
+  3630.74 tak gaya; M15 bearish engulfing level 3646.36
+  resistance se confirm thi lekin price day-low support
+  3625.40 ke qareeb tha — wahan SELL support mein chase hoti
+  aur $8 TP support ke paar chahiye tha. Yehi setup 20:17/
+  20:23 par skip ho chuka tha, material change nahi, is liye
+  skip. Koi trade +10 pips par nahi tha (EURGBP pehla SELL
+  takreeban +9.9 pips), koi breakeven/close nahi. Free pairs
+  GBPJPY/EURJPY par koi naya fresh setup nahi; baaki pairs
+  duplicate cap ke tehet band. Aaj kul entries 42, next
+  clientOrderId -43.
+
+## 2026-12-16 Live watcher wake (20:30 PKT) — EURGBP breakeven, EURJPY TEST BUY
+
+- Triggers: USDJPY BUY S69, USDCAD BUY S66/S54, EURJPY BUY
+  S55/S70 + S31/S56 + S23, USDCHF BUY S29/S71, NZDUSD SELL
+  S29/S71, EURGBP SELL S26 (entries_allowed=true).
+- cTrader verify: login 5944336 demo, balance **€1,128.88**,
+  10 positions open shuru mein. EURJPY 173.293, gold 3635.59,
+  GBPJPY 206.872.
+- **Breakeven:** EURGBP SELL 0.83889 (S28, level 0.83981)
+  +12.2 pips par SL entry par move, TP 0.83689 waisa hi.
+- **Trade 43:** EURJPY BUY S23/S55 TEST pin_bar/rsi_bounce,
+  fresh level 173.163 (day low), entry 173.275, SL 173.175,
+  TP 173.475, 0.01 lot, clientOrderId MUSE-DAILY-20261216-43.
+  M15 pin bar day-low se bounce, lekin H4/H1 downtrend ke
+  khilaf counter-trend hai is liye TEST.
+- **Skip (duplicate cap):** USDJPY/USDCAD/USDCHF/NZDUSD/
+  EURGBP triggers — in pairs par position pehle se open hai.
+  GBPJPY aur gold par koi fresh setup nahi bana.
+- Verify: 11 positions open, SL/TP sahi, balance **€1,128.88**,
+  equity €1,132.41. Next clientOrderId -44 hoga.
+
+## 2026-12-16 Live watcher wake (20:45 PKT) — sab triggers duplicate cap par skip
+
+- Triggers (entries_allowed=true, 10): EURUSD SELL macd_flip
+  S29/S71 + BUY bb_mean_reversion S31/S56 + BUY pin_bar S23,
+  USDJPY SELL rsi50_cross S69, AUDUSD BUY bb_mean_reversion
+  S31/S56 + BUY pin_bar S23, USDCHF SELL bb_mean_reversion
+  S31/S56 + SELL engulfing S08/S15, NZDUSD BUY bb_mean_reversion
+  S31/S56, EURGBP BUY bb_mean_reversion S31/S56.
+- cTrader verify: login 5944336 demo, balance **€1,128.88**,
+  11 positions open, koi pending order nahi. Spot: EURUSD
+  1.06940, GBPUSD 1.27594, USDJPY 162.012, AUDUSD 0.63915,
+  USDCAD 1.44690, GBPJPY 206.716, EURJPY 173.255, USDCHF
+  0.87207, NZDUSD 0.53279, EURGBP 0.83812, gold 3628.56.
+- Management: koi naya +10 pip breakeven nahi (AUDUSD SELL aur
+  EURGBP pehla SELL pehle se breakeven par), koi close nahi.
+- Skip (duplicate cap, ek pair par ek open position): EURUSD
+  SELL 1.06934, USDJPY SELL 161.978, AUDUSD SELL 0.64011,
+  USDCHF BUY 0.87151, 2 NZDUSD SELL aur 2 EURGBP SELL pehle se
+  open thay, is liye un pairs ke sab triggers skip hue. Free
+  pairs GBPJPY (range 206.65-206.94) aur gold (support
+  3625.40 test, saaf shift nahi, pehle judge ho chuka) par
+  koi naya fresh setup nahi bana.
+- Verify: balance **€1,128.88**, equity €1,131.38, 11
+  positions, sab SL/TP sahi. Aaj kul entries 43, next
+  clientOrderId -44 hoga. Koi trade/management nahi, chat
+  report nahi bheji.
+
+## 2026-12-16 20:46 PKT — USDCAD BUY engulfing skip (duplicate cap)
+
+- Trigger: USDCAD BUY engulfing S08/S15, feed level 1.44590,
+  feed price 1.44680, entries_allowed=true.
+- cTrader verify: login 5944336 demo, balance **€1,128.88**,
+  equity €1,131.72, 11 positions open, koi pending order nahi.
+  USDCAD spot 1.44692, H4/H1/M15 oopar — lekin USDCAD BUY
+  1.44631 (S35/S29 TEST, level 1.44500, SL 1.44531 / TP
+  1.44831) pehle se open hai, duplicate cap ki wajah se dusri
+  entry skip ki.
+- Management: koi naya trade +10 pips par nahi (AUDUSD SELL
+  +9.0 aur EURGBP pehla SELL +7.5 pehle se breakeven par).
+  Free pairs GBPJPY (206.696, range) aur gold (3629.22,
+  support 3625.40 test, saaf shift nahi) par koi fresh setup
+  nahi bana. Aaj kul entries 43, next clientOrderId -44 hoga.
+  Koi trade/management nahi, chat report nahi bheji.
+
+## 2026-12-16 Evening scan (20:55 PKT) — 3 breakeven, 3 TEST trades
+
+GBPUSD SELL aur dono NZDUSD SELL +10 pips se oopar gaye, teeno
+breakeven par kiye; GBPUSD thodi der baad TP 1.27416 hit kar
+gaya. Free pairs par 3 TEST trades: USDJPY BUY 162.116
+(S02/S16, level 162.066, SL 162.016 / TP 162.316), GBPJPY SELL
+206.578 (S02, level 206.650, SL 206.678 / TP 206.378), gold
+SELL 3623.05 (S03/S18, support 3625.40 break, SL 3627.05 /
+TP 3615.05). Baaki pairs duplicate cap ki wajah se band thay.
+12 positions open, balance €1,129.96, equity €1,134.68. Aaj
+kul entries 46.
+
+## Live watcher wake (21:37 PKT) — 3 breakeven, 3 TEST trades liye
+
+- Triggers (public feed, entries_allowed=true, 9): USDJPY BUY
+  m15_swing_break S02/S16 level 162.116 + BUY prev_day_break
+  S05/S19 level 162.140, GBPJPY SELL macd_flip S29/S71, EURJPY
+  BUY rsi_divergence S28 level 173.160 + SELL engulfing S08/S15
+  level 173.251, NZDUSD SELL h1_bos S16 level 0.53319, EURGBP
+  SELL rsi50_cross S69 + BUY macd_flip S29/S71 + SELL engulfing
+  S08/S15 level 0.83887.
+- cTrader verify: session active, login 5944336 demo, balance
+  **€1,132.41**, equity €1,135.13 shuru mein, 5 positions open
+  (USDCHF BUY, EURGBP SELL, USDCAD BUY, USDJPY BUY, GBPJPY
+  SELL), koi pending order nahi. Sab 11 pairs spot + trigger/free
+  pairs H4/H1/M15/M5 check: EURUSD 1.06730, GBPUSD 1.27313,
+  USDJPY 162.166, AUDUSD 0.63801, USDCAD 1.44779, GBPJPY
+  206.457, EURJPY 173.082, USDCHF 0.87309, NZDUSD 0.53163,
+  EURGBP 0.83831, gold 3615.62.
+- **Management — 3 breakeven:** USDCHF BUY 0.87151 spot 0.87309
+  par +15.8 pips — SL entry par, TP 0.87351 waisa hi. USDCAD
+  BUY 1.44631 spot 1.44779 par +14.8 pips — SL entry par, TP
+  1.44831 waisa hi. GBPJPY SELL 206.578 spot 206.457 par
+  +12.1 pips — SL entry par, TP 206.378 waisa hi. Teeno amend
+  verify hue. USDJPY BUY +5.0 pips, EURGBP SELL -2.3 pips —
+  koi idea dead nahi, koi close nahi kiya.
+- **3 trades liye** (sab TEST, 0.01 lot, label MUSE-DAILY,
+  SL 10 / TP 20 pips, units verify — JPY relative 10000/20000,
+  5-digit 100/200):
+  47. EURJPY SELL S08/S15 TEST engulfing_break, fresh level
+      173.163 (day low jo toot gaya), entry 173.115, SL
+      173.215 (level ke oopar sahi side), TP 172.915,
+      clientOrderId MUSE-DAILY-20261216-47. H4/H1 downtrend,
+      M15 engulfing 173.252 se 173.101 close, entry level se
+      4.8 pips neeche. BUY rsi_divergence S28 counter-trend
+      tha — trend wali engulfing ko rank diya, ek pair ek
+      trade (duplicate cap). TEST: retest-hold confirm nahi.
+  48. NZDUSD SELL S16/S02 TEST h1_bos_m15_break, fresh level
+      0.53209, entry 0.53184, SL 0.53284 (level ke oopar),
+      TP 0.52984, clientOrderId -48. Trigger ka H1 level
+      0.53319 entry se 13.5 pips oopar tha — wahan SL
+      wrong-side banta, is liye fresh M15 support break
+      0.53209 par liya, entry 2.5 pips neeche (marginal
+      nahi, 20-pip limit ke andar). TEST: retest nahi aaya.
+  49. AUDUSD SELL S08/S15 TEST engulfing, fresh level
+      0.63866, entry 0.63830, SL 0.63930 (level ke oopar),
+      TP 0.63630, clientOrderId -49. Free pair par glance mein
+      mila: H4/H1 downtrend, M15 engulfing 0.63866 se
+      0.63770 close, pehla AUDUSD SELL breakeven par band ho
+      chuka tha — ye fresh level hai, chase nahi. TEST:
+      retest confirm ke baghair engulfing entry.
+  Correlation note: teeno naye SELL USD/JPY-strong theme par
+  hain, open USDCHF/USDCAD/USDJPY BUY ke saath — log kiya,
+  duplicate cap ke andar har pair alag hai, skip nahi kiya.
+- **Skip kiye gaye triggers (duplicate cap — ek pair par ek
+  open position, 2026-12-16 19:36 PKT):** USDJPY ke dono BUY
+  triggers — USDJPY BUY 162.116 pehle se open. GBPJPY SELL
+  macd_flip — GBPJPY SELL 206.578 open (ab breakeven par).
+  EURGBP ke teeno — EURGBP SELL 0.83808 open. EURJPY BUY
+  rsi_divergence — counter-trend, aur EURJPY par SELL trade
+  le liya gaya (ek pair ek position).
+- Free pairs EURUSD (1.06730), GBPUSD (1.27313) aur gold
+  (3615.62): teeno par pehla same-direction trade TP par band
+  ho chuka tha aur price day-low par tha — wahan dobara
+  SELL chase re-entry hoti, fresh level entry ke qareeb
+  nahi tha (engulfing levels 14-18 pips oopar, SL wrong-side
+  banta). Gold feed se akela kabhi trade nahi hota. Koi naya
+  valid fresh setup nahi bana.
+- Verify: get_positions 8 positions, sab ke SL/TP sahi (forex
+  10/20 pips, USDCHF/USDCAD/GBPJPY breakeven), koi pending
+  order nahi. Balance **€1,132.41**, equity €1,134.37, free
+  margin €1,026.06. Aaj kul entries 49, next clientOrderId
+  -50 hoga.
+
+## Shadow mode scan — 2026-12-16 21:44 PKT
+
+- Shadow mode 21:37 PKT se shuru: maximum-trades OFF, sirf
+  S01-S12, 5 pairs, gold shadow only, freeze 2026-12-30 tak.
+- Balance **€1,132.41**, equity €1,135.36, 8 grandfathered
+  positions open. Koi nayi breakeven nahi, koi close nahi.
+- 6 signals record, sab Grade B shadow (result open): EURUSD
+  S08 SELL 1.06730, GBPUSD S08 SELL 1.27343, USDJPY S02 BUY
+  162.174, AUDUSD S02 SELL 0.63820, USDCAD S02 BUY 1.44783,
+  XAUUSD S08 SELL 3618.09. Koi executed trade nahi — koi Grade A
+  nahi bana aur 2+ positions open hain. Detail:
+  automation/shadow/2026-12-16.md.
+
+## Evening report — shadow mode pehla din (21:52 PKT)
+
+- Shadow mode 21:37 PKT se shuru hua, is liye aaj sirf 21:44
+  scan ke 6 signals record hue: Grade A 0, Grade B 6 (EURUSD,
+  GBPUSD, gold S08 SELL; USDJPY, AUDUSD, USDCAD S02). Sab
+  shadow, koi executed trade nahi — Grade A koi nahi bana
+  (retest hold missing, entries level se door / day extreme
+  par) aur grandfathered positions 2+ open thin.
+- Shadow scoring: gold S08 SELL ka SL 3622.09 touch ho gaya
+  (M5 high 3625.52) = **-1R**. Baaki 5 signals open hain, na TP
+  na SL touch hua, 4 ghantay poore nahi hue — kal carry hongay.
+- Shadow table summary: S02 ke 3 signals open (0R), S08 ke 3
+  signals (1 gold loss, 2 open), net **-1R**, expectancy -1.00R
+  sirf 1 scored signal par — abhi kisi strategy ka faisla nahi
+  ho sakta. Baaki S01, S03-S07, S09-S12 par aaj koi signal nahi.
+- Executed trades: koi nahi, day total 0R, week total 0R,
+  daily -2R aur weekly -5R stop nahi lage.
+- Grandfathered purana system (shadow R se alag): aaj 49
+  entries, 51 trades band (16 win / 24 loss / 11 breakeven),
+  net **-€1.83**. Report par 7 positions abhi open hain, sab
+  SL/TP ke saath. GBPJPY breakeven par band hua (-€0.10).
+- Balance **€1,132.31**, equity €1,133.93 (login 5944336 demo
+  verify). Detail: automation/shadow/2026-12-16.md.
+- Aaj ka lesson: shadow ka pehla signal hi sabak de gaya —
+  day-low ke paas, retest hold ke baghair engulfing SELL
+  (gold) seedha SL par gaya. Grade B ko execute na karna sahi
+  raha; yahi farq shadow mode saaf dikhayega. Freeze
+  2026-12-30 tak hai, koi rule/strategy/pair change nahi hoga,
+  sirf data jama hoga.
+
+## Shadow mode scan — 2026-12-16 21:53 PKT
+
+- Balance **€1,132.31**, equity €1,134.37, 7 grandfathered
+  positions open. Koi nayi breakeven nahi, koi close nahi.
+- Shadow scoring: 21:44 XAUUSD S08 SELL loss -1R (SL pehle);
+  baaki 5 shadow signals open hain.
+- 4 naye signals record: USDJPY S06 BUY Grade A 162.165 shadow,
+  USDCAD S06 BUY Grade A 1.44766 shadow, GBPUSD S07 BUY Grade B
+  1.27419 shadow, XAUUSD S01 BUY Grade B 3625.94 shadow.
+  Koi executed trade nahi — 7 open positions par max-2 rule.
+  Detail: automation/shadow/2026-12-16.md.
+
+## Shadow mode scan — 2026-12-16 22:08 PKT
+
+- Balance **€1,132.31**, equity €1,134.86, 7 grandfathered
+  positions open. Koi nayi breakeven nahi, koi close nahi.
+- Shadow scoring: 21:44 GBPUSD S08 SELL loss -1R (SL pehle
+  touch); baaki 8 shadow signals open hain.
+- 2 naye signals record: EURUSD S11 SELL Grade B 1.06749
+  shadow, AUDUSD S11 SELL Grade B 0.63853 shadow. Koi executed
+  trade nahi — koi Grade A nahi, 7 open positions par max-2
+  rule. Detail: automation/shadow/2026-12-16.md.
+
+## 2026-12-16 shadow scan 22:23 PKT — 4 naye Grade B signals, USDJPY breakeven
+
+- Session active, login 5944336 demo, balance **€1,135.61**,
+  equity €1,136.36, 5 grandfathered positions open, koi pending
+  order nahi.
+- USDJPY BUY 162.116 +10 pips se oopar gaya, SL breakeven
+  **162.116** par move kiya, TP 162.316 resend aur verify kiya.
+  Baaki positions +10 pips se neeche, koi close nahi.
+- Shadow scoring: 10 open signals par na TP na SL touch hua —
+  sab open, koi naya result nahi.
+- Naye signals (sab Grade B SELL shadow): EURUSD S01 1.06729,
+  GBPUSD S11 1.27428, AUDUSD S08 0.63816, XAUUSD S11 3624.85
+  (gold shadow only). USDJPY/USDCAD duplicate rule mein thay.
+- Koi executed trade nahi: Grade A koi nahi, 5 positions open
+  honay par max-2-open rule. Detail: shadow/2026-12-16.md.
+
+- Update (22:23 PKT scan tak): kul 16 shadow signals ho gaye
+  (Grade A 2, Grade B 14), GBPUSD S08 SELL bhi SL -1R par band
+  hua — shadow net **-2R** (2 scored, dono S08 engulfing, 14
+  open carry). Executed phir bhi koi nahi (0R), balance
+  **€1,135.61**, equity €1,136.36, 5 grandfathered open.

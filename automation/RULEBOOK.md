@@ -19,12 +19,14 @@ Claude's rulebook in Ahmad-Trading-Chat.pdf. Demo account Spotware
   (0 wins / 3 losses, −€6.45, including a 7-second stop-out).
 - No daily trade-count limit in the current v6 testing phase
   (2026-12-10 evening, Muhammad's instruction): take every setup
-  that forms across S01-S150, up to 2 trades per pair per scan
-  (different strategy families), 11 pairs (10 forex + gold),
+  that forms across S01-S150, maximum ONE open position per
+  pair at any time including gold (duplicate cap, Muhammad
+  approved 2026-12-16 19:36 PKT), 11 pairs (10 forex + gold),
   5 scans a day. Maximum trades, maximum data.
-- The same pair may trade again in a later scan, same direction,
-  if a new setup forms. The old "no second same-direction trade
-  per pair per day" rule is cancelled from v6.
+- The same pair may trade again only after its open position
+  closes and a fresh setup forms (fresh level required after
+  TP/SL). While a position on a pair is open, no new entry on
+  that pair in either direction (duplicate cap, 2026-12-16).
 - The old "one dollar-direction bet" filter is cancelled from v6:
   each pair is judged on its own setup. Correlated trades are
   logged, not skipped.
@@ -95,3 +97,73 @@ Claude's rulebook in Ahmad-Trading-Chat.pdf. Demo account Spotware
   was not enough data. The fix is more looks a day (5 scans),
   more strategies (S01-S150), no per-pair daily cap, no
   correlation filter, and M5/indicator signals counting as TEST.
+
+## Session rule (from 2026-12-15 23:43 PKT, Muhammad approved)
+
+- NEW ENTRIES only 12:30-23:00 PKT Monday-Friday (London/NY
+  sessions). Outside that window: MANAGEMENT ONLY — breakeven
+  moves at +10 pips, closing unsafe trades, journal. No new
+  entry however good the setup looks.
+- The 09:34 morning scan is management-only. Watcher wakes
+  outside the entry window are throttled to one per 30 minutes
+  and carry entries_allowed=false.
+- Friday rule unchanged: close-out at the 18:23 PKT New York
+  check, no new Friday evening trade, watcher silent Fri after
+  18:23 and all weekend.
+- Everything else unchanged: 11 pairs incl. gold, S01-S150,
+  0.01 lot forex / gold volume 100, SL/TP mandatory, min 1:2
+  R:R, no trade-count limit, no daily loss limit, no equity
+  floor, all existing entry rules stay.
+
+## Duplicate cap (from 2026-12-16 19:36 PKT, Muhammad approved)
+
+- Maximum ONE open position per pair at any time, including
+  gold. If a position on a pair is already open in either
+  direction, no new entry on that pair until it closes; after
+  it closes a fresh setup may be taken (no-chase-re-entry rule
+  still applies: fresh level required after TP/SL).
+- Existing open duplicates are not closed just because of the
+  cap — they run to SL/TP/breakeven as normal.
+- This replaces the v6 "up to 2 trades per pair per scan"
+  allowance. Correlation across different pairs is still
+  logged, not skipped; everything else unchanged.
+- Reason: Wed 2026-12-16, 12 of the first 18 session trades
+  were one USD move with duplicates at nearly identical
+  prices; one reversal hit many SLs at once.
+
+## Shadow mode (from 2026-12-16 21:37 PKT, Muhammad's instruction)
+
+Maximum-trades mode is OFF. Shadow mode replaces it entirely.
+2-week freeze until 2026-12-30: NO new rule, strategy or pair
+may be added.
+
+- Only strategies S01-S12, only pairs EURUSD, GBPUSD, USDJPY,
+  AUDUSD, USDCAD. Gold (XAUUSD) shadow only, never executed.
+  M5-only and indicator TEST trades are OFF.
+- Sessions London and New York only: scanning/executing only
+  12:30-23:00 PKT Mon-Fri, scan every 15 minutes. Outside the
+  window management only. Friday close-out unchanged.
+- Executed trades: max 3 per day, max 2 open at once, only 1
+  per currency direction, only Grade A clean setups. Daily
+  stop -2R, weekly stop -5R on executed trades (shadow
+  recording continues). SL mandatory. No execution during
+  news blackout (+/-15 min high-impact news; unsure = shadow).
+- Grade A: H4/H1 trend alignment, liquidity sweep or
+  body-close market shift, valid zone/level, entry at the
+  level on retest hold, SL behind invalidation, TP at 2R.
+  Grade B: any Grade A element missing — shadow only, record
+  why. R = SL distance; forex default SL 10 / TP 20 pips;
+  TP always 2R.
+- Record EVERY signal in automation/shadow/YYYY-MM-DD.md with
+  date, time PKT, session, pair, timeframe, strategy,
+  direction, grade A/B, entry, SL, TP, 1-line reason, spread,
+  executed or shadow and why. Duplicate signal (same pair +
+  strategy + direction within 60 minutes) not counted again.
+- Shadow scoring: TP first +2R, SL first -1R, neither within
+  4 hours expired with the R at that time, both in one candle
+  = loss, no breakeven/trailing in shadow.
+- Grandfathered old-system positions run to SL/TP/breakeven;
+  no NEW executed trade while 2+ positions are open.
+- Daily per-strategy shadow table (signals, win, loss,
+  expired, win %, net R, expectancy); executed results
+  separate. Shadow files included in the evening GitHub push.

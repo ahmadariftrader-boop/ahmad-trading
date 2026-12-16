@@ -4,8 +4,10 @@ Muse trading automation for Ahmad / Muhammad.
 
 Demo only. No live money until the demo test in the roadmap passes.
 
-- Broker: IC Markets, cTrader demo account 10128681 (USD)
-- Balance on 2026-12-04 after the first Muse test trade: $144.60
+- Broker: Spotware, cTrader demo account 5944336 (EUR) — Muse's
+  account since 2026-12-04. The old IC Markets demo 10128681 (USD)
+  stays with Claude.
+- Balance on 2026-12-04 after closing the old EURUSD trade: €1,157.91
 - System: Brad Goh "Market Mechanics" / Smart Money Concepts
 - Pairs: EURUSD, GBPUSD, USDJPY, AUDUSD, USDCAD
 - Sessions: London and New York, Pakistan time

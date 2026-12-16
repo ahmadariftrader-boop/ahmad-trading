@@ -154,9 +154,13 @@ night: about $3,772.75 per oz.
   of the 11 pairs. If truly no setup exists on any pair at
   any scan, log all 11 pairs with reasons — that is the only
   case where a scan takes no trade.
-- Practical limit (v6): up to 2 trades per pair per scan
-  (different strategy families), and the same pair may trade
-  again in a later scan, same direction, if a new setup forms.
+- Duplicate cap (from 2026-12-16 19:36 PKT, Muhammad approved):
+  maximum ONE open position per pair at any time, including
+  gold; no new entry on a pair while a position on it is open
+  in either direction. After it closes a fresh setup may be
+  taken (fresh level required after TP/SL). This replaces the
+  v6 up-to-2-trades-per-pair allowance. See the duplicate-cap
+  section at the end of this file.
   The old "no second same-direction trade per pair per day"
   rule is cancelled. The old "one USD move = one bet" filter
   is cancelled: each pair is judged on its own setup — if
@@ -290,3 +294,98 @@ entries are now driven by a live watcher, not only by the 5 scans:
   from today's journal/deals and never reuse an ID; if the setup
   is already open, manage it only. Entries no longer wait for
   scan times.
+
+### Watcher hours (from 2026-12-15 night, Muhammad's instruction)
+
+The watcher now runs 24 hours, Monday to Friday, silent only
+Friday after the 18:23 PKT close-out and all weekend. Overnight
+wakes manage breakeven moves and take setups that form in the
+Asia session; Asia-range break triggers still arm from 07:00 UTC.
+
+### Session rule — entries only 12:30-23:00 PKT (from 2026-12-15 23:43 PKT, Muhammad approved)
+
+NEW ENTRIES only 12:30-23:00 PKT Monday-Friday (London/NY
+sessions). Outside that window the system does MANAGEMENT ONLY:
+breakeven moves at +10 pips, closing unsafe trades, journal —
+no new entries, however good a setup looks. This supersedes the
+"overnight wakes take Asia-session setups" line above: overnight
+and Asia-morning wakes are management checks only (watcher wakes
+throttled to at most one per 30 minutes outside the entry window,
+payload carries entries_allowed). The 09:34 morning scan is
+management-only. London (13:27), afternoon (16:58), New York
+(18:23) and evening (20:55) scans are inside the window. Friday
+rule unchanged: close-out at the 18:23 PKT New York check, no new
+Friday evening trade, watcher silent Fri after 18:23 and all
+weekend. Reason (Muhammad, 2026-12-15 night): dead-session trades
+without big moves kept hitting the 10-pip SL in noise — Tuesday
+2026-12-15 closed 5W/43SL, wins came in London/NY moves.
+
+### Duplicate cap — one open position per pair (from 2026-12-16 19:36 PKT, Muhammad approved)
+
+Maximum ONE open position per pair at any time, including gold.
+If a position on a pair is already open in either direction, no
+new entry on that pair until it closes; after it closes a fresh
+setup may be taken (no-chase-re-entry rule still applies: fresh
+level required after TP/SL). Existing open duplicates are not
+closed just because of the cap — they run to SL/TP/breakeven as
+normal. This replaces the v6 "up to 2 trades per pair per scan"
+allowance above. Correlation across different pairs is still
+logged, not skipped. Reason (Wed 2026-12-16, first session-rule
+day): 12 of the first 18 session trades were one USD-strong
+move, several duplicates at nearly identical prices (USDCAD
+1.44544/1.44546, NZDUSD 0.53356/0.53355, EURJPY
+173.853/173.864, GBPJPY 207.055/207.051); one USD reversal in
+New York hit many SLs at once. Maximum trades stay, but each
+bet must be a different pair.
+
+## Shadow mode (from 2026-12-16 21:37 PKT, Muhammad's instruction)
+
+Maximum-trades mode is OFF. Shadow mode replaces it entirely.
+2-week freeze until 2026-12-30: NO new rule, strategy or pair
+may be added.
+
+- Only strategies S01-S12, only pairs EURUSD, GBPUSD, USDJPY,
+  AUDUSD, USDCAD. Gold (XAUUSD) shadow only, never executed.
+  M5-only and indicator TEST trades are OFF.
+- Sessions London and New York only: scanning/executing only
+  12:30-23:00 PKT Mon-Fri, scan every 15 minutes (watcher wake).
+  Outside the window: management only, no new entry, no new
+  signal recording. Friday close-out unchanged (18:23 PKT New
+  York check, no new Friday evening trade).
+- Executed trades: max 3 per day, max 2 open at once, only 1
+  per currency direction (USDJPY BUY and USDCAD BUY are both
+  long USD; EURUSD SELL is also long USD), only Grade A clean
+  setups. Daily stop -2R, weekly stop -5R on executed trades;
+  when hit, no more executed trades that day/week, shadow
+  recording continues. SL mandatory. No execution during news
+  blackout (+/-15 min around high-impact news for the pair's
+  currencies; if unsure, shadow only).
+- Grade A: H4/H1 trend alignment, liquidity sweep or body-close
+  market shift, valid zone/level, entry at the level on retest
+  hold, SL behind invalidation, TP at 2R — all elements
+  present. Grade B: S01-S12 setup forms but any Grade A element
+  missing — shadow only, record why. R = SL distance; forex
+  default SL 10 pips / TP 20 pips unless structure demands
+  otherwise; TP always 2R.
+- Record EVERY signal in automation/shadow/YYYY-MM-DD.md: date,
+  time PKT, session, pair, timeframe, strategy number,
+  direction, grade A/B, entry, SL, TP, 1-line entry reason,
+  spread, executed or shadow, and if shadow, why. Duplicate
+  signal (same pair + strategy + direction within 60 minutes)
+  is not counted again.
+- Shadow scoring: TP first = +2R, SL first = -1R, neither
+  within 4 hours = expired with the R at that time. Both
+  touched in one candle = loss (-1R). No breakeven/trailing
+  in shadow. Executed trades keep +10 pips breakeven
+  management.
+- Grandfathered positions from the old system: manage to
+  SL/TP/breakeven as before, never close them for the new
+  limits. No NEW executed trade while 2+ positions are open.
+  The 3/day, currency-direction and daily/weekly stop limits
+  apply to new executed trades from 2026-12-16 21:37 PKT.
+- Daily report: per-strategy table (signals, win, loss,
+  expired, win %, net R, expectancy) in the shadow file;
+  executed trades' results reported separately. Daily files
+  in automation/shadow/, included in the evening GitHub push.
+- Demo Spotware 5944336 only, never live, never IC Markets
+  10128681. Never share password, API key or account login.
