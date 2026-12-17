@@ -5520,3 +5520,320 @@ kul entries 46.
   hua — shadow net **-2R** (2 scored, dono S08 engulfing, 14
   open carry). Executed phir bhi koi nahi (0R), balance
   **€1,135.61**, equity €1,136.36, 5 grandfathered open.
+
+## Shadow mode scan — 2026-12-16 22:38 PKT
+
+- Balance **€1,135.61**, equity €1,136.45, 5 grandfathered
+  positions open (login 5944336 demo verify). Koi nayi breakeven
+  nahi, koi close nahi.
+- Shadow scoring: 14 open signals par na TP na SL touch — sab
+  open (scored 2, dono -1R). 4 naye Grade B signals: EURUSD S02
+  SELL 1.06721, AUDUSD S01 SELL 0.63825, USDCAD S08 BUY 1.44832,
+  XAUUSD S02 SELL 3623.91 (gold shadow only). Kul 20 signals,
+  18 open. Koi executed trade nahi (Grade A koi nahi, max-2-open
+  rule). Detail: automation/shadow/2026-12-16.md.
+
+## Shadow mode scan — 2026-12-16 22:53 PKT
+
+- Balance **€1,135.61**, equity €1,137.07, 5 grandfathered
+  positions open (login 5944336 demo verify). Koi nayi breakeven
+  nahi, koi close nahi.
+- Shadow scoring: gold S02 SELL aur gold S11 SELL dono SL -1R;
+  scored ab 4, sab -1R, net **-4R**, baaki 16 open signals par na
+  TP na SL touch. 6 naye Grade B signals: EURUSD S08 SELL
+  1.06680, GBPUSD S08 SELL 1.27366, USDJPY S02 BUY 162.254,
+  AUDUSD S02 SELL 0.63796, USDCAD S02 BUY 1.44889, XAUUSD S01
+  SELL 3622.54 (gold shadow only). Kul 26 signals, 22 open.
+  Koi executed trade nahi (Grade A koi nahi, max-2-open rule).
+  Detail: automation/shadow/2026-12-16.md.
+
+## Shadow management check — 2026-12-16 23:27 PKT
+
+- Session window band: koi nayi entry/signal nahi, sirf management.
+  Balance **€1,135.61**, equity €1,137.89, 5 grandfathered positions
+  open (login 5944336 demo verify).
+- EURJPY SELL (entry 173.115) +11.3 pips par SL breakeven 173.115
+  par move, TP 172.915 waisa hi, verify ho gaya. Baaki positions
+  +10 pips se neeche ya pehle se breakeven par, koi close nahi.
+- Shadow scoring: gold S01 BUY (21:53) SL -1R; scored ab 5, sab
+  -1R, net **-5R**, 21 signals open. Koi executed trade nahi.
+  Detail: automation/shadow/2026-12-16.md.
+
+## 2026-12-17 08:27 PKT — management check (shadow mode)
+
+Session active, login 5944336 demo, balance €1,134.64, koi open position nahi (grandfathered positions raat ko band ho gayin). Session window se bahir, koi naya signal/entry nahi. Kal ke baaki 21 shadow signals score: 0 TP, 8 SL, 13 expired (+3.42R). Kal ka final shadow net -9.58R (26 signals, 0 win, 13 SL, 13 expired). Koi executed trade nahi.
+
+## 2026-12-17 09:33 PKT — management check (shadow mode)
+
+Session active, login 5944336 demo, balance €1,134.64, equity €1,134.64, koi open position ya pending order nahi. Session window (12:30-23:00 PKT) se bahir, koi naya signal/entry nahi, koi breakeven/close nahi. Kal ke tamam shadow signals score ho chuke, aaj koi open shadow signal nahi.
+
+## 2026-12-17 09:34 PKT — morning management (shadow mode)
+
+Session active, login 5944336 demo, balance **€1,134.64**, equity
+€1,134.64, koi open position nahi, koi pending order nahi.
+Session window se bahir — koi nayi entry/signal nahi, pehla shadow
+scan 12:30 PKT. Raat ko 5 grandfathered positions band huin, net
+**-€0.97**: NZDUSD SELL SL -€0.98, EURGBP SELL TP +€2.30, AUDUSD
+SELL SL -€1.72, EURJPY SELL breakeven -€0.39, USDJPY BUY breakeven
+-€0.18. Ab grandfathered positions khatm — max-2-open limit nayi
+Grade A trade ko nahi rokegi. Kal ke 26 shadow signals sab scored
+verify hue: 0 win, 13 SL, 13 expired, net **-9.58R**; koi executed
+trade nahi (0R). Detail: automation/shadow/2026-12-16.md aur
+automation/journal/2026-12-17.md.
+
+## 2026-12-17 11:19 PKT — management check (shadow mode)
+
+Session active, login 5944336 demo, balance €1,134.64, equity €1,134.64, koi open position ya pending order nahi. Session window se bahir — koi naya signal/entry, breakeven ya close nahi. Aaj koi open shadow signal nahi. Pehla shadow scan 12:30 PKT.
+
+## 2026-12-17 13:27 PKT — London shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Aaj ke pehle 4 shadow signals, sab Grade B, 0 Grade A,
+0 executed: EURUSD S03 BUY 1.06865 (Asia high break, H4/H1 alignment
+nahi), USDJPY S01 SELL 162.102 (equal highs sweep, uptrend ke khilaf),
+USDCAD S04 BUY 1.44699 (Asia low fakeout, entry extended), XAUUSD S01
+SELL 3672.14 (gold shadow only). GBPUSD/AUDUSD par saaf signal nahi.
+Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 14:27 PKT — London shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 13:27 USDCAD S04 BUY SL -1R aur
+XAUUSD S01 SELL SL -1R; EURUSD S03 BUY open (TP 1.07065 se 0.2 pip
+peeche, high 1.07063), USDJPY S01 SELL open. Scored aaj 2, shadow
+net -2R. 6 naye signals, sab Grade B, 0 Grade A, 0 executed (ek hi
+USD-weak move, H4/H1 alignment ya retest-hold entry missing, entry
+extended): EURUSD S02 BUY 1.07050, GBPUSD S06 BUY 1.27875, USDJPY
+S02 SELL 161.994, AUDUSD S03 BUY 0.64182, USDCAD S06 SELL 1.44426,
+XAUUSD S01 BUY 3685.62 (gold shadow only). Kul aaj 10 signals,
+8 open, executed 0R. Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 14:42 PKT — London shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 13:27 EURUSD S03 BUY TP +2R aur
+14:27 XAUUSD S01 BUY SL -1R; scored aaj 4, shadow net -1R.
+2 naye Grade B signals, 0 executed: EURUSD S06 BUY 1.07064,
+AUDUSD S02 BUY 0.64198 (H4/H1 alignment missing, entry extended).
+Kul aaj 12 signals, 8 open, executed 0R.
+Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 16:58 PKT — London shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 13:27 USDJPY S01 SELL TP +2R,
+14:27 GBPUSD S06 BUY SL -1R, 14:27 USDCAD S06 SELL SL -1R;
+scored aaj 7, shadow net -1R, 5 purane open. 5 naye Grade B
+S01 signals, 0 Grade A, 0 executed: EURUSD BUY 1.07020,
+USDJPY BUY 161.939, AUDUSD BUY 0.64175, USDCAD BUY 1.44482,
+XAUUSD BUY 3678.65 (gold shadow only) — H4/H1 alignment ya
+retest-hold entry missing, news blackout verify nahi ho saka.
+Kul aaj 17 signals, 10 open, executed 0R.
+Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 17:03 PKT — afternoon shadow scan (scheduled)
+
+Session active, login 5944336 demo verify. Balance €1,134.64,
+koi open position nahi. 16:58 ki scoring aur 5 S01 signals
+concurrent watcher scan ne record kar diye the — duplicate nahi
+kiye. Extra: 17:00 news spike par 14:42 EURUSD S06 BUY SL -1R
+(low 1.06958); scored aaj 8 (2 TP, 6 SL), shadow net -2R.
+2 naye Grade B signals, 0 Grade A, 0 executed: GBPUSD S06 SELL
+1.27228 (news spike break, entry ~52 pips extended), AUDUSD S12
+SELL 0.64142 (double-top neckline break, H1 uptrend ke khilaf).
+Kul aaj 19 signals, 11 open, executed 0R.
+Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 18:25 PKT — New York shadow check
+
+Session active, login 5944336 demo verify. Balance €1,134.64, koi
+open position nahi. Shadow scoring: 11 open signals sab score hue
+— 6 TP (+12R), 5 SL (-5R), batch net +7R; scored aaj kul 19
+(8 TP, 11 SL), shadow net +5R. 2 naye Grade B signals, 0 Grade A,
+0 executed: EURUSD S06 BUY 1.07127 (retest hold saaf nahi) aur
+GBPUSD S01 BUY 1.27793 (entry sweep se ~64 pips extended); news
+blackout verify nahi, shak par shadow only. Kul aaj 21 signals,
+2 open, executed 0R. Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 18:47 PKT — New York shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 18:25 GBPUSD S01 BUY SL -1R,
+EURUSD S06 BUY abhi open; scored aaj 20 (8 TP, 12 SL), shadow
+net +4R. 5 naye Grade B signals, 0 Grade A, 0 executed: EURUSD
+S01 SELL 1.07113, USDJPY S01 SELL 161.282, AUDUSD S01 BUY
+0.64301, USDCAD S02 BUY 1.44444, XAUUSD S01 SELL 3677.93 (gold
+shadow only). Kul aaj 26 signals, 6 open, executed 0R.
+Detail: automation/shadow/2026-12-17.md.
+
+
+## 2026-12-17 19:01 PKT — New York shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 18:25 EURUSD S06 BUY SL -1R;
+18:47 ke 5 signals abhi open; scored aaj 21 (8 TP, 13 SL),
+shadow net +3R. 2 naye Grade B signals, 0 Grade A, 0 executed:
+EURUSD S02 SELL 1.06940, GBPUSD S02 SELL 1.27461. Kul aaj 28
+signals, 7 open, executed 0R. Detail:
+automation/shadow/2026-12-17.md.
+
+## 19:17 PKT — New York shadow scan
+
+Session active, login 5944336 demo verify. Balance €1,134.64,
+koi open position nahi. Shadow scoring: 18:47 ke 4 signals score
+hue — EURUSD S01 SELL TP +2R, XAUUSD S01 SELL TP +2R, USDJPY S01
+SELL SL -1R, AUDUSD S01 BUY SL -1R (batch +2R). Scored aaj kul 25
+(10 TP, 15 SL), shadow net +5R, 3 purane open. 4 naye Grade B
+signals, 0 Grade A, 0 executed: EURUSD S01 BUY 1.06980, USDJPY
+S02 BUY 161.335, AUDUSD S02 SELL 0.64205, XAUUSD S01 BUY 3671.46
+(gold shadow only) — retest-hold entry/alignment missing, news
+blackout verify nahi. Kul aaj 32 signals, 7 open, executed 0R,
+koi stop nahi laga. Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 20:27 PKT — New York shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 6 purane signals score hue, 3 TP
+(USDCAD S02 BUY, GBPUSD S02 SELL, USDJPY S02 BUY) aur 3 SL
+(EURUSD S02 SELL, EURUSD S01 BUY, XAUUSD S01 BUY), batch net +3R.
+Scored aaj kul 31 (13 TP, 18 SL), shadow net +8R, AUDUSD S02 SELL
+abhi open. 6 naye Grade B signals, 0 Grade A, 0 executed: EURUSD
+S02 BUY 1.07008, GBPUSD S01 SELL 1.27304, USDJPY S06 BUY 161.493,
+AUDUSD S02 BUY 0.64235, USDCAD S02 SELL 1.44564, XAUUSD S01 SELL
+3671.97 (gold shadow only) — retest-hold entry/alignment missing,
+news blackout verify nahi. Kul aaj 38 signals, 7 open, executed
+0R, koi stop nahi laga. Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 20:42 PKT — New York shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 7 open signals mein koi score nahi
+hua (na TP na SL), scored aaj kul 31 (13 TP, 18 SL), shadow net
++8R. 3 naye Grade B signals, 0 Grade A, 0 executed: EURUSD S01
+SELL 1.06988, AUDUSD S01 SELL 0.64246, XAUUSD S01 BUY 3670.60
+(gold shadow only) — retest-hold entry/alignment missing, news
+blackout verify nahi. Kul aaj 41 signals, 10 open, executed 0R,
+koi stop nahi laga. Detail: automation/shadow/2026-12-17.md.
+
+## 20:56 PKT — New York evening shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 3 purane signals SL hue (AUDUSD
+19:17 S02 SELL, GBPUSD 20:27 S01 SELL, XAUUSD 20:27 S01 SELL),
+batch -3R. Scored aaj kul 34 (13 TP, 21 SL), shadow net +5R.
+3 naye Grade B signals, 0 Grade A, 0 executed: GBPUSD S02 BUY
+1.27475, USDJPY S02 BUY 161.588, XAUUSD S02 BUY 3676.40 (gold
+shadow only) — alignment/retest-hold entry missing, news blackout
+verify nahi. Kul aaj 44 signals, 10 open, executed 0R, koi stop
+nahi laga. Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 20:57 PKT — New York shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Ye wake 20:56 evening scan ke foran baad aaya, is
+liye usi ki scoring aur 3 signals dobara nahi gine. Dobara check
+par 10 open shadow signals mein koi TP/SL touch nahi hua aur koi
+naya distinct S01-S12 signal nahi bana (60-minute duplicates).
+0 Grade A, 0 executed. Kul aaj 44 signals, scored 34 (13 TP,
+21 SL), shadow net +5R, 10 open, executed 0R, koi stop nahi laga.
+Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 21:12 PKT — New York shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: XAUUSD 20:56 S02 BUY SL -1R
+(21:00 low 3669.91). Scored aaj kul 35 (13 TP, 22 SL), shadow
+net +4R, 9 purane open. 3 naye Grade B signals, 0 Grade A, 0
+executed: GBPUSD S06 BUY 1.27617, USDJPY S01 SELL 161.516,
+USDCAD S01 BUY 1.44523 — retest-hold entry/alignment missing,
+news blackout verify nahi. Kul aaj 47 signals, 12 open, executed
+0R, koi stop nahi laga. Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 21:27 PKT — New York shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 2 TP (XAUUSD 20:42 S01 BUY, GBPUSD
+20:56 S02 BUY) aur 4 SL, batch net 0R. Scored aaj kul 41 (15 TP,
+26 SL), shadow net +4R, 6 purane open. 3 naye Grade B signals, 0
+Grade A, 0 executed: EURUSD S06 BUY 1.07113, AUDUSD S06 BUY
+0.64326, XAUUSD S01 SELL 3673.82 (gold shadow only) —
+retest-hold entry/alignment missing, news blackout verify nahi.
+Kul aaj 50 signals, 9 open, executed 0R, koi stop nahi laga.
+Detail: automation/shadow/2026-12-17.md.
+
+## 21:42 PKT — New York shadow scan
+
+Session active, login 5944336 demo, balance €1,134.64, koi open
+position nahi. Shadow scoring: 2 purane signals SL hue (USDJPY
+21:12 S01 SELL 21:30 high 161.647, XAUUSD 21:27 S01 SELL 21:30
+high 3678.81), batch -2R. Scored aaj kul 43 (15 TP, 28 SL),
+shadow net +2R, 7 purane open. 1 naya Grade B signal, 0 Grade A,
+0 executed: USDJPY S06 BUY 161.647 (161.598 break, retest hold
+nahi, alignment nahi, news blackout verify nahi). Kul aaj 51
+signals, 8 open, executed 0R, koi stop nahi laga.
+Detail: automation/shadow/2026-12-17.md.
+
+## 2026-12-17 21:52 PKT — Evening report (shadow mode)
+
+Session active, login 5944336 demo verify, balance **€1,134.64**,
+equity €1,134.64, koi open position ya pending order nahi. Aaj
+koi executed trade nahi hua — poora din ek bhi Grade A signal
+nahi bana. Deals mein aaj sirf 5 grandfathered positions ki
+subah wali bandish hai, net -€0.97 (NZDUSD SL -€0.98, EURGBP TP
++€2.30, AUDUSD SL -€1.72, EURJPY breakeven -€0.39, USDJPY
+breakeven -€0.18); ye shadow/executed R mein shamil nahi. Ab
+grandfathered positions khatm. SL/TP unit check saaf hai, koi
+100/200-pip unit ghalti nahi mili.
+
+Aaj kul **51 signals: 0 Grade A, 51 Grade B, 0 executed.**
+Scored 43: 15 TP (+30R), 28 SL (-28R), 0 expired, shadow net
+**+2.00R**. 8 signals abhi open hain (sab 4 ghantay se kam
+purane, TP/SL touch nahi hua) — kal score honge, force result
+nahi diya. Gold shadow-only 9 signals, net 0R.
+
+Shadow table summary (poori table shadow file mein):
+- S01: 23 signals, 7W/16L, 30.4% win, net -2.00R, expectancy -0.09R (gold 8).
+- S02: 14 signals, 6W/5L, 3 open, 54.5% win, net +7.00R, expectancy +0.64R (gold 1). Din ka best net.
+- S03: 2 signals, 2W/0L, net +4.00R, expectancy +2.00R — chhota sample.
+- S04: 1 signal, 0W/1L, net -1.00R. S12: 1 signal, 0W/1L, net -1.00R.
+- S06: 10 signals, 0W/5L, 5 open, net -5.00R, expectancy -1.00R. Din ka worst.
+- S05, S07-S11: aaj koi signal nahi.
+- Kul: 51 signals, 15W/28L, 34.9% win, net +2.00R, expectancy +0.05R.
+
+Executed alag: aaj 0 trade, day total 0R, week total 0R, daily
+-2R / weekly -5R stop nahi laga. Week shadow (16-17 Dec) net
+-7.58R hai (kal -9.58R, aaj +2.00R).
+
+Lesson of the day: aaj market ne setups diye lekin Grade A wala
+saaf combination (H4/H1 alignment + sweep/shift + level par
+retest-hold entry) ek baar bhi nahi bana, aur news blackout
+verify na hone se bhi sab shadow raha — is liye executed column
+khaali hai, ye system ki kharabi nahi, discipline hai. Data ki
+baat: S06 retest entries aaj 0/5 scored rahi aur S01 sweep
+30.4% win ke saath breakeven (33.3%) se neeche raha, jabke
+S02/S03 break-shift signals ne net positive rakha. Freeze
+2026-12-30 tak hai, is liye koi rule change nahi — sirf pattern
+record kar diya hai, faisla freeze ke baad ke data par hoga.
+Balance: **€1,134.64**. Detail: automation/shadow/2026-12-17.md.
+
+21:57 PKT shadow scan 2026-12-17 (evening report ke baad):
+session active, login 5944336, balance €1,134.64, koi open
+position nahi. 8 open shadow signals mein koi TP/SL touch nahi.
+1 naya Grade B signal USDCAD S02 BUY 1.44518 (SL 1.44418,
+TP 1.44718), shadow only. 0 Grade A, 0 executed. Aaj kul
+52 signals, scored 43, shadow net +2R, 9 open.
+
+22:12 PKT shadow scan 2026-12-17: session active, login 5944336,
+balance €1,134.64, koi open position nahi. GBPUSD 21:12 S06 BUY
+TP +2R; scored kul 44 (16 TP, 28 SL), shadow net +4R. 5 naye
+Grade B signals (EURUSD S02 BUY 1.07163, GBPUSD S01 SELL 1.27778,
+USDJPY S02 SELL 161.569, AUDUSD S02 BUY 0.64379, XAUUSD S02 BUY
+3688.67 gold shadow only), 0 Grade A, 0 executed. Aaj kul
+57 signals, 13 open.
+
+22:27 PKT shadow scan 2026-12-17: session active, login 5944336,
+balance €1,134.64, koi open position nahi. USDJPY 21:42 S06 BUY
+shadow SL -1R; scored kul 45 (16 TP, 29 SL), shadow net +3R.
+1 naya Grade B signal GBPUSD S02 SELL 1.27677 (SL 1.27777,
+TP 1.27477), shadow only. 0 Grade A, 0 executed. Aaj kul
+58 signals, 13 open.

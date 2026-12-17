@@ -389,3 +389,24 @@ may be added.
   in automation/shadow/, included in the evening GitHub push.
 - Demo Spotware 5944336 only, never live, never IC Markets
   10128681. Never share password, API key or account login.
+
+### SL/TP unit table (added 2026-12-17, Muhammad approved)
+
+Error prevention only — not a trading rule change; the shadow-mode
+freeze to 2026-12-30 stays intact. Added to the watcher prompt and
+all six scan/report instructions, each saved copy read back and
+verified the same day. Root cause: the saved instructions never
+stated the forex/JPY relative units, so each run guessed; the
+1000/2000 mistake (100/200 pips instead of 10/20) happened twice
+on 2026-12-15 and was amended immediately each time.
+
+- create_order MARKET: relativeStopLoss / relativeTakeProfit,
+  relative value = price distance × 100000.
+- 5-digit forex (EURUSD, GBPUSD, AUDUSD, USDCAD): SL 10 pips = 100,
+  TP 20 pips = 200. NEVER 1000/2000.
+- JPY pairs (USDJPY, 3-digit): SL 10 pips = 10000, TP 20 pips = 20000.
+- Gold XAUUSD (shadow only, never executed): $4 = 400000, $8 = 800000.
+- Any other distance: relative = distance × 100000, sanity-check
+  against this table before sending.
+- After every fill, verify SL/TP on get_positions immediately; if
+  units are wrong, amend_position at once and journal the mistake.
