@@ -185,3 +185,48 @@ six scan/report instructions, verified by read-back the same day.
   against this table before sending.
 - After every fill, verify SL/TP on get_positions immediately; if
   units are wrong, amend_position at once and journal the mistake.
+
+## Retest-entry executed system (from 2026-12-18 10:20 PKT, Muhammad approved)
+
+Shadow mode ENDED and the freeze ended by Muhammad's instruction;
+he approved Muse's limited-system proposal over no-limit trading
+and added that the watcher watches 24 hours. Maximum-trades mode
+stays OFF. This section supersedes the shadow-mode section above.
+
+- Only strategies S01-S12, only pairs EURUSD, GBPUSD, USDJPY,
+  AUDUSD, USDCAD. Gold (XAUUSD) record/shadow only, never
+  executed. M5-only and indicator TEST trades stay OFF.
+- Watcher watches 24 hours Mon-Fri; EXECUTION only 12:30-23:00
+  PKT London/New York. Outside the window: manage open trades
+  (breakeven at +10 pips, close if idea dead), score/record
+  setups, no execution. Silent after Friday 18:23 close-out and
+  weekends. No new Friday evening executed trade.
+- Entry ONLY on level retest-hold: H4/H1 trend + sweep or
+  body-close market shift + valid level, price returns to the
+  level and holds, entry at the level, SL behind invalidation,
+  TP at 2R. Extended entries NOT taken; record waiting/skipped
+  with reason. Replaces the Grade A/B execution gate.
+- Limits: max 3 executed/day, max 2 open, 1 per currency
+  direction, daily stop -2R, weekly stop -5R, SL mandatory, no
+  execution in news blackout (+/-15 min; unsure = skip, record).
+- Record every setup in automation/shadow/YYYY-MM-DD.md with all
+  fields plus executed or not and why; 60-min duplicate rule.
+  Non-executed scoring TP +2R / SL -1R / 4h expired. Daily
+  report executed first, per-strategy table separate, never
+  merged.
+- SL/TP unit table (2026-12-17) unchanged. Demo Spotware
+  5944336 only; credentials never shared.
+
+### Watcher clarification (2026-12-18 10:21 PKT, Muhammad)
+
+Watcher keeps taking/recording SIGNALS 24 hours Mon-Fri in ALL
+sessions (Sydney/Tokyo/London/New York, overlaps labelled), on
+the 5 traded pairs + gold + EURJPY/GBPJPY/USDCHF/NZDUSD/EURGBP
+(signal data only, never executed). Separate daily watcher
+report automation/watcher/YYYY-MM-DD.md summarises signals by
+session/pair/strategy with scoring (TP +2R / SL -1R / 4h
+expired), kept separate from executed results — reports show
+executed first, watcher data second, never merged. Execution
+rules unchanged: retest-hold entry, 5 pairs, max 3/day, max 2
+open, 1 per currency direction, daily -2R, weekly -5R,
+execution only 12:30-23:00 PKT, Friday 18:23 close-out.

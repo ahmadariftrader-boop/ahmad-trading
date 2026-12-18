@@ -410,3 +410,54 @@ on 2026-12-15 and was amended immediately each time.
   against this table before sending.
 - After every fill, verify SL/TP on get_positions immediately; if
   units are wrong, amend_position at once and journal the mistake.
+
+## Retest-entry executed system (from 2026-12-18 10:20 PKT, Muhammad approved)
+
+Shadow mode ENDED and the freeze ended by Muhammad's instruction;
+he approved Muse's limited-system proposal over no-limit trading
+and added that the watcher watches 24 hours. Maximum-trades mode
+stays OFF. This section supersedes the shadow-mode section above.
+
+- Only strategies S01-S12, only pairs EURUSD, GBPUSD, USDJPY,
+  AUDUSD, USDCAD. Gold (XAUUSD) record/shadow only, never
+  executed. M5-only and indicator TEST trades stay OFF.
+- Watcher watches 24 hours Mon-Fri (15-min wakes in the execution
+  window, 30-min monitoring wakes outside: manage open trades,
+  breakeven at +10 pips, close if idea dead, score/record setups).
+  EXECUTION only 12:30-23:00 PKT London/New York. Silent after
+  Friday 18:23 close-out and weekends. Friday close-out 18:23
+  PKT, no new Friday evening executed trade.
+- Entry ONLY on level retest-hold: setup forms (H4/H1 trend +
+  sweep or body-close market shift + valid zone/level), price
+  returns to the level and holds, entry at the level, SL behind
+  invalidation, TP at 2R. Extended entries are NOT taken; record
+  waiting/skipped with reason. This replaces the Grade A/B
+  execution gate. R = SL distance; forex default SL 10 / TP 20
+  pips; TP always 2R.
+- Limits: max 3 executed/day, max 2 open, max 1 per currency
+  direction, daily stop -2R, weekly stop -5R, SL mandatory, no
+  execution in news blackout (+/-15 min; unsure = skip, record).
+- Record every setup in automation/shadow/YYYY-MM-DD.md (same
+  folder/format) with all fields plus executed or not and why;
+  duplicate same pair+strategy+direction within 60 min.
+  Non-executed scoring TP +2R / SL -1R / 4h expired; executed by
+  real result. Daily report: executed trades FIRST
+  (taken/won/lost/open/balance), then per-strategy table
+  separate. Never merge executed and non-executed numbers.
+- SL/TP unit table (2026-12-17) unchanged.
+- Demo Spotware 5944336 only, never live, never IC Markets
+  10128681. Credentials never shared.
+
+### Watcher clarification (2026-12-18 10:21 PKT, Muhammad)
+
+Watcher keeps taking/recording SIGNALS 24 hours Mon-Fri in ALL
+sessions (Sydney/Tokyo/London/New York, overlaps labelled), on
+the 5 traded pairs + gold + EURJPY/GBPJPY/USDCHF/NZDUSD/EURGBP
+(signal data only, never executed). Separate daily watcher
+report automation/watcher/YYYY-MM-DD.md summarises signals by
+session/pair/strategy with scoring (TP +2R / SL -1R / 4h
+expired), kept separate from executed results — reports show
+executed first, watcher data second, never merged. Execution
+rules unchanged: retest-hold entry, 5 pairs, max 3/day, max 2
+open, 1 per currency direction, daily -2R, weekly -5R,
+execution only 12:30-23:00 PKT, Friday 18:23 close-out.
