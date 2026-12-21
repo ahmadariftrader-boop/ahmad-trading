@@ -6307,3 +6307,158 @@ Agla qadam Muhammad ka faisla hai: ya gate waisa hi rakhen
 aur Monday London/NY mein asal retest-hold ka intezaar
 karen, ya entry zone ki definition (level se kitne pips
 andar entry jaiz hai) wazeh karen. Balance €1,134.64.
+
+## 2026-12-21 — Monday
+
+08:27 PKT Sydney/Tokyo watcher wake (entries_allowed=false):
+Executed pehle — 0 trade, koi execution nahi hui. cTrader
+session dead hai: get_session_status, get_balance aur
+get_positions teeno par HTTP 401 aaya, login 5944336 verify
+nahi ho saka. Is liye watcher scan/signal recording/scoring
+aur open-trade management is wake par nahi ho saka. Muhammad
+ko secure reconnect karna hoga, Spotware Demo 5944336 select
+karke (IC Markets nahi); Client ID/Secret chat mein nahi
+bhejna. Balance is wake par verify nahi ho saka (aakhri
+verified balance €1,134.64, Fri 2026-12-18).
+
+09:33 PKT Sydney/Tokyo watcher wake (entries_allowed=false):
+Executed pehle — 0 trade. cTrader session abhi bhi dead hai,
+teeno checks (session/balance/positions) par HTTP 401, login
+5944336 verify nahi ho saka; scan/signal recording/scoring/
+management nahi ho saka. Secure reconnect zaroori hai,
+Spotware Demo 5944336 select karke (IC Markets nahi).
+
+09:34 PKT Monday morning management run: Executed pehle —
+0 trade taken, 0 won, 0 lost, open verify nahi ho saka.
+cTrader session ab bhi dead hai (get_session_status,
+get_balance, get_positions — teeno HTTP 401), login 5944336
+verify nahi ho saka; 08:27 PKT wake par bhi yehi haal tha.
+Open-trade management, balance check aur watcher signal
+recording/scoring nahi ho saka. Friday ke signals sab final
+score ho chukay thay (0 open), weekend koi signal nahi, to
+score karne ko kuch baqi nahi tha. Aakhri verified balance
+€1,134.64 (Fri 2026-12-18, flat). Muhammad ko secure
+reconnect karna hoga, Spotware Demo 5944336 select karke
+(IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+Reconnect na hua to 12:30 PKT execution window mein bhi
+koi trade nahi lag sakegi. Watcher data alag: aaj abhi tak
+koi signal record nahi hua (session dead ki wajah se).
+
+13:27 PKT Tokyo/London retest-entry scan (entries_allowed=true):
+Executed pehle — 0 trade taken, 0 won, 0 lost, open verify
+nahi ho saka. cTrader session abhi bhi dead hai:
+get_session_status, get_balance aur get_positions teeno par
+HTTP 401, login 5944336 verify nahi ho saka. London/NY
+execution window mein bhi scan/signal recording/scoring/
+management/execution nahi ho saka. Watcher data alag: aaj
+abhi tak koi signal record nahi hua (session dead). Aakhri
+verified balance €1,134.64 (Fri 2026-12-18, flat). Muhammad
+ko secure reconnect karna hoga, Spotware Demo 5944336 select
+karke (IC Markets nahi); Client ID/Secret chat mein nahi
+bhejna.
+
+## 2026-12-21 — London scan 13:27 PKT
+Executed pehle: 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session ab bhi dead (get_session_status/get_balance/get_positions sab HTTP 401, login 5944336 verify nahi hua; subah 08:27/09:33/09:34 PKT par bhi yehi tha). Scan, watcher recording/scoring aur execution nahi ho saka; aaj ki shadow/watcher file abhi tak nahi bani. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Muhammad ko secure reconnect karna hoga, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+13:43 PKT Tokyo/London retest-entry scan (entries_allowed=true):
+Executed pehle — 0 trade taken, 0 won, 0 lost, open verify
+nahi ho saka. cTrader session abhi bhi dead hai,
+get_session_status/get_balance/get_positions teeno HTTP 401,
+login 5944336 verify nahi hua. Scan/recording/scoring/
+management/execution nahi ho saka. Watcher data alag: aaj
+abhi tak koi signal record nahi hua (session dead). Aakhri
+verified balance €1,134.64 (Fri 2026-12-18, flat). Muhammad
+ko secure reconnect karna hoga, Spotware Demo 5944336 select
+karke (IC Markets nahi); Client ID/Secret chat mein nahi
+bhejna.
+
+14:27 PKT London retest-entry scan (entries_allowed=true):
+Executed pehle — 0 trade taken, 0 won, 0 lost, open verify
+nahi ho saka. cTrader session abhi bhi dead hai,
+get_session_status/get_balance/get_positions teeno HTTP 401,
+login 5944336 verify nahi hua. Scan/recording/scoring/
+management/execution nahi ho saka. Watcher data alag: aaj
+abhi tak koi signal record nahi hua (session dead). Aakhri
+verified balance €1,134.64 (Fri 2026-12-18, flat). Muhammad
+ko secure reconnect karna hoga, Spotware Demo 5944336 select
+karke (IC Markets nahi); Client ID/Secret chat mein nahi
+bhejna.
+
+16:58 PKT London afternoon scan (2026-12-21, execution window ke andar):
+Executed pehle — 0 trade taken, 0 won, 0 lost, open verify
+nahi ho saka. cTrader session ab bhi dead hai,
+get_session_status/get_balance/get_positions teeno HTTP 401,
+login 5944336 verify nahi hua. Scan/recording/scoring/
+management/execution nahi ho saka. Watcher data alag: aaj
+abhi tak koi signal record nahi hua (session dead), aaj ki
+shadow/watcher file nahi bani. Aakhri verified balance
+€1,134.64 (Fri 2026-12-18, flat). Muhammad ko secure
+reconnect karna hoga, Spotware Demo 5944336 select karke
+(IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+16:58 PKT London retest-entry scan (entries_allowed=true):
+Executed pehle — 0 trade taken, 0 won, 0 lost, open verify
+nahi ho saka. cTrader session abhi bhi dead hai,
+get_session_status/get_balance/get_positions teeno HTTP 401,
+login 5944336 verify nahi hua. Scan/recording/scoring/
+management/execution nahi ho saka. Watcher data alag: aaj
+abhi tak koi signal record nahi hua (session dead). Aakhri
+verified balance €1,134.64 (Fri 2026-12-18, flat). Muhammad
+ko secure reconnect karna hoga, Spotware Demo 5944336 select
+karke (IC Markets nahi); Client ID/Secret chat mein nahi
+bhejna.
+
+18:23 PKT London/New York retest-entry scan (entries_allowed=true):
+Executed pehle — 0 trade taken, 0 won, 0 lost, open verify
+nahi ho saka. cTrader session abhi bhi dead hai,
+get_session_status/get_balance/get_positions teeno HTTP 401,
+login 5944336 verify nahi hua. Scan/recording/scoring/
+management/execution nahi ho saka. Watcher data alag: aaj
+abhi tak koi signal record nahi hua (session dead), aaj ki
+shadow/watcher file nahi bani. Aakhri verified balance
+€1,134.64 (Fri 2026-12-18, flat). Muhammad ko secure
+reconnect karna hoga, Spotware Demo 5944336 select karke
+(IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+18:23 PKT New York scheduled check (2026-12-21, execution window ke andar): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, teeno reads HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke.
+
+19:17 PKT London/New York retest-entry scan (2026-12-21, entries_allowed=true): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua, shadow/watcher file nahi bani. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+20:27 PKT London/New York retest-entry scan (2026-12-21, entries_allowed=true): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua, shadow/watcher file nahi bani. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+20:55 PKT London/New York retest-entry scan (2026-12-21, entries_allowed=true): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua, shadow/watcher file nahi bani. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+20:55 PKT Evening scheduled scan (2026-12-21, execution window ke andar): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua, shadow/watcher file nahi bani. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+21:52 PKT London/New York retest-entry scan (2026-12-21, entries_allowed=true): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua, shadow/watcher file nahi bani. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+## 2026-12-21 — Evening report 21:52 PKT (Monday, FINAL)
+Executed pehle: 0 taken, 0 won, 0 lost, open verify nahi ho
+saka, day 0R, week 0R, daily/weekly stop nahi laga. Balance
+aaj verify nahi ho saka; aakhri verified €1,134.64 (Fri
+2026-12-18, flat). cTrader session poora din dead raha
+(08:27-21:52 PKT har check HTTP 401, login 5944336 verify
+nahi hua), is liye execution window mein bhi scan/execution
+nahi ho saka. Watcher data alag: 0 signals sab sessions/
+pairs/strategies mein, net 0R — data record hi nahi ho saka.
+Lesson: rukawat market nahi, session expiry hai; Muhammad ko
+secure reconnect karna hoga, Spotware Demo 5944336 select
+karke (IC Markets nahi), Client ID/Secret chat mein nahi.
+
+22:07 PKT New York retest-entry scan (2026-12-21, entries_allowed=true): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+22:22 PKT New York retest-entry scan (2026-12-21, entries_allowed=true): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+22:37 PKT New York retest-entry scan (2026-12-21, entries_allowed=true): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+22:52 PKT New York retest-entry scan (2026-12-21, entries_allowed=true): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Scan/recording/scoring/management/execution nahi ho saka. Watcher data alag: aaj koi signal record nahi hua. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+23:01 PKT New York watcher wake (2026-12-21, entries_allowed=false): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session abhi bhi dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Signal recording/scoring/management nahi ho saka; watcher data alag — aaj kul 0 signals. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+23:31 PKT New York watcher wake (2026-12-21, entries_allowed=false): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session abhi bhi dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Signal recording/scoring/management nahi ho saka; watcher data alag — aaj kul 0 signals. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+00:01 PKT New York watcher wake (2026-12-22, entries_allowed=false): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session abhi bhi dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Signal recording/scoring/management nahi ho saka; watcher data alag — aaj abhi tak 0 signals. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+00:31 PKT New York watcher wake (2026-12-22, entries_allowed=false): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session abhi bhi dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Signal recording/scoring/management nahi ho saka; watcher data alag — aaj abhi tak 0 signals. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
+
+01:01 PKT Sydney/New York watcher wake (2026-12-22, entries_allowed=false): Executed pehle — 0 taken, 0 won, 0 lost, open verify nahi ho saka. cTrader session abhi bhi dead hai, get_session_status/get_balance/get_positions teeno HTTP 401, login 5944336 verify nahi hua. Signal recording/scoring/management nahi ho saka; watcher data alag — aaj abhi tak 0 signals. Aakhri verified balance €1,134.64 (Fri 2026-12-18, flat). Secure reconnect zaroori hai, Spotware Demo 5944336 select karke (IC Markets nahi); Client ID/Secret chat mein nahi bhejna.
