@@ -1,4 +1,22 @@
-# Strategies S01 to S50
+# Strategies S01 to S150
+
+## Scope — CURRENT (2026-12-22 20:46 PKT, maximum-trades mode)
+
+Strategies S01-S150 are ALL ACTIVE for execution on demo Spotware
+5944336, 24h Mon-Fri in all sessions, on all 11 pairs (EURUSD
+GBPUSD USDJPY AUDUSD USDCAD EURJPY GBPJPY USDCHF NZDUSD EURGBP +
+gold XAUUSD executed too). No trade-count/open/per-pair/
+per-currency-direction limits and no daily/weekly loss stop.
+Take every setup that forms, including TEST setups (M5-only/
+indicator-cross without H4 alignment) marked TEST; S54 is
+confirmation-only; break entries within 20 pips of the level,
+skip marginal breaks <1 pip and wrong-side-SL breaks;
+retest-hold is not a gate; news does not cause skipping. New
+repeatable live setups may be added as S151+. Full canonical
+rules: DAILY-SYSTEM.md / RULEBOOK.md CURRENT MANDATE section
+(2026-12-22). Label MUSE-MAX. No signal recording — journal
+every executed trade with its strategy code and win/loss result.
+
 
 Rebuilt from Claude's strategy library, 2026-12-02 (S01-S12).
 S13-S25 added 2026-12-04 evening on Muhammad's instruction: expand

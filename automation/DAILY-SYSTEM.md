@@ -1,5 +1,61 @@
 # Daily System — autonomous, v6 (maximum trades)
 
+## CURRENT MANDATE — MAXIMUM-TRADES MODE (2026-12-22 20:46 PKT, Muhammad, tap-confirmed after warning)
+
+This section is the operative mandate and supersedes every earlier
+section in this file where they conflict (session rule, duplicate
+cap, shadow mode, retest-entry system, watcher signal recording,
+and the 2026-12-22 20:43 signal-off-retest partial change).
+Earlier sections are history only.
+
+- Demo only: Spotware 5944336 EUR. Never live, never IC Markets
+  10128681. Never share password/API key/login. Never ask
+  Muhammad for approval in runs.
+- Strategies S01-S150 all active; new repeatable live setups may
+  be added as S151+.
+- EXECUTION 24h Mon-Fri in ALL sessions (Sydney/Tokyo/London/
+  New York) whenever a setup forms; emphasis/volume London+
+  New York but Asia/Tokyo setups are NOT skipped (test mode).
+  Friday 18:23 PKT close-out, no Friday evening trades, silent
+  after close-out and weekends.
+- Pairs (11): EURUSD GBPUSD USDJPY AUDUSD USDCAD EURJPY GBPJPY
+  USDCHF NZDUSD EURGBP + gold XAUUSD executed too — do not skip
+  gold.
+- NO LIMITS: no max trades/day, no max open, no per-pair cap, no
+  per-currency-direction cap, no daily/weekly loss stop, no
+  equity floor; correlation stacking allowed, logged not skipped.
+  Up to 2 trades per pair per scan/wake; same pair may trade
+  again later. Anti-exact-duplicate only: do not re-enter the
+  identical pair+strategy+direction at the same level while the
+  previous identical trade is still open; a fresh setup/level is
+  a new trade.
+- Take EVERY setup that forms per the strategies, including TEST
+  setups (M5-only/indicator-cross without H4 alignment) marked
+  TEST. Skip only if truly no setup. Break-entry rules: within
+  20 pips of the level; skip marginal breaks <1 pip and
+  wrong-side-SL breaks; S54 confirmation-only. Retest-hold is
+  NOT a gate. News does not cause skipping; log news proximity
+  if known.
+- Risk: forex 0.01 lot, volume 100000, SL 10 / TP 20 pips
+  default (min 1:2); gold volume 100 (1 oz), SL $4 / TP $8.
+  SL/TP mandatory. Unit table: relative = distance x 100000;
+  5-digit forex AND EURGBP/USDCHF/NZDUSD (5-digit) SL10=100,
+  TP20=200, never 1000/2000; JPY pairs (USDJPY/EURJPY/GBPJPY)
+  SL10=10000, TP20=20000; gold 400000/800000. Verify SL/TP on
+  fill via get_positions; amend + journal if wrong. +10 pips ->
+  SL to breakeven. Gold: confirm on cTrader spot before entry,
+  never trade gold from the public feed alone.
+- NO signal recording/scoring, no watcher/shadow files. Record
+  EVERY EXECUTED trade in the journal (today's journal + combined
+  JOURNAL-roman-english.md, Roman English) with strategy, pair,
+  direction, entry/SL/TP, TEST/clean, result
+  win/loss/breakeven — a per-strategy win/loss record. Reports:
+  executed trades only + per-strategy summary.
+- Label MUSE-MAX, clientOrderId MUSE-MAX-YYYYMMDD-NN.
+- Balance low: Muhammad tops up the demo himself; keep trading
+  until the account cannot open a trade, then report.
+
+
 Updated 2026-12-10 evening, on Muhammad's instruction: 6 din mein
 sirf 9 trades band hui hain, 1 jeet — ye kaafi nahi hai. Reason:
 50 strategies mein se sirf 7 ne 2 din mein setup diya (baaki sab
@@ -34,7 +90,7 @@ gross -€165.76, swap -€46.45, commission -€0.46, net -€212.67.
 Lesson: never hold a trade with no SL, and never let swap eat
 an account for six weeks.
 
-## Schedule (PKT, Mon to Fri)
+## Schedule (PKT, Mon to Fri) — historical scan times; execution is now 24h Mon-Fri all sessions (2026-12-22, see CURRENT MANDATE)
 
 - 09:00 — Morning scan and trades. Asia close setups. New cron
   `daily-trade-morning`.
@@ -66,7 +122,7 @@ USDCHF, NZDUSD, EURGBP, XAUUSD (gold). All verified tradable
 on Spotware 5944336 on 2026-12-08. Gold price checked 8 Dec
 night: about $3,772.75 per oz.
 
-## Gold lot rule (from Muhammad, 2026-12-08 night)
+## Gold lot rule (from Muhammad, 2026-12-08 night) — current values: volume 100 (1 oz), SL $4 / TP $8, gold executed, confirm on cTrader spot (2026-12-22 CURRENT MANDATE governs)
 
 - Gold is NOT skipped. It trades on the same S01-S50 setups
   as every other pair.
@@ -154,13 +210,10 @@ night: about $3,772.75 per oz.
   of the 11 pairs. If truly no setup exists on any pair at
   any scan, log all 11 pairs with reasons — that is the only
   case where a scan takes no trade.
-- Duplicate cap (from 2026-12-16 19:36 PKT, Muhammad approved):
-  maximum ONE open position per pair at any time, including
-  gold; no new entry on a pair while a position on it is open
-  in either direction. After it closes a fresh setup may be
-  taken (fresh level required after TP/SL). This replaces the
-  v6 up-to-2-trades-per-pair allowance. See the duplicate-cap
-  section at the end of this file.
+- [SUPERSEDED 2026-12-22: the 2026-12-16 duplicate cap (one open
+  position per pair) is cancelled. Max mode: no per-pair cap, up
+  to 2 trades per pair per scan/wake, same pair may trade again
+  later, anti-exact-duplicate only. See CURRENT MANDATE.]
   The old "no second same-direction trade per pair per day"
   rule is cancelled. The old "one USD move = one bet" filter
   is cancelled: each pair is judged on its own setup — if
@@ -177,7 +230,7 @@ night: about $3,772.75 per oz.
   get the next number (S151+) with their definition written
   into STRATEGIES.md — the library grows toward 500 from
   live data.
-- Stay out 15 minutes before and after high-impact news.
+- News does not cause skipping (2026-12-22 max mode); log news proximity if known. [Old stay-out rule superseded.]
 - No Martingale, no averaging.
 - Money brake: NONE, per Muhammad's instruction 2026-12-08
   evening. No daily loss limit, no equity floor. This is a
@@ -225,7 +278,7 @@ counts the setups seen, win or lose.
 - No daily loss limit and no equity floor, per Muhammad's
   instruction 2026-12-08 evening — demo account, maximum data.
 
-## Live watcher (from 2026-12-14 evening, Muhammad's instruction)
+## Live watcher (from 2026-12-14 evening) — SUPERSEDED 2026-12-22 in cadence/rules (history only; current: 15-minute scan+manage wakes 24h Mon-Fri, entries_allowed=true, mode=max, silent after Fri 18:23 close-out/weekends; see CURRENT MANDATE)
 
 Fixed scans alone miss setups that form and die between scans, so
 entries are now driven by a live watcher, not only by the 5 scans:
@@ -295,14 +348,14 @@ entries are now driven by a live watcher, not only by the 5 scans:
   is already open, manage it only. Entries no longer wait for
   scan times.
 
-### Watcher hours (from 2026-12-15 night, Muhammad's instruction)
+### Watcher hours (from 2026-12-15 night, Muhammad's instruction) — SUPERSEDED 2026-12-22 (history only, see CURRENT MANDATE at top)
 
 The watcher now runs 24 hours, Monday to Friday, silent only
 Friday after the 18:23 PKT close-out and all weekend. Overnight
 wakes manage breakeven moves and take setups that form in the
 Asia session; Asia-range break triggers still arm from 07:00 UTC.
 
-### Session rule — entries only 12:30-23:00 PKT (from 2026-12-15 23:43 PKT, Muhammad approved)
+### Session rule — entries only 12:30-23:00 PKT (from 2026-12-15 23:43 PKT, Muhammad approved) — SUPERSEDED 2026-12-22 (history only, see CURRENT MANDATE at top)
 
 NEW ENTRIES only 12:30-23:00 PKT Monday-Friday (London/NY
 sessions). Outside that window the system does MANAGEMENT ONLY:
@@ -320,7 +373,7 @@ weekend. Reason (Muhammad, 2026-12-15 night): dead-session trades
 without big moves kept hitting the 10-pip SL in noise — Tuesday
 2026-12-15 closed 5W/43SL, wins came in London/NY moves.
 
-### Duplicate cap — one open position per pair (from 2026-12-16 19:36 PKT, Muhammad approved)
+### Duplicate cap — one open position per pair (from 2026-12-16 19:36 PKT, Muhammad approved) — SUPERSEDED 2026-12-22 (history only, see CURRENT MANDATE at top)
 
 Maximum ONE open position per pair at any time, including gold.
 If a position on a pair is already open in either direction, no
@@ -338,7 +391,7 @@ move, several duplicates at nearly identical prices (USDCAD
 New York hit many SLs at once. Maximum trades stay, but each
 bet must be a different pair.
 
-## Shadow mode (from 2026-12-16 21:37 PKT, Muhammad's instruction)
+## Shadow mode (from 2026-12-16 21:37 PKT, Muhammad's instruction) — SUPERSEDED 2026-12-22 (history only, see CURRENT MANDATE at top)
 
 Maximum-trades mode is OFF. Shadow mode replaces it entirely.
 2-week freeze until 2026-12-30: NO new rule, strategy or pair
@@ -393,7 +446,9 @@ may be added.
 ### SL/TP unit table (added 2026-12-17, Muhammad approved)
 
 Error prevention only — not a trading rule change; the shadow-mode
-freeze to 2026-12-30 stays intact. Added to the watcher prompt and
+freeze to 2026-12-30 was later ended (shadow/retest superseded
+2026-12-22 by max mode; unit table itself unchanged and current).
+Added to the watcher prompt and
 all six scan/report instructions, each saved copy read back and
 verified the same day. Root cause: the saved instructions never
 stated the forex/JPY relative units, so each run guessed; the
@@ -402,16 +457,17 @@ on 2026-12-15 and was amended immediately each time.
 
 - create_order MARKET: relativeStopLoss / relativeTakeProfit,
   relative value = price distance × 100000.
-- 5-digit forex (EURUSD, GBPUSD, AUDUSD, USDCAD): SL 10 pips = 100,
-  TP 20 pips = 200. NEVER 1000/2000.
-- JPY pairs (USDJPY, 3-digit): SL 10 pips = 10000, TP 20 pips = 20000.
-- Gold XAUUSD (shadow only, never executed): $4 = 400000, $8 = 800000.
+- 5-digit forex AND EURGBP/USDCHF/NZDUSD (5-digit): SL 10 pips
+  = 100, TP 20 pips = 200. NEVER 1000/2000.
+- JPY pairs (USDJPY/EURJPY/GBPJPY, 3-digit): SL 10 pips = 10000,
+  TP 20 pips = 20000.
+- Gold XAUUSD (executed too, do not skip gold): $4 = 400000, $8 = 800000.
 - Any other distance: relative = distance × 100000, sanity-check
   against this table before sending.
 - After every fill, verify SL/TP on get_positions immediately; if
   units are wrong, amend_position at once and journal the mistake.
 
-## Retest-entry executed system (from 2026-12-18 10:20 PKT, Muhammad approved)
+## Retest-entry executed system (from 2026-12-18 10:20 PKT, Muhammad approved) — SUPERSEDED 2026-12-22 (history only, see CURRENT MANDATE at top)
 
 Shadow mode ENDED and the freeze ended by Muhammad's instruction;
 he approved Muse's limited-system proposal over no-limit trading
@@ -448,7 +504,7 @@ stays OFF. This section supersedes the shadow-mode section above.
 - Demo Spotware 5944336 only, never live, never IC Markets
   10128681. Credentials never shared.
 
-### Watcher clarification (2026-12-18 10:21 PKT, Muhammad)
+### Watcher clarification (2026-12-18 10:21 PKT, Muhammad) — SUPERSEDED 2026-12-22 (history only, see CURRENT MANDATE at top)
 
 Watcher keeps taking/recording SIGNALS 24 hours Mon-Fri in ALL
 sessions (Sydney/Tokyo/London/New York, overlaps labelled), on
@@ -461,3 +517,28 @@ executed first, watcher data second, never merged. Execution
 rules unchanged: retest-hold entry, 5 pairs, max 3/day, max 2
 open, 1 per currency direction, daily -2R, weekly -5R,
 execution only 12:30-23:00 PKT, Friday 18:23 close-out.
+
+## Signal recording STOPPED (2026-12-22 20:43 PKT, Muhammad's instruction) — SUPERSEDED 2026-12-22 (history only, see CURRENT MANDATE at top)
+
+Muhammad: "Sirf signal recording band karo, retest system waisa hi
+rakho." This supersedes the watcher-clarification section above and
+every signal-recording instruction in this file.
+
+- NO signal recording, NO signal scoring, NO
+  automation/watcher/YYYY-MM-DD.md daily signal report, NO
+  automation/shadow/ signal recording, NO watcher-data section in
+  reports. Reports show executed trades only
+  (taken/won/lost/open/balance). Past watcher/shadow files stay as
+  history; do not write to them.
+- Retest executed system UNCHANGED: demo Spotware 5944336 only,
+  S01-S12, EURUSD/GBPUSD/USDJPY/AUDUSD/USDCAD, gold never executed,
+  TEST off, entry only level retest-hold, execution 12:30-23:00
+  PKT Mon-Fri, Friday 18:23 close-out, max 3/day, max 2 open,
+  max 1 per currency direction, daily -2R, weekly -5R, SL
+  mandatory, TP 2R, +10 pips breakeven, news blackout, SL/TP unit
+  table unchanged, label MUSE-RETEST.
+- Watcher hook still wakes every 15 minutes in the execution
+  window to scan for retest-hold entries and manage open trades;
+  outside the window, management of open executed trades only.
+  Silent after Friday 18:23 close-out and weekends.
+- Journal executed trades only going forward.
