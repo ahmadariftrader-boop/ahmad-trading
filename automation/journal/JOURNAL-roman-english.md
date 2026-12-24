@@ -9608,3 +9608,62 @@ Band hui trades ka last verified hisaab (20:55 PKT scan, carry-over shamil): 363
 - XAUUSD S77 SELL TEST volume 100 (1 oz), entry 3631.67, SL 3635.67, TP 3623.67, position 313324920, MUSE-MAX-20261224-340. Wajah: H4 WilliamsR extreme shift back. Result: open.
 Per-strategy open (executed sirf, kul 121): S08 14, S23 10, S77 9, S134 9, S31 9, S127 8, S126 8, S29 6, S70 5, S73 5, S76 4, S07 4, S71 3, S60 3, S121 3, S101 2, S78 2, S138 2, S69 2, S55 2, S112 1, S99 1, S74 1, S111 1, S67 1, S26 1, S52 1, S66 1, S02 1, S59 1, S27 1.
 Correlation note: kai pairs par dono taraf exposure open hai — max mode mein logged hai, skip nahi. Free margin kaafi hai, top-up ki zaroorat nahi. Raat 22:00 PKT one-time close-out sab open positions band kar dega, weekend flat rahega.
+
+## 2026-12-24 22:00–22:08 PKT — One-time Christmas close-out
+Muhammad ki instruction (Thu 08:31 PKT) par one-time close-out: session active, login 5944336 demo verify, is run ne koi nayi trade nahi kholi, pending orders 0 the. 22:00 PKT par 120 positions open theen; paced batches mein is job ne 119 band keen aur 1 SL/TP par khud band hui — kul 120 closing deals, 0 opening. Close-out net +€12.61 (59 win, 52 loss, 9 breakeven/small; top-up shamil nahi). Final verify 22:08 PKT: open 0, pending 0 — account FLAT, weekend flat rahega. Balance/equity/free margin €60,871.75 (23 Dec ka €60,000 demo top-up shamil hai, profit nahi; top-up hata kar €871.75). Fri 25 Dec aur weekend koi entry nahi; Mon 2026-12-28 takreeban 04:00 PKT maximum-trades mode waisa hi resume hoga, koi permanent rule change nahi.
+
+## 2026-12-24 22:21 PKT — Evening report final addendum (pura din, close-out ke baad)
+Upar wala 21:55 PKT snapshot ke baad 21:56 scan ne 22 aur trades (-319 se -340) lagayen aur 22:00 close-out ne sab positions band kar deen, is liye final hisaab ye hai. Executed sirf.
+Aaj ki trades final: 340 taken, 340 band, 0 open. Band classification (win = TP taraf >=+1.5R, loss = <=-0.5R, breakeven/small = darmiyan mein band, jin mein close-out par manual band hui trades shamil hain): 62 win, 166 loss, 112 breakeven/small, net -€28.82, -19.73R.
+Carry-over (kal ki khuli, aaj band) final: 171 band, 60 win, 79 loss, 32 breakeven/small, net -€40.25, +31.97R. Aaj kul band (carry-over shamil): 511, 122 win, 245 loss, 144 breakeven/small, net -€69.07, +12.24R (R aur EUR ka farq pair pip-value/gold size ki wajah se hai).
+Gold vs forex (aaj khuli): gold 32, 9 win, 14 loss, 9 breakeven/small, net +€16.61; forex 308, 53 win, 152 loss, 103 breakeven/small, net -€45.43.
+Final balance/equity/free margin €60,871.75, open 0, pending 0 — weekend flat verify. Balance mein €60,000 demo top-up shamil hai (profit nahi); top-up hata kar €871.75.
+Per-strategy final aaj (closed W/L/BE, net EUR, R) best se worst:
+- S23 GOLD: closed 2 (2W/0L/0BE), net €+14.93, +4.08R
+- S126 GOLD: closed 1 (1W/0L/0BE), net €+7.56, +2.06R
+- S26 GOLD: closed 1 (1W/0L/0BE), net €+7.48, +2.04R
+- S52 GOLD: closed 1 (1W/0L/0BE), net €+7.33, +2.00R
+- S134 GOLD: closed 2 (1W/0L/1BE), net €+7.23, +2.02R
+- S78: closed 7 (3W/3L/1BE), net €+3.17, +4.22R
+- S08: closed 29 (6W/11L/12BE), net €+3.07, +5.24R
+- S26: closed 3 (2W/0L/1BE), net €+2.70, +3.99R
+- S134: closed 23 (5W/10L/8BE), net €+2.14, +4.22R
+- S08 GOLD: closed 4 (1W/2L/1BE), net €+1.79, +0.65R
+- S127 GOLD: closed 4 (1W/2L/1BE), net €+1.56, +0.60R
+- S52: closed 8 (2W/2L/4BE), net €+0.61, +1.91R
+- S02: closed 1 (0W/0L/1BE), net €+0.57, +0.65R
+- S60: closed 8 (2W/3L/3BE), net €+0.29, +1.33R
+- S77 GOLD: closed 1 (0W/0L/1BE), net €+0.23, +0.11R
+- S53: closed 2 (1W/1L/0BE), net €+0.02, +1.00R
+- S70 GOLD: closed 1 (0W/0L/1BE), net €-0.01, +0.05R
+- S76 GOLD: closed 1 (0W/0L/1BE), net €-0.06, +0.03R
+- S121: closed 2 (0W/0L/2BE), net €-0.09, +0.06R
+- S59: closed 1 (0W/0L/1BE), net €-0.11, -0.01R
+- S76: closed 2 (0W/0L/2BE), net €-0.18, -0.11R
+- S07: closed 7 (0W/3L/4BE), net €-0.23, -0.33R
+- S69: closed 16 (5W/10L/1BE), net €-0.26, +0.43R
+- S27: closed 1 (0W/0L/1BE), net €-0.40, -0.25R
+- S127: closed 20 (4W/8L/8BE), net €-0.93, +0.98R
+- S101: closed 3 (0W/2L/1BE), net €-1.14, -1.67R
+- S31: closed 13 (2W/2L/9BE), net €-1.27, +1.71R
+- S67: closed 7 (2W/4L/1BE), net €-1.47, +0.23R
+- S29 GOLD: closed 2 (0W/1L/1BE), net €-1.81, -0.39R
+- S70: closed 4 (0W/2L/2BE), net €-1.96, -1.66R
+- S71: closed 10 (2W/7L/1BE), net €-2.72, -2.14R
+- S74: closed 4 (0W/3L/1BE), net €-2.79, -3.02R
+- S77: closed 8 (0W/2L/6BE), net €-2.98, -2.51R
+- S56: closed 3 (0W/3L/0BE), net €-3.16, -3.00R
+- S23: closed 32 (8W/16L/8BE), net €-3.40, -0.15R
+- S69 GOLD: closed 1 (0W/1L/0BE), net €-3.93, -1.00R
+- S143 GOLD: closed 1 (0W/1L/0BE), net €-3.96, -1.01R
+- S73: closed 25 (4W/15L/6BE), net €-4.01, -5.56R
+- S71 GOLD: closed 1 (0W/1L/0BE), net €-4.22, -1.09R
+- S138 GOLD: closed 3 (0W/1L/2BE), net €-4.32, -1.01R
+- S29: closed 17 (2W/10L/5BE), net €-4.38, -5.76R
+- S73 GOLD: closed 4 (1W/3L/0BE), net €-4.61, -1.06R
+- S66: closed 7 (0W/5L/2BE), net €-4.84, -5.03R
+- S138: closed 9 (0W/6L/3BE), net €-5.71, -5.98R
+- S55: closed 10 (0W/6L/4BE), net €-6.30, -6.16R
+- S60 GOLD: closed 2 (0W/2L/0BE), net €-8.58, -2.20R
+- S126: closed 26 (3W/18L/5BE), net €-9.67, -8.24R
+Lesson waisa hi hai jo 21:52 report mein likha: gold forex se behtar, S126/S55/S138/S66/S29 sab se zyada loss wali families. Koi rule change nahi — Muhammad ke no-change faislay par system waisa hi chalega, Mon 2026-12-28 takreeban 04:00 PKT maximum-trades resume hoga.
