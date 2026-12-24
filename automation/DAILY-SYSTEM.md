@@ -1,5 +1,24 @@
 # Daily System — autonomous, v6 (maximum trades)
 
+## ONE-TIME CHRISTMAS CLOSE-OUT EXCEPTION (2026-12-24 08:31 PKT, Muhammad tap)
+
+Overrides the mandate below ONLY inside this window. Not holiday
+mode, no permanent rule change.
+
+- Thu 2026-12-24 before 22:00 PKT: maximum-trades mode exactly
+  as below.
+- Thu 2026-12-24 22:00 PKT to Mon 2026-12-28 04:00 PKT: NO new
+  entries on any pair including gold, no stale-price trades.
+  One-time close-out job Thu 22:00 PKT closes every open
+  position and verifies flat; 23:15 PKT verify/retry job is
+  backstop (gold closes about 23:45 PKT). Watcher silent in
+  the window; fixed scans reporting/management only, and close
+  anything found open if the market is open. Fri 2026-12-25
+  market closed all day, so the normal Friday 18:23 close-out
+  cannot happen that day. Weekend flat.
+- Mon 2026-12-28 04:00 PKT: exception expires automatically,
+  maximum-trades mode resumes exactly as below.
+
 ## CURRENT MANDATE — MAXIMUM-TRADES MODE (2026-12-22 20:46 PKT, Muhammad, tap-confirmed after warning)
 
 This section is the operative mandate and supersedes every earlier
