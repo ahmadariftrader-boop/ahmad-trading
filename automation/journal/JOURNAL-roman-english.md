@@ -9806,3 +9806,4 @@ GitHub push note (2026-12-25 21:52 PKT report): journal files local update ho ga
 
 - PREMIUM GROUP November result save (2026-12-27, Muhammad 19:26 PKT): Premium Setups sirf overlap+NY, poora November 2026 — 23 trades, 11W/12L, +3.65R / +$91.19, $10,000 se $10,091.19 (+0.91%). Overlap +$94.32, New York -$3.13.
 - PREMIUM GROUP October replay (2026-12-27): sirf overlap+NY, poora October 2026 — 22 trades, 8W/14L, -1.96R / -$49.08, $10,000 se $9,950.92 (-0.49%). Overlap +$78.94, New York -$128.02. Monthly table: automation/backtest/PREMIUM-MONTHLY-TABLE.md.
+- PREMIUM GROUP December column (2026-12-27, Muhammad 19:30 PKT): sirf overlap+NY, 1-24 Dec 2026 — 25 trades, 18W/7L, +19.59R / +$489.64, $10,000 se $10,489.64 (+4.90%). Overlap +$481.40, New York +$8.24. WARNING December in-sample/biased hai (setups 9-24 Dec data se chune gaye), edge ka saboot nahi. Monthly table: automation/backtest/PREMIUM-MONTHLY-TABLE.md.
