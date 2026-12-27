@@ -9803,3 +9803,6 @@ GitHub push note (2026-12-25 21:52 PKT report): journal files local update ho ga
 ## 2026-12-27 shaam — PREMIUM SETUPS cluster (Muhammad 19:13 PKT)
 
 - PREMIUM SETUPS cluster Muhammad ne 19:13 PKT naam diya: GS-050, GS-053, GS-067, GS-128, GS-139, GS-146. Inka result alag monitor hoga, aglay weekend Muhammad ke saath discuss hoga. Backtest 9-24 Dec (trend filter, max 2 open, -$50 daily stop): 34 trades, 24W/10L, +$818, account $10,000 se $10,818 (+8.2%), sab se bura din -$26. Ye setups isi data se chune gaye, guarantee nahi. Sirf naam + alag monitoring hai, Monday live scope waisa hi hai (gold+silver, kept S + GS-001..200, trend filter, $25 risk, halal close 02:30 PKT) — premium only nahi karna. Premium trade journal mein PREMIUM tag lagega, report mein premium cluster alag dikhega (trades, W/L, net $/R, din + cumulative).
+
+- PREMIUM GROUP November result save (2026-12-27, Muhammad 19:26 PKT): Premium Setups sirf overlap+NY, poora November 2026 — 23 trades, 11W/12L, +3.65R / +$91.19, $10,000 se $10,091.19 (+0.91%). Overlap +$94.32, New York -$3.13.
+- PREMIUM GROUP October replay (2026-12-27): sirf overlap+NY, poora October 2026 — 22 trades, 8W/14L, -1.96R / -$49.08, $10,000 se $9,950.92 (-0.49%). Overlap +$78.94, New York -$128.02. Monthly table: automation/backtest/PREMIUM-MONTHLY-TABLE.md.
