@@ -9799,3 +9799,7 @@ GitHub push note (2026-12-25 21:52 PKT report): journal files local update ho ga
 
 ## 2026-12-27 shaam — TREND FILTER RULE (Muhammad 18:49 PKT)
 - TREND FILTER rule Muhammad ne 18:49 PKT approve kiya, Monday 2026-12-28 se live: trend ke against koi trade nahi. H1 par price EMA50 se upar = uptrend, sirf BUY; neeche = downtrend, sirf SELL. Har symbol ka trend usi ke H1 se (gold gold se, silver silver se), cTrader trendbars se check entry se pehle. Against-trend setup skip, journal scan note mein wajah likhni hai. Trend data na mile to entry nahi (fail safe). Wajah: 200 setups backtest 9-24 Dec mein counter-trend trades hatane se result -$2,523 se +$625 ho gaya (London -$1,246 se +$1,630). Baaki plan waisa hi: gold+silver only, $25 risk, RR 1:1.8-2.3, halal close 02:30 PKT.
+
+## 2026-12-27 shaam — PREMIUM SETUPS cluster (Muhammad 19:13 PKT)
+
+- PREMIUM SETUPS cluster Muhammad ne 19:13 PKT naam diya: GS-050, GS-053, GS-067, GS-128, GS-139, GS-146. Inka result alag monitor hoga, aglay weekend Muhammad ke saath discuss hoga. Backtest 9-24 Dec (trend filter, max 2 open, -$50 daily stop): 34 trades, 24W/10L, +$818, account $10,000 se $10,818 (+8.2%), sab se bura din -$26. Ye setups isi data se chune gaye, guarantee nahi. Sirf naam + alag monitoring hai, Monday live scope waisa hi hai (gold+silver, kept S + GS-001..200, trend filter, $25 risk, halal close 02:30 PKT) — premium only nahi karna. Premium trade journal mein PREMIUM tag lagega, report mein premium cluster alag dikhega (trades, W/L, net $/R, din + cumulative).
