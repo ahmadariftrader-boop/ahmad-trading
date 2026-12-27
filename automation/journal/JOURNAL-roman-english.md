@@ -9816,3 +9816,5 @@ Aug-Dec top 50 combos Jan-Jul 2026 unseen data par test hue: sirf 4 of 50 positi
 
 ## 2026-12-27 — Random Combo + Daily Bias/H4, last 6 months
 Random combo 12 setups (GS-016, GS-023, GS-024, GS-051, GS-052, GS-057, GS-060, GS-073, GS-081, GS-090, GS-116, GS-127) Daily Bias+H4 fixed filter ke saath Jul-Dec 2026 replay: Jul +$122.84 (+1.23%), Aug +$466.76 (+4.61%), Sep +$306.19 (+2.89%), Oct -$7.25 (-0.07%), Nov +$81.32 (+0.75%), Dec 1-24 -$196.37 (-1.79%). Kul 138 trades, $10,000 se $10,773.49 (+7.73%). Honesty: September is combo ke liye unseen nahi, bias definition Aug-Nov par test hui thi; July aur December unseen thay, ek plus ek minus. Report: automation/backtest/RANDOM-COMBO-DAILY-BIAS-LAST6-MONTHS.md.
+
+- 2026-12-27 raat: Buy/Sell/Range Books classification (Trend 104, Range 46, News 50) + daily report prototype backtest Jul-Dec. Books allocation avg -0.14%/mo, daily bias +0.71%/mo — behtari nahi. Report: automation/backtest/BOOKS-DAILY-REPORT-BACKTEST.md.

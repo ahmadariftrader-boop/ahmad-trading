@@ -1,0 +1,229 @@
+# Buy Book / Sell Book / Range Book — GS-001 to GS-200 Classification
+
+Muhammad approved Sun 2026-12-27 22:55 PKT. Research/prototype only — Monday live plan unchanged.
+
+## Counts
+- Trend setups (Buy Book + Sell Book, direction daily bias se): **104**
+- Range Book (mean-reversion / fade / range-edge): **46**
+- News/Fundamental (labelled, direction news/bias se): **50**
+- Kul: **200**
+
+Note: zyada tar setups dono direction mein kaam karte hain, is liye Buy Book aur Sell Book alag 100-100 nahi hain — wohi trend setups buy din mein Buy Book, sell din mein Sell Book hain. Asal farq din ki direction ka hai.
+
+## Evergreen core
+Aug–Dec 2026 mein kam az kam 4 of 5 months positive aur kul net positive (in-sample selection, guarantee nahi):
+- GS-128 Camarilla R3/S3 Fade, R4/S4 Breakout Flip — 5/5 months positive, net $349.55, 23 trades (Aug–Dec overlap+NY trend-filtered)
+- GS-084 CCI Zero-Line Pullback Confirmation — 4/5 months positive, net $251.69, 75 trades (Aug–Dec overlap+NY trend-filtered)
+- GS-133 Value Area Acceptance Breakout (VAH/VAL) — 4/5 months positive, net $251.2, 19 trades (Aug–Dec overlap+NY trend-filtered)
+- GS-051 EMA 20/50 Crossover (closed-bar) — 4/5 months positive, net $216.93, 40 trades (Aug–Dec overlap+NY trend-filtered)
+- GS-118 Monday Range Breakout (Tue–Thu) — 5/5 months positive, net $181.55, 25 trades (Aug–Dec overlap+NY trend-filtered)
+- GS-057 RSI 50 Momentum Cross + EMA 200 Filter — 4/5 months positive, net $180.85, 104 trades (Aug–Dec overlap+NY trend-filtered)
+- GS-054 20 EMA Pullback in 20/50 Trend — 4/5 months positive, net $173.07, 37 trades (Aug–Dec overlap+NY trend-filtered)
+- GS-147 Gold/Silver Ratio Z-Score −2 Pairs (Buy Gold / Sell Silver) — 4/5 months positive, net $115.59, 7 trades (Aug–Dec overlap+NY trend-filtered)
+- GS-058 RSI 9 Recovery Pullback at Support (EMA 50 trend) — 4/5 months positive, net $71.23, 9 trades (Aug–Dec overlap+NY trend-filtered)
+
+## Trend (Buy+Sell) (104)
+- GS-001 NY AM Silver Bullet (Gold)
+- GS-002 London Silver Bullet
+- GS-003 NY PM Silver Bullet
+- GS-004 ICT 2022 Model — Sweep, MSS, FVG
+- GS-009 Power of 3 Daily AMD — Manipulation Below Midnight Open
+- GS-010 Weekly Profile — Tue/Wed Low/High of Week Sweep
+- GS-013 Asian Range Breakout Continuation (London Break)
+- GS-014 Asian Breakout Pullback Retest
+- GS-016 Equal Highs / Equal Lows Sweep at HTF Level
+- GS-017 Trendline Liquidity Sweep — Structure Holds
+- GS-019 OTE + FVG Continuation (62–79%)
+- GS-020 OTE + Order Block in Discount/Premium
+- GS-022 Breaker Block Retest (Failed OB After Sweep)
+- GS-023 Mitigation Block — Failure Swing (No Sweep)
+- GS-024 Unicorn Model — Breaker ∩ FVG Overlap
+- GS-026 Balanced Price Range (BPR) Overlap Entry
+- GS-028 Propulsion Block — OB Defence Candle
+- GS-029 Order Block Mean-Threshold (50%) Precision Entry
+- GS-030 Inducement (IDM) Swept → Extreme POI Entry
+- GS-031 LIT Extreme POI vs Decisional OB (Gold Scalp)
+- GS-033 SMT — Trade the Metal That Held (Silver)
+- GS-035 Market Maker Sell Model (MMSM) — Terminal Sweep Top
+- GS-036 CISD Early Trigger — Close Through Sweep-Run Open
+- GS-037 Forever Model A+ — HTF FVG + SMT + CISD
+- GS-038 Fractal Model — C2 Sweeps C1, C3 Expansion
+- GS-040 CBDR Range Sweep / Breakout (Mechanical)
+- GS-041 NWOG Reaction — Weekend Gap CE Retest
+- GS-042 NDOG Ladder — NY AM Gap Reaction
+- GS-043 Midnight Open Reclaim (Mechanical PO3)
+- GS-044 Daily Bias Draw — PDH/PDL Continuation Pullback
+- GS-047 Silver COMEX Open Sweep — MSS + FVG
+- GS-048 Silver Gold-Confirmed H4 Trend Continuation
+- GS-050 Inside-Bar Compression Break at Session Edge
+- GS-051 EMA 20/50 Crossover (closed-bar) ⭐EVERGREEN
+- GS-052 EMA 9/21 Cross + EMA 200 Trend Filter
+- GS-053 EMA Perfect Order (20/50/200) Pullback
+- GS-054 20 EMA Pullback in 20/50 Trend ⭐EVERGREEN
+- GS-055 Golden Cross / Death Cross Regime + Intraday Pullback
+- GS-056 Silver Gold-Filtered EMA 9/21 Pullback (silver-specific)
+- GS-057 RSI 50 Momentum Cross + EMA 200 Filter ⭐EVERGREEN
+- GS-058 RSI 9 Recovery Pullback at Support (EMA 50 trend) ⭐EVERGREEN
+- GS-061 MACD Zero-Line Cross
+- GS-062 MACD Signal Cross with Zero-Line Filter
+- GS-063 MACD Pullback Below Zero Above EMA 200
+- GS-067 Bollinger Squeeze Breakout
+- GS-070 VWAP Momentum Cross + Candle Confirmation
+- GS-071 VWAP Pullback on Trend Day (NY session)
+- GS-072 Anchored VWAP Swing Retest-Reject
+- GS-073 Weekly Anchored VWAP + EMA50 + Stochastic RSI Pullback
+- GS-074 Ichimoku Kumo (Cloud) Breakout
+- GS-075 Ichimoku Tenkan/Kijun Strong Cross (cloud-filtered)
+- GS-076 Ichimoku Kijun / Cloud-Top Pullback (trend filter)
+- GS-077 ADX(7) DI Cross with ADX > 25 (fast ADX)
+- GS-079 Supertrend (10,3) Flip + EMA 200 Filter
+- GS-080 Parabolic SAR Slow (0.01/0.1) H1 Flip + EMA 200
+- GS-082 Stochastic Trend Pullback Re-Entry (9,3,3 scalping)
+- GS-083 CCI +100 Trend Break-and-Hold
+- GS-084 CCI Zero-Line Pullback Confirmation ⭐EVERGREEN
+- GS-085 Donchian 20-Bar Turtle Breakout (intraday)
+- GS-086 Donchian 55/20 Turtle System 2 (slow breakout)
+- GS-087 Keltner Channel Breakout (EMA20 + 1.5×ATR)
+- GS-088 TTM Squeeze Fire (Bollinger inside Keltner)
+- GS-089 Williams %R Trend Timing (−80 turn in uptrend)
+- GS-090 Hull Moving Average Turn (HMA20 + HMA50 rising)
+- GS-091 OBV Accumulation Breakout
+- GS-093 Aroon Oscillator ±50 / 70-30 Trend Pullback
+- GS-094 Williams Alligator + Fractal Break
+- GS-095 Guppy GMMA Long-Group Pullback
+- GS-096 Elder Triple Screen (MACD tide + Stochastic wave + stop entry)
+- GS-097 Stochastic RSI Pullback Timing in Trend
+- GS-098 Chandelier Exit Trend Ride (ATR trail entry system)
+- GS-099 RSI + Stochastic + MACD Triple Confluence (gold M15)
+- GS-100 Multi-Indicator Composite (EMA + RSI + Bollinger + Supertrend + VWAP)
+- GS-101 Asia Range London Close-Confirmed Breakout
+- GS-102 Asia Range Pre-London OCO Straddle
+- GS-103 Asia Breakout Pullback-to-Edge Retest
+- GS-104 Asia Narrow-Range Trend-Filtered Breakout
+- GS-107 London Silver Bullet (03:00–04:00 NY) FVG
+- GS-108 New York AM Silver Bullet (10:00–11:00 NY) FVG
+- GS-109 New York PM Silver Bullet (14:00–15:00 NY) FVG
+- GS-110 NY 15-Minute Opening Range Breakout
+- GS-111 NY 30-Minute Opening Range Breakout with Retest
+- GS-112 Forex NY Open (08:00 ET) Opening Range Breakout
+- GS-113 Previous Day High/Low Breakout, Trend-Filtered
+- GS-115 PDH/PDL Break-and-Retest Acceptance
+- GS-116 Narrow Prior-Day Range Expansion (Both-Sides Watch)
+- GS-117 Previous Week High/Low Breakout
+- GS-118 Monday Range Breakout (Tue–Thu) ⭐EVERGREEN
+- GS-120 Gold $100 Round-Number Breakout Continuation
+- GS-121 Gold $50 Round-Level Sweep Trap Reclaim
+- GS-123 Silver $50 Major Round-Level Breakout Retest
+- GS-125 Daily Pivot P Pullback with London Bias
+- GS-127 Pivot R2/S2 Trend-Day Breakout
+- GS-131 VWAP Pullback Continuation (NY Trend Day)
+- GS-135 LBMA PM Fix (15:00 London) + Silver Noon Auction Alignment
+- GS-136 NR7 Daily Compression, Close-Acceptance Breakout
+- GS-137 Intraday NR7 / NR4 Compression Breakout
+- GS-138 Bollinger Squeeze Range-Edge Break (Silver Floor/Ceiling)
+- GS-139 Inside-Bar Mother-Candle Breakout at Session Level
+- GS-140 Donchian 20-Day Breakout (Intraday Adaptation)
+- GS-141 Donchian 20-Day + 200 SMA Filter Breakout
+- GS-143 Weekend Gap Runaway Pullback Continuation
+- GS-145 NDOG (New Day Opening Gap) Fill / Hold
+- GS-150 DXY + Real Yields Alignment Breakout Filter
+
+## Range (46)
+- GS-005 London Judas Swing — Asian Range Raid
+- GS-006 NY Judas Swing — London Range Raid
+- GS-007 Turtle Soup — PDH/PDL False Break
+- GS-008 Turtle Soup Plus One — 20-Day Extreme Reclaim
+- GS-011 Midweek Reversal — Wednesday Manipulation Into HTF Array
+- GS-012 TGIF Friday Retracement Fade
+- GS-015 London Liquidity Sweep Reversal — M5 MSS (Mechanical)
+- GS-018 Previous Week High/Low Sweep Reversal
+- GS-021 Equilibrium (50%) Rejection — Premium/Discount Flip
+- GS-025 IFVG Reversal — Inverted Gap Retest
+- GS-027 Rejection Block — Wick Zone Entry
+- GS-032 SMT Divergence — Gold Sweeps, Silver Refuses (Trade Gold)
+- GS-034 Market Maker Buy Model (MMBM) — Smart Money Reversal
+- GS-039 CBDR Standard-Deviation Projection Fade
+- GS-045 London Close Reversal — Profit-Taking Pullback
+- GS-046 NY AM Reversal of London Move
+- GS-049 Pin Bar Rejection at PDH/PDL or Round Number
+- GS-059 RSI Divergence H4 Filtered (70/30 cross-back + structure break)
+- GS-060 Connors RSI(2) Dip-Buy in Uptrend
+- GS-064 MACD Histogram Divergence (silver)
+- GS-065 Bollinger + RSI Mean Reversion M15
+- GS-066 Bollinger Band Bounce (close back inside)
+- GS-068 Bollinger 3-Sigma Follow (momentum, not fade)
+- GS-069 Silver Squeeze Exhaustion Reversal (BB + RSI 7)
+- GS-078 ADX Regime Switch — Range Reversion When ADX < 20
+- GS-081 Stochastic Range Reversal (14,3,3)
+- GS-092 Money Flow Index 80/20 Turn at Support/Resistance
+- GS-105 Asia False-Breakout Sweep-and-Reclaim Fade
+- GS-106 London Killzone Asian Sweep Reversal (Judas Swing)
+- GS-114 PDH/PDL Sweep-and-Reject Fade to Midpoint
+- GS-119 London Close Killzone Retracement Fade
+- GS-122 Gold $10 Intraday Round-Level Break/Bounce Scalp
+- GS-124 Silver $1 / $0.50 Round-Level Range Trade
+- GS-126 Pivot S1 Bounce / R1 Rejection
+- GS-128 Camarilla R3/S3 Fade, R4/S4 Breakout Flip ⭐EVERGREEN
+- GS-129 Fibonacci Pivot 61.8% Level Reaction
+- GS-130 VWAP Mean Reversion 2.0–2.5 ATR Stretch (Rotational Only)
+- GS-132 VWAP ±2σ Band Fade to Value Area
+- GS-133 Value Area Acceptance Breakout (VAH/VAL) ⭐EVERGREEN
+- GS-134 LBMA AM Fix (10:30 London) Momentum / Reversal
+- GS-142 Monday Weekend Gap Fade to Prior Close
+- GS-144 NWOG (New Week Opening Gap) Midpoint Reaction
+- GS-146 Gold/Silver Ratio Z-Score +2 Pairs (Sell Gold / Buy Silver)
+- GS-147 Gold/Silver Ratio Z-Score −2 Pairs (Buy Gold / Sell Silver) ⭐EVERGREEN
+- GS-148 Gold/Silver Ratio Extreme Level Single-Leg (Ratio >80 Buy Silver / <50 Buy Gold)
+- GS-149 DXY SMT Divergence Gold Reversal
+
+## News/Fundamental (50)
+- GS-151 CPI Surprise Second-Phase Continuation
+- GS-152 CPI Spike Fade (Inflation-Hedge vs Rate-Hike Reversal)
+- GS-153 NFP Wage-Override Play
+- GS-154 NFP Pre-News Range Break-and-Hold
+- GS-155 NFP Revision Flip
+- GS-156 FOMC Statement Whipsaw Fade
+- GS-157 FOMC Press-Conference Trend (Second Window)
+- GS-158 FOMC Dot-Plot / SEP Surprise
+- GS-159 Core PCE Surprise (Fed's Preferred Gauge)
+- GS-160 PPI-to-PCE Pipeline Front-Run
+- GS-161 Retail Sales Growth Scare / Goldilocks
+- GS-162 ISM Prices-Paid Stagflation Long
+- GS-163 Jobless Claims / JOLTS Labour-Cooling Sequence
+- GS-164 Fed Speaker Hawk/Dove Repricing Fade-or-Follow
+- GS-165 FOMC Minutes Delayed Reaction
+- GS-166 Real-Yield (TIPS) Downtrend Pullback Long
+- GS-167 Real-Yield Spike Short (Hawkish Repricing)
+- GS-168 Breakeven-Expansion Long (Nominal Up, Real Flat)
+- GS-169 DXY Breakdown Confirmation Long
+- GS-170 DXY–Gold SMT Divergence Reversal
+- GS-171 Dovish/Hawkish Regime Matrix Alignment
+- GS-172 Copper/Gold Growth-vs-Safety Rotation
+- GS-173 Gold/Oil Extreme + Oil Shock Classification
+- GS-174 GDX Miners Lead Breakout
+- GS-175 Shanghai Premium Physical-Bid Long
+- GS-176 COT Crowded-Long Exhaustion Fade
+- GS-177 COT Capitulation Long (Spec Short Extreme)
+- GS-178 COT Gross-Short Surge Squeeze
+- GS-179 Open-Interest Divergence (Short-Covering Rally Fade)
+- GS-180 ETF Inflow Confirmation Pullback
+- GS-181 ETF Inflow-into-Weakness Dip Buy
+- GS-182 Central-Bank Buying Floor Dip Buy
+- GS-183 VIX Risk-Off With Real-Yield Gate
+- GS-184 January / Chinese New Year Seasonal Long Bias
+- GS-185 Aug–Sep Diwali Pre-Buying Long Bias
+- GS-186 Post-Diwali / March Seasonal Fade
+- GS-187 Sep–Feb Strong Window vs Mar–Aug Soft Window Filter
+- GS-188 Silver January Seasonal Spike (With Volatility Cap)
+- GS-189 Silver June Weakness Short Bias
+- GS-190 Friday Hedge Bid / Monday Weakness
+- GS-191 Month-End / Quarter-End Rebalancing Flow
+- GS-192 Gold/Silver Ratio >90 Silver Cheap (Pair)
+- GS-193 Gold/Silver Ratio <50 Gold Cheap (Pair)
+- GS-194 GSR Z-Score ±2 Mean Reversion (Intraday)
+- GS-195 COMEX Registered Silver Drain Squeeze Long
+- GS-196 CME Margin-Hike Liquidation Fade (Silver)
+- GS-197 Solar Thrifting / Industrial Downgrade Short Silver vs Gold
+- GS-198 AI/E&E + EV Industrial Floor Dip Buy (Silver)
+- GS-199 Shanghai Silver Premium / Asia Physical Bid
+- GS-200 Silver COT Net-Short + Physical Deficit Squeeze
