@@ -1,3 +1,20 @@
+# Rulebook — GOLD+SILVER PLAN (from Mon 2026-12-28)
+
+CANONICAL RULES — GOLD+SILVER PLAN (Muhammad, Sun 2026-12-27 evening PKT, effective Mon 2026-12-28; supersedes maximum-trades mode, the Christmas exception, and every earlier system):
+- Demo only: Spotware 5944336 (EUR). Never live, never IC Markets 10128681. Never share password/API key/login. Never ask Muhammad for approval in runs.
+- INSTRUMENTS: GOLD AND SILVER ONLY — XAUUSD (symbolId 41) and XAGUSD (symbolId 42, digits 2, pipPosition 2). FOREX TRADING IS STOPPED: never execute EURUSD/GBPUSD/USDJPY/AUDUSD/USDCAD/EURJPY/GBPJPY/USDCHF/NZDUSD/EURGBP or any other forex pair. Confirm gold AND silver on cTrader spot before entry, never public feed alone.
+- KEPT STRATEGIES (only these old strategies stay ON, from gold data 9-24 Dec): S31 (5 gold trades, 60%, +3.97R), S76 (8, 57%, +5.18R), S08 (+4.60R), S07 (+3.04R), S126 (+4.07R), S78 (+4.04R), S26 (+2.04R), S101 (+2.03R), S121 (+2.01R), S24 (1 gold win). ALL other S01-S150 strategies are OFF — do not execute them. New gold/silver setups GS-001..GS-200 in automation/GOLD-SILVER-SETUPS-200.md join execution as each batch is verified and added to DAILY-SYSTEM.md kept list; until then kept strategies only, on gold and silver.
+- GS SETUPS ON from Mon 2026-12-28: GS-001..GS-200 research complete (200 setups, sources cited), file automation/GOLD-SILVER-SETUPS-200.md. Trade them on gold/silver under universal rules above; journal by GS number; review results after one week with Muhammad.
+- EXECUTION: Mon-Fri all sessions (Sydney/Tokyo/London/New York) whenever a kept/new setup forms on gold or silver. Unlimited trades, unlimited open, stacking logged not skipped (Muhammad confirmed, data-analysis purpose). Up to 2 trades per instrument per scan/wake; same instrument may trade again later. Anti-exact-duplicate only: no identical instrument+strategy+direction at same level while identical trade open. ClientOrderId must be setup-derived, never a shared counter: MUSE-GS-YYYYMMDD-<instrument>-<strategy>-<HHMM>-<direction>. Label MUSE-GS.
+- RISK: account sizing basis $10,000 (not demo balance). Risk $25 per trade (0.25%). Volume from SL distance: ounces = 25 / SL distance in $; cTrader volume = ounces x 100 = 2500 / SL distance, rounded DOWN to nearest 100 (1 oz step), minimum volume 100. Examples: gold SL $4 -> volume 600 (6 oz, risk $24); gold SL $5 -> 500; silver SL $0.40 -> 6200 (62 oz, risk $24.80); silver SL $0.25 -> 10000. If computed volume < 100, skip (SL too wide for $25 risk). RR target 1:1.8 to 1:2.3 by strategy; TP distance = SL distance x RR. Default if strategy silent: gold SL $4, silver SL $0.40, RR 1:2.
+- SL/TP mandatory. relativeStopLoss/relativeTakeProfit = price distance x 100000 (gold SL $4 = 400000; silver SL $0.40 = 40000). Verify every fill immediately with get_positions; amend at once + journal if wrong. Breakeven: at +1R profit move SL to entry (resend TP).
+- HALAL RULE, NON-NEGOTIABLE: no interest/swap. Rollover 5:00 PM New York = 03:00 PKT winter. EVERY trading night close ALL open positions starting 02:30 PKT, flat verified by 02:45 PKT, profit or loss. NO new entries 02:30-03:15 PKT. Check PKT time at run start AND immediately before any order; inside 02:30-03:15 open nothing, close anything open. Friday 18:23 PKT close-out still applies (earlier). Weekend flat.
+- NO signal recording/scoring. Journal EVERY executed trade (setup/strategy, instrument, direction, entry/SL/TP, volume, risk $, result) in today's journal + combined ~/workspace/ahmad-trading/automation/journal/JOURNAL-roman-english.md, Roman English. Reports executed-only + per-strategy/setup win/loss. Balance includes EUR 60,000 top-up; separate it in P/L.
+- Session dead: journal one line, report reconnect needed (Muhammad reconnects himself, Spotware Demo 5944336).
+
+---
+## SUPERSEDED HISTORY BELOW — do not execute from anything below this line. Forex/maximum-trades wording below is history only.
+
 # Rulebook — demo only
 
 ## ONE-TIME CHRISTMAS CLOSE-OUT EXCEPTION (2026-12-24 08:31 PKT, Muhammad tap)
