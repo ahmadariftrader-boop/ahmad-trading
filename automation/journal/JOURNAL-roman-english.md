@@ -9796,3 +9796,6 @@ GitHub push note (2026-12-25 21:52 PKT report): journal files local update ho ga
 - HALAL RULE non-negotiable: rollover 03:00 PKT se pehle, har raat 02:30 PKT sab positions band, 02:45 tak flat verify, 02:30-03:15 koi entry nahi. Interest/swap nahi lagna chahiye.
 - Unlimited trades data analysis ke liye jaari. Demo Spotware 5944336, balance EUR 60,871.75 flat (EUR 60,000 top-up shamil).
 - Muhammad 2-3 din unavailable ho sakta hai; sab kaam GitHub par trail-by-trail save hoga.
+
+## 2026-12-27 shaam — TREND FILTER RULE (Muhammad 18:49 PKT)
+- TREND FILTER rule Muhammad ne 18:49 PKT approve kiya, Monday 2026-12-28 se live: trend ke against koi trade nahi. H1 par price EMA50 se upar = uptrend, sirf BUY; neeche = downtrend, sirf SELL. Har symbol ka trend usi ke H1 se (gold gold se, silver silver se), cTrader trendbars se check entry se pehle. Against-trend setup skip, journal scan note mein wajah likhni hai. Trend data na mile to entry nahi (fail safe). Wajah: 200 setups backtest 9-24 Dec mein counter-trend trades hatane se result -$2,523 se +$625 ho gaya (London -$1,246 se +$1,630). Baaki plan waisa hi: gold+silver only, $25 risk, RR 1:1.8-2.3, halal close 02:30 PKT.
