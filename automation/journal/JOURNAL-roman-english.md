@@ -9828,3 +9828,53 @@ Random combo 12 setups (GS-016, GS-023, GS-024, GS-051, GS-052, GS-057, GS-060, 
 - (1) Daily Bias+H4 shadow: roz 13:00 PKT per symbol bias fix (H4 close vs H4 EMA50 + prev day close vs Daily EMA20; dono up buy-only, dono down sell-only, conflict ya H1 ADX<20 ranging no-trade din; entry par H4 agree). Har setup decision log: live H1 filter allowed/blocked vs daily bias filter allowed/blocked.
 - (2) Flip-closer shadow variant E: age>=1h, MFE>0.5R, har 15min check; current profit <=0.25R ya MFE 50% se neeche + M15 close EMA20 opposite + RSI/MACD opposite = would-be close, price/time/profit log, actual se muqabla.
 - Weekend table columns: Live | Daily Bias hota to | Flip-closer hota to | Dono hote to; Premium separate. Daily shadow file automation/shadow-monitor/YYYY-MM-DD.md (2026-12-28.md bana diya). Note DAILY-SYSTEM.md, RULEBOOK.md, STRATEGIES.md mein Premium note ke baad same text lag gaya.
+
+## 2026-12-28 Morning scan 09:34 PKT
+- Session active, Spotware Demo 5944336, balance/equity/free margin EUR 60,871.75 (EUR 60,000 top-up shamil; trading P/L aaj abhi EUR 0), open positions 0, pending 0. Weekend/halal: flat raha, overnight koi position/close nahi, premium close bhi koi nahi. +1R breakeven ke liye koi open trade nahi.
+- Spot cTrader: XAUUSD bid 3601.12 / ask 3601.34, XAGUSD bid 41.85 / ask 41.90.
+- H1 TREND (last closed 08:00 PKT candle vs EMA50): XAUUSD close 3586.96, EMA50 3622.96 — neeche, DOWNTREND, sirf SELL allowed. XAGUSD close 41.66, EMA50 42.08 — neeche, DOWNTREND, sirf SELL allowed.
+- Scan H4/H1/M15/M5, kept S + GS-001..GS-200: koi fresh with-trend SELL setup nahi bana (S26 H1 EMA20/50 cross nahi hua, S126 previous-hour low par body close nahi, inside-bar/premium triggers nahi, price EMA20 pullback tak bhi nahi gaya). Is liye executed trades 0.
+- TREND-FILTER SKIPS (counter-trend BUY, journal lazmi): XAUUSD S76 CCI M15 -114.4 se -83.6 shift-back BUY skip (downtrend, EMA50 3622.96); XAUUSD S31 Bollinger mean-reversion BUY skip (H1 close lower band 3598.90 se neeche, M15 shift up, downtrend); XAUUSD S101 M5 bullish marubozu BUY skip (downtrend); XAGUSD S76 CCI M15 -102.8 se -85.0 shift-back BUY skip (downtrend, EMA50 42.08); XAGUSD S101 M5 bullish marubozu BUY skip (downtrend).
+- PREMIUM alag: trades 0, W/L 0/0, net $0 / 0R (din + cumulative Mon 2026-12-28 se).
+- Shadow monitor: upar wale 5 decisions shadow file mein bias pending ke saath log; flip-closer ke liye open trade koi nahi.
+
+## 2026-12-28 London scan 13:27–13:35 PKT
+- Session active, Spotware Demo 5944336, balance EUR 60,871.75 (EUR 60,000 top-up shamil), start par flat. H1 trend dono down: XAUUSD close 3595.51 < EMA50 3620.35, XAGUSD close 41.62 < EMA50 42.06 — sirf SELL allowed (London session tag).
+- Daily Bias 13:00 PKT shadow fix: XAUUSD ranging no-trade (H4+Daily dono down lekin H1 ADX 17.6 <20), XAGUSD sell-only (H4 41.97<42.45, prev close 42.61<Daily EMA20 43.63, ADX 23.0). Morning bias-pending decisions finalize.
+- EXECUTED 2: XAUUSD S126 SELL 3598.59 vol600 SL3602.59 TP3590.59 (positionId 313758827); XAGUSD S126 SELL 41.65 vol5000 SL42.05 TP40.85 (positionId 313758946, pehle vol6200 volume-step reject, phir 5000). Dono previous-hour low body-close break, with-trend, RR1:2, fill/SL/TP verified.
+- Trend-filter skips: XAGUSD S76 CCI shift-back BUY, XAUUSD+XAGUSD S31 Bollinger mean-reversion BUY — sab counter-trend.
+- PREMIUM alag: trades 0, W/L 0/0, net $0/0R (retest triggers nahi aaye, GS-146 Z +1.52).
+- Equity EUR 60,869.40, open 2.
+
+## 2026-12-28 Afternoon scan 16:58–17:02 PKT
+- cTrader sab calls par HTTP 504 GATEWAY_TIMEOUT (uProxy did not respond), 7 koshishen 16:59–17:01 PKT. 401 nahi, gateway down hai; reconnect abhi indicated nahi, agli scan 18:23 PKT par recheck.
+- Trend data unavailable = fail safe, executed 0. London ke 2 open S126 SELL (XAUUSD 3598.59, XAGUSD 41.65) status confirm nahi ho saka, SL/TP server par hain; +1R breakeven + flip-closer check pending agli scan tak.
+- PREMIUM alag: trades 0, W/L 0/0, net $0/0R (din + cumulative).
+
+## 2026-12-28 New York scan 18:23–18:29 PKT
+- Session active, Spotware Demo 5944336 (gateway wapas, 401 nahi tha). Balance EUR 60,844.05 (EUR 60,000 top-up shamil), open 1 start par. London gold S126 SELL SL hit 13:43 PKT exit 3603.34 (SL se $0.75 slippage), net EUR -27.70, takreeban -1.19R. Aaj closed 0W/1L net EUR -27.70 (top-up alag). Silver S126 SELL open, +0.1R takreeban, breakeven nahi.
+- H1 trend dono down: XAUUSD close 3596.87 < EMA50 3616.39, XAGUSD close 41.81 < EMA50 42.00 — sirf SELL.
+- EXECUTED 4 SELL, fill/SL/TP verified: PREMIUM XAUUSD GS-053 3586.93 vol100 SL3604.83 TP3547.55 RR1:2.2 pos313819748; XAUUSD S08 engulfing 3587.75 vol600 SL3591.75 TP3579.75 pos313819764; XAGUSD S26 EMA cross 41.62 vol5000 SL42.02 TP40.82 pos313819767; XAGUSD S78 BB middle cross 41.61 vol5000 SL42.01 TP40.81 pos313819768.
+- Counter-trend skip koi nahi (CCI shift-back / S31 shift-up trigger nahi aaya). PREMIUM alag: trades 1 open, W/L 0/0, closed net $0/0R (din + cumulative).
+- Equity EUR 60,849.51, open 5 (gold 2, silver 3 stacking logged). Shadow: gold decisions Daily Bias ranging se shadow-blocked, silver shadow-allowed; flip-closer silver MFE 0.375R <0.5R, would-be close nahi.
+
+## Evening scan 20:55–20:59 PKT (session tag: New York / overlap-end)
+- Session active, Spotware Demo 5944336. Balance EUR 60,762.85 (EUR 60,000 top-up shamil), equity EUR 60,755.33, free margin EUR 60,721.74, open 1, pending 0. Spot cTrader: XAUUSD 3595.12/3595.24, XAGUSD 41.81/41.83.
+- NY scan ke baad 4 trades SL par band huin (sab SELL, price rally): XAUUSD S08 SL 18:39 PKT exit 3591.97 net EUR -24.71 (-1.03R); XAGUSD S78 SL 19:10 exit 42.01 net EUR -18.83 (-0.94R); XAGUSD S26 SL 19:10 exit 42.02 net EUR -18.83 (-0.94R); XAGUSD S126 (London wali) SL 19:11 exit 42.05 net EUR -18.83 (-0.94R). Aaj kul: taken 6, closed 5 (0W/5L), net EUR -108.90, takreeban -5.04R (top-up alag); open 1.
+- Apni ghalti plain likh raha hoon: XAUUSD S08 entry 3587.75 ke baad price 3581.64 tak gaya (+1.53R), +1R breakeven rule par SL entry par aana chahiye tha lekin 18:28 aur 20:55 scans ke darmiyan breakeven move nahi hua, is liye trade breakeven ke bajaye full SL EUR -24.71 par band hui. Ye execution gap hai, strategy ka result nahi. Silver par 3 SELL stacking (S126+S26+S78) ek hi rally mein teeno SL hue — stacking logged tha, lekin ek hi move par teen guna loss hua.
+- Open: PREMIUM XAUUSD GS-053 SELL entry 3586.93 vol100 SL3604.83 TP3547.55, floating takreeban -0.46R — +1R breakeven nahi banta.
+- H1 TREND (last closed 19:00 PKT candle vs EMA50): XAUUSD close 3588.55, EMA50 3614.31 — DOWNTREND, sirf SELL. XAGUSD close 41.72, EMA50 41.98 — DOWNTREND, sirf SELL.
+- Scan kept S + GS/premium (last closed M15 20:30, M5 20:50): koi fresh with-trend SELL setup nahi bana — S126 previous-hour low break nahi, S08 engulfing nahi, S07 inside-bar break nahi, S26 fresh cross nahi, S78 fresh middle-band cross nahi, S101 marubozu nahi, S121 stretch gold 1.13x / silver 0.63x ATR (<1.5). PREMIUM: GS-050/GS-139 inside-bar nahi, GS-053 signal bar bullish (aur wahi trade pehle se open hai, duplicate nahi), GS-067 squeeze break nahi (close band ke andar), GS-128 silver S4 41.94 touch hua lekin ye pehla retest nahi (price din mein S4 ke dono taraf ja chuka), GS-146 ratio Z -0.48. Is liye is scan mein executed 0.
+- TREND-FILTER SKIP: XAUUSD S76 CCI M15 -144 (19:30) se -28 (20:00) shift-back BUY skip — H1 downtrend (close 3588.55 < EMA50 3614.31), counter-trend trade nahi li.
+- PREMIUM alag: trades 1 open (GS-053), W/L 0/0, closed net $0/0R, floating takreeban -0.46R (din + cumulative Mon 2026-12-28 se yahi).
+- Shadow monitor: gold S76 skip decision log (live blocked, Daily Bias ranging se shadow bhi blocked); band trades ke actual results shadow rows mein update (S126 silver -0.94R, S08 -1.03R, S26 -0.94R, S78 -0.94R). Flip-closer: GS-053 age ~2h31 lekin MFE 0.30R (<0.5R) — would-be close nahi; band trades mein koi age>=1h + MFE>0.5R wali nahi thi (silver S126 MFE 0.375R, baaki age <1h). Live trade shadow se band nahi ki.
+- Reminder: HALAL close-all aaj raat 02:30 PKT, flat 02:45 PKT tak verify, 02:30–03:15 PKT koi entry nahi.
+
+## 2026-12-28 Evening report 21:52 PKT — Gold+Silver plan din 1
+- Session active, Spotware Demo 5944336. Balance EUR 60,762.85 (EUR 60,000 top-up shamil; top-up alag EUR 762.85), equity EUR 60,758.95, free margin EUR 60,725.36, open 1, pending 0. Is run ne koi nayi trade nahi kholi.
+- Aaj executed-only: taken 6, closed 5, 0W/5L, open 1, net closed EUR -108.90, takreeban -5.04R (top-up alag). Sab SELL with-trend, counter-trend executed 0, trend-filter skips 9. Gold taken 3 closed 2 net EUR -52.41 open 1; Silver taken 3 closed 3 net EUR -56.49. London 2 trades net EUR -46.53; New York 4 trades closed 3 net EUR -62.37 open 1; overlap/Tokyo/Sydney 0.
+- Per-setup: S126 0W/2L EUR -46.53 (-2.13R); S08 0W/1L EUR -24.71 (-1.03R); S26 0W/1L EUR -18.83 (-0.94R); S78 0W/1L EUR -18.83 (-0.94R); PREMIUM GS-053 open.
+- Band trades wajah/lesson: gold S126 SL slippage ke saath EUR -27.70; S08 +1.53R ja kar rally mein SL EUR -24.71 — meri ghalti, +1R breakeven scans ke darmiyan miss hua; silver S126/S26/S78 teeno ek hi rally mein SL, har ek EUR -18.83 — stacking ne loss teen guna kiya. Afternoon cTrader HTTP 504 gateway, fail-safe 0 entry, 401 nahi tha. SL/TP/volume sab formula ke mutabiq verify (gold vol600 risk ~$24, silver vol5000 step ki wajah se risk ~$20, premium vol100 risk ~$17.90 RR1:2.2), unit ghalti koi nahi.
+- PREMIUM SETUPS alag: aaj trades 1 (GS-053 XAUUSD SELL 3586.93 vol100 SL3604.83 TP3547.55 open, floating EUR -3.90 takreeban -0.21R), W/L 0/0, closed net $0/0R. Cumulative Mon 2026-12-28 se bhi yahi.
+- SHADOW alag (record only): decisions 15, H1 blocked 9, Daily Bias would-block live trades 3 (teeno gold, ranging din), flip-closer would-close 0. Daily Bias hota to closed EUR -56.49 vs live EUR -108.90, shadow bachat EUR +52.41/+2.22R band trades par; flip saved/lost $0. Shadow ne live block/close kuch nahi kiya.
+- HALAL: aaj raat 02:30 PKT sab band, 02:45 tak flat verify, 02:30–03:15 koi entry nahi.
