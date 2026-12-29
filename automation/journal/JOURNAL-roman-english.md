@@ -9953,3 +9953,14 @@ Random combo 12 setups (GS-016, GS-023, GS-024, GS-051, GS-052, GS-057, GS-060, 
 - Watcher, 7 crons, DAILY-SYSTEM/RULEBOOK/STRATEGIES/GOLD-SILVER-SETUPS-200, Trading Space audit hue.
 - Fixes: breakeven enforcement first-check har scan/report/watcher mein explicit; report cron silver volume step 5000; docs mein GS verify-as-you-go stale line hati, NO signal recording shadow exception wazeh; GS file lot formula cTrader volume formula se badla; watcher script Friday 18:23 close-out wake + halal wake gating/Saturday window, shadow procedure mein integrated; Trading Space wording current (GS sab ON, silver symbolId 42, volume/breakeven/watcher/fail-safe/Friday close-out).
 - Session scope: all sessions jaari, Muhammad ka session faisla abhi baaki (change nahi kiya).
+
+## Evening scan Tue 2026-12-29 20:55–21:01 PKT — Gold+Silver plan
+- Session active Spotware Demo 5944336, balance EUR 60,626.60 (EUR 60,000 top-up shamil), open 0. Band: gold S08 SELL net EUR -26.66 (SL slippage, +1R BE miss pehle logged), silver S08 BUY net EUR -18.82, silver S31 BUY net EUR -18.83. Aaj taken 6, closed 6, 0W/6L, net EUR -129.35.
+- H1 trend: gold close 3574.88 < EMA50 3605.43 downtrend SELL only; silver close 41.97 < EMA50 42.13 downtrend SELL only.
+- Is scan executed 0: S126 breaks chase ho chuke thay, S101 full-body nahi, baaki kept/PREMIUM setups fresh nahi. Counter-trend BUY fades skip: gold S31/S76/S121, silver S76.
+- PREMIUM alag: aaj 0/1 net EUR -22.18; cumulative 0/2 net EUR -29.08. Shadow: Daily Bias ranging se saari 6 trades blocked theen, bachat EUR +129.35; flip-closer 0. Halal close 02:30 PKT reminder, open 0.
+
+## 2026-12-29 Evening report 21:52 PKT — Day final
+- Session active Spotware Demo 5944336, balance/equity/free margin EUR 60,626.60 (EUR 60,000 top-up shamil; top-up alag EUR 626.60), open 0. Deals verify: aaj taken 6, closed 6, 0W/6L, net EUR -129.35 / takreeban -5.88R. Gold 3 trades net EUR -72.85, silver 3 trades net EUR -56.50. Per-setup: S08 0/2 -45.48, S101 0/1 -24.01, GS-053 PREMIUM 0/1 -22.18, S26 0/1 -18.85, S31 0/1 -18.83.
+- Trend-filter skips 13, counter-trend violation 0, SL/TP/volume sab formula ke mutabiq. PREMIUM alag: aaj 1 trade 0W/1L net EUR -22.18 / -0.95R; cumulative Mon 2026-12-28 se 2 trades 0W/2L net EUR -29.08 / -1.35R. Cumulative plan Mon+Tue: 12 trades 0W/12L net EUR -245.15.
+- Wajah/lesson: ranging din (ADX <20), trend flips, 3 trades par +1R breakeven miss (fix aaj 20:28 PKT watcher/scans mein explicit + verified), silver stacking. Shadow: H1 blocked 13, Daily Bias would-block 6 executed (bachat EUR +129.35), flip-closer would-close 0. Halal close aaj raat 02:30 PKT, flat 02:45 tak, abhi open 0.
