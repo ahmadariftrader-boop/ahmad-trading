@@ -10026,3 +10026,11 @@ Random combo 12 setups (GS-016, GS-023, GS-024, GS-051, GS-052, GS-057, GS-060, 
 - Wajah: Mon 28 Dec ranging gold din mein live 6 trades 0W/6L net EUR -115.80, jabke Daily Bias shadow hota to net EUR -56.49 hota (bachat EUR +59.31). Tue 29 Dec dono metals ranging thay, live 6 trades 0W/6L net EUR -129.35, Daily Bias shadow saari 6 trades block kar deta aur net EUR 0 rehta (bachat EUR +129.35). H1-only gate ranging din mein bhi entries de raha tha, isi liye nuqsan hua.
 - Baaki sab same: sirf gold+silver, kept strategies + GS-001..200 ON, Premium Setups alag monitor, risk $25/trade, volume steps (gold 100, silver 5000), +1R breakeven, halal close 02:30 PKT flat 02:45 tak. Flip-closer shadow record-only jaari rahega, live trade close nahi karega.
 - Ye note sirf faisla record hai; aaj 30 Dec ki trades puranay H1 gate par hi hui theen, un ki history nahi badli gayi.
+
+## Wed 2026-12-30 — Evening report 21:52 PKT (Gold+Silver)
+- Aaj taken 9, closed 7 (2W/3L/2BE), net EUR +12.99 (top-up alag), open 2 silver SELL (S78 40.82, S126 40.83) floating takreeban EUR +33.29. Balance EUR 60,639.59, equity EUR 60,672.88, free margin EUR 60,634.44 (EUR 60,000 top-up shamil).
+- Gold closed 5 (2W/3L) EUR +13.19; silver closed 2 BE EUR -0.20. Per-setup: S78 1W EUR +44.48, S08 1W/2L/1BE EUR -4.36, S126 0W/1L/1BE EUR -27.13. London EUR +88.59, NY EUR -51.00, morning EUR -24.60.
+- Lesson: London with-trend gold TP kaam kiya; NY lows par chase dono SL; silver breakeven amend ne nuqsan sirf commission rakha.
+- Bias aaj shadow dono sellers day (sell-only), saari SELL allowed, counter-trend skips 17, flip-closer would-be close 0. Max-2/daily-stop kal Thu 2026-12-31 se live (aaj London 4 open puranay rule par, violation nahi; daily stop hit nahi).
+- PREMIUM alag: aaj 0; cumulative 2026-12-28 se 2 trades 0W/2L net EUR -29.08 / -1.35R.
+- Halal close aaj raat 02:30 PKT, flat 02:45 se pehle. Kal se Daily Bias LIVE + max 2 + -$50 stop + 13:00 se pehle entry nahi.
