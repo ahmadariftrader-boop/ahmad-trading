@@ -9964,3 +9964,65 @@ Random combo 12 setups (GS-016, GS-023, GS-024, GS-051, GS-052, GS-057, GS-060, 
 - Session active Spotware Demo 5944336, balance/equity/free margin EUR 60,626.60 (EUR 60,000 top-up shamil; top-up alag EUR 626.60), open 0. Deals verify: aaj taken 6, closed 6, 0W/6L, net EUR -129.35 / takreeban -5.88R. Gold 3 trades net EUR -72.85, silver 3 trades net EUR -56.50. Per-setup: S08 0/2 -45.48, S101 0/1 -24.01, GS-053 PREMIUM 0/1 -22.18, S26 0/1 -18.85, S31 0/1 -18.83.
 - Trend-filter skips 13, counter-trend violation 0, SL/TP/volume sab formula ke mutabiq. PREMIUM alag: aaj 1 trade 0W/1L net EUR -22.18 / -0.95R; cumulative Mon 2026-12-28 se 2 trades 0W/2L net EUR -29.08 / -1.35R. Cumulative plan Mon+Tue: 12 trades 0W/12L net EUR -245.15.
 - Wajah/lesson: ranging din (ADX <20), trend flips, 3 trades par +1R breakeven miss (fix aaj 20:28 PKT watcher/scans mein explicit + verified), silver stacking. Shadow: H1 blocked 13, Daily Bias would-block 6 executed (bachat EUR +129.35), flip-closer would-close 0. Halal close aaj raat 02:30 PKT, flat 02:45 tak, abhi open 0.
+
+## 2026-12-30 Halal close-all 02:30 PKT
+- Session active, Spotware Demo 5944336. Balance/equity/free margin EUR 60,626.60 (EUR 60,000 top-up shamil; top-up alag EUR 626.60), open 0, pending 0. Koi nayi entry nahi kholi.
+- Band ki positions: 0 — Tue 2026-12-29 ki saari 6 trades shaam ko hi band ho chuki theen (0W/6L, net EUR -129.35), raat ko koi nayi trade nahi khuli (deals verify, balance unchanged). Swap/interest ka koi chance nahi.
+- Flat verify: get_positions=0, get_pending_orders=0, balance EUR 60,626.60. Flat: HAAN, 02:45 PKT se pehle.
+- PREMIUM alag: is halal close mein premium band 0; Tue premium 0W/1L net EUR -22.18, cumulative 0W/2L net EUR -29.08 / -1.35R.
+- Shadow finalize (record only): Tue shadow saari 6 trades actual outcomes se finalize, Daily Bias ranging se 6 blocked, bachat EUR +129.35, flip-closer 0, saved/lost EUR 0. Koi pending entry nahi.
+- 02:30-03:15 PKT koi entry nahi; us ke baad sirf gold+silver plan + H1 trend filter.
+
+## 2026-12-30 Morning scan 09:34–09:38 PKT — Gold+Silver plan
+- Session active Spotware Demo 5944336, balance EUR 60,626.60 (EUR 60,000 top-up shamil; top-up alag EUR 626.60), open 0 scan start, breakeven check clear. Overnight halal close: band 0, flat verify.
+- H1 trend: gold close 3550.07 < EMA50 3583.37 downtrend SELL only; silver close 41.05 < EMA50 41.77 downtrend SELL only.
+- EXECUTED 1: XAUUSD S08 SELL 09:38 PKT entry 3548.11 vol600 SL3552.11 TP3540.11 risk ~$24 pos314323675 — M15/M5 bearish engulfing 3550 level se, with-trend, fill+SL/TP verified. Equity EUR 60,625.88.
+- Silver entry nahi: S126 prev-hour low break close nahi, fresh S08/S26/S78/S101/S07 nahi. Counter-trend BUY skips 5: silver S121 stretch, gold S76 CCI shift-back, dono GS-007 PDL sweep-reclaim, silver S08 bullish engulfing.
+- PREMIUM alag: is scan 0 (premium session windows 12:00–13:00 PKT se, GS-146 Z +1.60 trigger nahi); cumulative 0W/2L net EUR -29.08 / -1.35R. Shadow: decisions log, daily bias pending 13:00, flip-closer 0.
+
+### 2026-12-30
+## London scan 13:27–13:33 PKT — Gold+Silver plan (London session tag)
+- Session active, Spotware Demo 5944336, balance EUR 60,602.00 (EUR 60,000 top-up shamil; top-up alag EUR 602.00), equity fills ke baad EUR 60,596.13, scan start open 0, pending 0. Spot scan start: XAUUSD 3558.23/3558.35, XAGUSD 41.24/41.26. London gold ka worst session raha hai — session tag London, rules same.
+- Subah ki trade band: XAUUSD S08 SELL entry 3548.11, SL hit 09:48 PKT exit 3552.29 (SL 3552.11 se slippage), net EUR -24.60, takreeban -1.03R. Aaj closed 1, 0W/1L, net EUR -24.60 (top-up alag). Breakeven enforcement pehle check: scan start open 0, amend nahi banta.
+- H1 TREND (last closed 12:00 PKT candle vs EMA50): XAUUSD close 3562.88, EMA50 3580.34 — DOWNTREND, sirf SELL allowed. XAGUSD close 41.41, EMA50 41.72 — DOWNTREND, sirf SELL allowed.
+- EXECUTED 1 (with-trend SELL, RR 1:2): XAUUSD S78 SELL 13:32 PKT, entry 3557.85, vol 600, SL 3561.85 ($4.00), TP 3549.85 ($8.00), risk ~$24, positionId 314373667, label MUSE-GS, clientOrderId MUSE-GS-20261230-XAUUSD-S78-1332-SELL. Wajah: M15 13:00 close 3559.50 Bollinger middle band 3559.63 se neeche cross (prev close 3562.88 middle 3559.22 se oopar), H4 downtrend direction, H1 downtrend. Fresh get_positions=0 check, fill + SL/TP verified.
+- EXECUTED 2 (with-trend SELL, RR 1:2): XAUUSD S08 SELL 13:32 PKT, entry 3557.82, vol 600, SL 3561.82 ($4.00), TP 3549.82 ($8.00), risk ~$24, positionId 314373684, label MUSE-GS, clientOrderId MUSE-GS-20261230-XAUUSD-S08-1332-SELL. Wajah: M5 13:25 bearish engulfing (open 3559.65, close 3557.97, pehli M5 body 3558.46–3559.64 engulf) 3560 round level / M15 EMA20 ke qareeb se, H1 downtrend. Gold is scan 2/2 cap poora, stacking logged (dono SELL same level). Fill + SL/TP verified.
+- EXECUTED 3 (with-trend SELL, RR 1:2): XAGUSD S126 SELL 13:32 PKT, entry 41.26, vol 5000, SL 41.66 ($0.40), TP 40.46 ($0.80), risk ~$20, positionId 314373701, label MUSE-GS, clientOrderId MUSE-GS-20261230-XAGUSD-S126-1332-SELL. Wajah: prev hour (12:00) low 41.30, M15 13:00 body close 41.27 us se neeche break, H1 downtrend. Fill + SL/TP verified.
+- EXECUTED 4 (with-trend SELL, RR 1:2): XAGUSD S08 SELL 13:32 PKT, entry 41.26, vol 5000, SL 41.66 ($0.40), TP 40.46 ($0.80), risk ~$20, positionId 314373755, label MUSE-GS, clientOrderId MUSE-GS-20261230-XAGUSD-S08-1332-SELL. Wajah: M15 13:00 bearish engulfing (open 41.41, close 41.27, pehli M15 body 41.32–41.41 engulf), H1 downtrend. Silver is scan 2/2 cap poora, stacking logged (dono SELL same level). Fill + SL/TP verified. S78 silver middle-band cross down (close 41.27 < mid 41.33) bhi tha lekin silver cap 2/2 poora, is liye teesri silver entry nahi.
+- TREND-FILTER SKIPS (counter-trend BUY, journal lazmi): XAGUSD S76 M5 CCI -164.9 se -138.4 shift-back BUY skip (downtrend, EMA50 41.72); XAUUSD S08 M5 13:20 bullish engulfing BUY skip (downtrend, EMA50 3580.34).
+- Baaki scan H4/H1/M15/M5 kept S + GS/premium: gold S126 prev-hour low 3557.33 body close break nahi, S26 fresh H1 EMA cross nahi (EMA20 3563.51 pehle se EMA50 3580.34 se neeche), S31 outer-band tag+shift nahi, S101 marubozu continuation nahi, S121 stretch chhota (<1.5x ATR), S24 star nahi, S07 fresh inside break nahi. Silver S26 fresh cross nahi, S31/S101/S121/S24/S07 complete nahi. PREMIUM: GS-050/GS-139 H1 inside-bar mother break nahi, GS-053 M15 EMA perfect order short nahi (gold EMA20 EMA50 se oopar, silver signal shartein poori nahi), GS-067 squeeze break nahi (close band ke andar), GS-128 gold R3 3566.55 rejection purana/stale (close pehle hi neeche, price aagay) aur silver R3 41.73 tag nahi hua, GS-146 ratio Z +0.71 (+2 trigger nahi). PREMIUM alag: is scan trades 0; aaj premium trades 0; cumulative Mon 2026-12-28 se trades 2, W/L 0/2, net EUR -29.08 / -1.35R.
+- Shadow monitor (record only): Daily Bias 13:00 PKT finalize — XAUUSD sell-only (H4 close 3566.61 < EMA50 3620.33 down, prev day close 3542.75 < Daily EMA20 3646.87 down, H1 ADX 32.2), XAGUSD sell-only (H4 close 41.61 < EMA50 42.20 down, prev day close 41.18 < Daily EMA20 42.80 down, H1 ADX 27.4). Morning S08 SELL shadow allowed tha, actual SL EUR -24.60 shadow mein bhi wahi; morning BUY skips shadow blocked. London 4 SELL shadow allowed (sell-only + H4 agree), close par update hoga. Flip-closer: subah ki trade age ~10min par band, nayi trades age <1h — would-be close nahi. Shadow ne live kuch block/close nahi kiya.
+
+## 2026-12-30 Afternoon scan 16:58–17:10 PKT — Gold+Silver plan
+- Session active Spotware Demo 5944336, balance EUR 60,690.79 (top-up EUR 60,000 shamil), equity EUR 60,735.85, open 2 silver SELL, pending 0. Spot XAUUSD 3533.81/3533.90, XAGUSD 40.75/40.77.
+- London gold dono TP hit 14:25 PKT: S78 +EUR 44.48, S08 +EUR 44.31 (dono ~+1.85R). Aaj closed 3, 2W/1L, net EUR +64.19 top-up alag.
+- BREAKEVEN: silver dono SELL entry 41.26 +1.22R par thay — SL entry 41.26 amend, TP 40.46 resend, verify SL==entry dono (S126 pos314373701, S08 pos314373755).
+- H1 trend: gold close 3533.93 < EMA50 3574.98 down SELL only; silver close 40.76 < EMA50 41.58 down SELL only.
+- EXECUTED 0: fresh complete with-trend setup nahi (engulfing marginal, S126/S78 puranay, price lows par extended). Counter-trend BUY skips 2: dono S121 stretch fade.
+- PREMIUM alag: is scan 0 (GS-146 Z +1.89 trigger nahi, baaki shartein poori nahi); cumulative 0W/2L net EUR -29.08 / -1.35R. Shadow: gold TP shadow allowed wahi result, silver open, flip-closer would-be close 0.
+
+## 2026-12-30 New York scan 18:23–18:26 PKT — Gold+Silver plan
+- Session active Spotware Demo 5944336, balance EUR 60,690.79 (EUR 60,000 top-up shamil), equity fills ke baad EUR 60,748.15, scan start open 2 silver, pending 0. Spot XAUUSD 3525.00/3525.06, XAGUSD 40.67/40.70.
+- BREAKEVEN pehle check: silver dono SELL entry 41.26 +1.40R, SL pehle se entry 41.26 par — duplicate amend nahi, verify SL==entry dono.
+- H1 trend: gold close 3527.61 < EMA50 3573.08 down SELL only; silver close 40.78 < EMA50 41.58 down SELL only.
+- EXECUTED 1: XAUUSD S08 SELL 18:25 PKT entry 3523.65 vol600 SL3527.65 TP3515.65 risk ~$24 pos314427251 — M15 18:00 bearish engulfing, with-trend, fill+SL/TP verified.
+- EXECUTED 2: XAUUSD S126 SELL 18:25 PKT entry 3523.78 vol600 SL3527.78 TP3515.78 risk ~$24 pos314427259 — prev-hour low 3526.68 M15 body close break, gold 2/2 cap, stacking logged, fill+SL/TP verified.
+- Silver nayi entry nahi (S126 break close nahi, S08 duplicate open). Counter-trend BUY skips 5: dono S121 stretch, gold S08 M5 bullish engulfing, silver S76 CCI shift-back, silver GS-128 S3 fade.
+- PREMIUM alag: is scan 0 (GS-146 Z +1.57 trigger nahi, baaki shartein poori nahi); cumulative 0W/2L net EUR -29.08 / -1.35R. Aaj closed 3, 2W/1L, net EUR +64.19 top-up alag; open 4. Shadow: dono nayi SELL allowed, flip-closer would-be close 0.
+
+## 2026-12-30 Evening scan 20:55–21:00 PKT — Gold+Silver plan
+- Session active Spotware Demo 5944336, balance EUR 60,639.59 (EUR 60,000 top-up shamil), equity fills ke baad EUR 60,637.04, scan start open 0, pending 0. Spot XAUUSD 3536.12/3536.25, XAGUSD 40.81/40.84. Breakeven pehle check: open koi nahi.
+- NY ke baad band: gold S08 SL EUR -23.97, gold S126 SL EUR -27.03 (slippage), silver S126+S08 breakeven exit EUR -0.10 each (commission only — breakeven amend ne full SL bachaya). Aaj closed 7, 2W/3L/2BE, net EUR +12.99 top-up alag. Per-setup: S78 1W +44.48; S08 1W/2L/1BE -4.36; S126 0W/1L/1BE -27.13.
+- H1 trend: gold close 3557.03 < EMA50 3572.59 down SELL only; silver close 41.33 < EMA50 41.59 down SELL only.
+- EXECUTED 1: XAGUSD S78 SELL 20:59 PKT entry 40.82 vol5000 SL41.22 TP40.02 risk ~$20 pos314486342 — M15 middle-band cross down, with-trend, fill+SL/TP verified.
+- EXECUTED 2: XAGUSD S126 SELL 20:59 PKT entry 40.83 vol5000 SL41.23 TP40.03 risk ~$20 pos314486353 — prev-hour low 41.06 M15 body close break, silver 2/2 cap, stacking logged, fill+SL/TP verified.
+- Gold entry nahi (S126 M15 body close break nahi, S31 target aa gaya/extended, baaki complete nahi). Counter-trend BUY skips 3: dono S76 CCI shift-back, silver S08 M5 bullish engulfing.
+- PREMIUM alag: is scan 0 (GS-146 Z +0.54 trigger nahi, baaki shartein poori nahi); aaj premium 0; cumulative 0W/2L net EUR -29.08 / -1.35R. Shadow: dono nayi SELL allowed, band trades shadow outcome wahi, flip-closer would-be close 0. Reminder: halal close-all raat 02:30 PKT.
+
+## Faisla / Rule change — Wed 2026-12-30 21:08 PKT (Muhammad: 'ok kar do change'), effective Thu 2026-12-31
+- Muhammad ne approve kar diya: Daily Bias ab SHADOW nahi, LIVE gate hai, Thu 2026-12-31 se. Purana H1-only EMA50 trend gate Mon-Wed 28-30 Dec 2026 raha; 31 Dec se Daily Bias gate chalega.
+- Naya rule: roz 13:00 PKT per symbol (gold alag, silver alag) Daily Bias fix hoga — H4 last closed close vs H4 EMA50, aur prev day close vs Daily EMA20. Dono up = sirf BUY, dono down = sirf SELL, conflict ya H1 ADX<20 = ranging, us metal par us din koi trade nahi. Entry ke waqt H4 direction bhi setup se agree hona lazmi hai. 13:00 PKT se pehle nayi entry nahi hogi. Bias data na mile to entry nahi (fail safe).
+- Max 2 open total (gold+silver mila kar) — unlimited trades/open wala purana rule khatam. Daily stop: din ka realized net -$50 (~-EUR 43) ya us se neeche ho jaye to us din nayi entry nahi.
+- Wajah: Mon 28 Dec ranging gold din mein live 6 trades 0W/6L net EUR -115.80, jabke Daily Bias shadow hota to net EUR -56.49 hota (bachat EUR +59.31). Tue 29 Dec dono metals ranging thay, live 6 trades 0W/6L net EUR -129.35, Daily Bias shadow saari 6 trades block kar deta aur net EUR 0 rehta (bachat EUR +129.35). H1-only gate ranging din mein bhi entries de raha tha, isi liye nuqsan hua.
+- Baaki sab same: sirf gold+silver, kept strategies + GS-001..200 ON, Premium Setups alag monitor, risk $25/trade, volume steps (gold 100, silver 5000), +1R breakeven, halal close 02:30 PKT flat 02:45 tak. Flip-closer shadow record-only jaari rahega, live trade close nahi karega.
+- Ye note sirf faisla record hai; aaj 30 Dec ki trades puranay H1 gate par hi hui theen, un ki history nahi badli gayi.
