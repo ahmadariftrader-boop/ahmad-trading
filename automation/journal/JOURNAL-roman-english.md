@@ -10048,3 +10048,37 @@ Random combo 12 setups (GS-016, GS-023, GS-024, GS-051, GS-052, GS-057, GS-060, 
 - Muhammad ne tap karke kaha: "Aaj raat market band honay se pehle sab open positions band kar do, weekend flat rakho".
 - ONE-TIME NEW YEAR CLOSE-OUT (Muhammad tap Thu 2026-12-31 08:51 PKT, NOT holiday mode/permanent): Thu 2026-12-31 trading normal Daily Bias rules par (13:00 bias, max 2 open, -$50 daily stop). Thu 23:30 PKT sab open positions band, flat verify, us ke baad nayi entry NAHI. Halal 02:30 close backup rahega. Fri 2027-01-01 koi entry NAHI (band market/stale price), weekend flat. Mon 2027-01-04 ~04:00 PKT plan waisa hi resume, exception expire.
 - Ye sirf one-time exception hai, holiday mode ya permanent rule change NAHI hai.
+
+## 2026-12-31 Morning scan 09:34 PKT — Daily Bias LIVE, bias-pending
+- Session active Spotware Demo 5944336, balance EUR 60,673.82 (EUR 60,000 top-up shamil), open 0, pending 0. Spot XAUUSD 3576.46/3576.53, XAGUSD 42.08/42.11. Breakeven pehle check: open koi nahi. Flip-closer would-be close 0.
+- Nayi entry 0: 13:00 PKT Daily Bias se pehle entry nahi, London scan 13:27 bias compute/log karega. Bias-pending record: XAGUSD S126 BUY (M15 09:00 close 42.05 > prev-hour high 41.92, 09:15 close 42.02 hold) — execute nahi kiya. Gold fresh complete setup nahi.
+- Overnight halal band Wed silver S78+S126 net EUR +34.23 swap EUR 0, flat. PREMIUM alag: is run 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R. Aaj raat 23:30 PKT one-time New Year close-out.
+
+## 2026-12-31 London scan 13:27 PKT — Daily Bias LIVE day 1
+- Session active Spotware Demo 5944336, balance EUR 60,673.82 (EUR 60,000 top-up shamil), open 0, pending 0. Spot XAUUSD 3566.68/3566.85, XAGUSD 42.31/42.34. Breakeven pehle check: open koi nahi. Flip-closer would-be close 0.
+- Daily Bias 13:00 PKT: XAUUSD SELL-ONLY (H4 close 3568.53 < EMA50 3602.76 down, prev close 3526.00 < Daily EMA20 3664.33 down, H1 ADX 26.2). XAGUSD RANGING/no-trade (H4 42.02 > EMA50 41.93 up, prev close 40.47 < Daily EMA20 43.17 down, conflict, ADX 25.4).
+- Morning XAGUSD S126 BUY bias-pending finalize: BLOCKED (silver ranging). Gold fresh clean SELL setup nahi: S08 M15 engulfing price reclaim (3566.68) se invalid, S126 prev-hour low break nahi, S76 CCI shift-back nahi, GS-002/005 incomplete. Limits pass thay (open 0/2, daily stop hit nahi) lekin setup nahi, is liye entry 0.
+- Executed aaj 0, open 0. PREMIUM alag: is run 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R. Aaj raat 23:30 PKT one-time New Year close-out, Fri entry nahi.
+
+## 2026-12-31 Afternoon scan 16:58 PKT — Daily Bias LIVE
+- Session active Spotware Demo 5944336, balance EUR 60,673.82 (EUR 60,000 top-up shamil), open 0, pending 0. Spot XAUUSD 3557.60/3557.72, XAGUSD 42.08/42.10. Breakeven pehle check: open koi nahi. Flip-closer would-be close 0.
+- Daily Bias: XAUUSD SELL-ONLY, XAGUSD RANGING/no-trade. H4 gold down agree, H1 ADX takreeban 22. Limits pass (open 0/2, daily stop hit nahi) lekin fresh clean gold SELL setup nahi: S126 prev-hour low 3548.24 break nahi, S08 closed-bar bearish engulfing nahi, S76/S31 shift-back BUY bias-blocked, premium trigger koi nahi. Entry 0, aaj executed 0, flat recheck.
+- PREMIUM alag: is run 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R. Aaj raat 23:30 PKT one-time New Year close-out, Fri entry nahi.
+
+## 2026-12-31 New York scan 18:23 PKT — Daily Bias LIVE
+- Session active Spotware Demo 5944336, balance EUR 60,673.82 (EUR 60,000 top-up shamil), open 0, pending 0. Spot XAUUSD 3553.32/3553.38, XAGUSD 41.93/41.96. Breakeven pehle check: open koi nahi. Flip-closer would-be close 0.
+- Daily Bias: XAUUSD SELL-ONLY, XAGUSD RANGING/no-trade. H4 gold down agree (11:00 close 3566.34 < EMA50 takreeban 3601.8). Limits pass (open 0/2, daily stop hit nahi, aaj nayi trades realized EUR 0) lekin fresh clean gold SELL setup nahi: S126 prev-hour low 3551.46 body-close break nahi, S08 engulfing nahi, S76 CCI -65.1 extreme nahi, S78 fresh middle cross nahi, premium GS-050/139 inside break nahi, GS-053/067/128 trigger nahi, GS-146 silver BUY bias-blocked. Entry 0, aaj executed 0, flat.
+- PREMIUM alag: is run 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R. Aaj raat 23:30 PKT one-time New Year close-out, Fri entry nahi.
+
+## 2026-12-31 Evening scan 20:55 PKT — Daily Bias LIVE
+- Session active Spotware Demo 5944336, balance EUR 60,673.82 (EUR 60,000 top-up shamil), open 0, pending 0. Spot XAUUSD 3573.11/3573.19, XAGUSD 42.40/42.43. Breakeven pehle check: open koi nahi. Flip-closer would-be close 0.
+- Daily Bias: XAUUSD SELL-ONLY, XAGUSD RANGING/no-trade. H4 gold down agree (3568.62 < EMA50 3599.88). Limits pass (open 0/2, daily stop hit nahi) lekin fresh clean gold SELL setup nahi: S126 prev-hour low 3567.40 break nahi, S08 clean level engulfing nahi, GS-001 FVG midpoint entry guzar chuki chase nahi, premium trigger koi nahi, GS-146 silver leg bias-blocked. Entry 0, aaj executed 0, flat.
+- PREMIUM alag: is run 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R. Aaj raat 23:30 PKT one-time New Year close-out, halal 02:30 backup, Fri entry nahi.
+
+## 2026-12-31 Evening report 21:52 PKT — Daily Bias LIVE day 1
+- Session active Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil), open 0, pending 0. Breakeven pehle check: open koi nahi. Flip-closer would-be close 0, saved/lost EUR 0.
+- Aaj nayi executed 0, won 0, lost 0, open 0, net EUR 0. Gold 0, silver 0, har session 0, per-setup koi trade nahi. Aaj deals sirf halal band Wed silver S78 +EUR 16.88 / S126 +EUR 17.35 (swap EUR 0).
+- Daily Bias: XAUUSD SELL-ONLY, XAGUSD RANGING/no-trade. Compliance saaf: counter-bias 0, ranging trade 0, 13:00 se pehle entry 0, violation koi nahi. Bias-blocked 5 instances (silver S126 BUY, gold S76/S31 BUY, GS-146 silver leg x2).
+- Max-2: nayi open max 0, limit cross nahi. Daily stop -$50 hit nahi (realized EUR 0).
+- PREMIUM alag: aaj 0 trades net EUR 0; cumulative Mon 2026-12-28 se 2 trades 0W/2L net EUR -29.08 / -1.35R.
+- Lesson: clean trigger na mile to no-trade hi sahi trade hai. Aaj raat 23:30 PKT one-time New Year close-out baqi (open 0), halal 02:30 backup, Fri 2027-01-01 entry nahi.
