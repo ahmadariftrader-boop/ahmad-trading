@@ -10034,3 +10034,17 @@ Random combo 12 setups (GS-016, GS-023, GS-024, GS-051, GS-052, GS-057, GS-060, 
 - Bias aaj shadow dono sellers day (sell-only), saari SELL allowed, counter-trend skips 17, flip-closer would-be close 0. Max-2/daily-stop kal Thu 2026-12-31 se live (aaj London 4 open puranay rule par, violation nahi; daily stop hit nahi).
 - PREMIUM alag: aaj 0; cumulative 2026-12-28 se 2 trades 0W/2L net EUR -29.08 / -1.35R.
 - Halal close aaj raat 02:30 PKT, flat 02:45 se pehle. Kal se Daily Bias LIVE + max 2 + -$50 stop + 13:00 se pehle entry nahi.
+
+## 2026-12-31 Halal close-all 02:30 PKT
+- Session active, Spotware Demo 5944336, balance start EUR 60,639.59, equity EUR 60,674.78 (EUR 60,000 top-up shamil), open 2, pending 0. Koi nayi entry nahi kholi (close-only run).
+- Band ki positions 2 (dono Wed evening silver SELL, premium koi nahi): XAGUSD S78 SELL entry 40.82, halal close 40.46, net EUR +16.88 (takreeban +0.90R), swap EUR 0, pos314486342; XAGUSD S126 SELL entry 40.83, halal close 40.46, net EUR +17.35 (takreeban +0.92R), swap EUR 0, pos314486353. Halal close net kul EUR +34.23.
+- Wed 2026-12-30 final: taken 9, closed 9, 4W/3L/2BE, net EUR +47.22 (top-up alag). Per-setup: S78 2W +61.36, S08 1W/2L/1BE -4.36, S126 1W/1L/1BE -9.78.
+- Flat verify: get_positions=0, get_pending_orders=0, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil; top-up alag EUR 673.82). Flat: HAAN, 02:45 PKT se pehle. Swap EUR 0 dono par.
+- PREMIUM alag: halal close mein premium band 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R unchanged.
+- Shadow finalize: Wed shadow tamam trades actual outcomes se finalize, pending koi nahi; Daily Bias shadow net = live net EUR +47.22, bachat EUR 0; flip-closer would-be 0, saved/lost EUR 0.
+- 02:30-03:15 PKT entry nahi. Aaj se Daily Bias LIVE, 13:00 se pehle entry nahi, max 2 open, daily stop -$50/-EUR 43.
+
+## Faisla — One-time New Year close-out (Thu 2026-12-31 08:51 PKT, Muhammad tap)
+- Muhammad ne tap karke kaha: "Aaj raat market band honay se pehle sab open positions band kar do, weekend flat rakho".
+- ONE-TIME NEW YEAR CLOSE-OUT (Muhammad tap Thu 2026-12-31 08:51 PKT, NOT holiday mode/permanent): Thu 2026-12-31 trading normal Daily Bias rules par (13:00 bias, max 2 open, -$50 daily stop). Thu 23:30 PKT sab open positions band, flat verify, us ke baad nayi entry NAHI. Halal 02:30 close backup rahega. Fri 2027-01-01 koi entry NAHI (band market/stale price), weekend flat. Mon 2027-01-04 ~04:00 PKT plan waisa hi resume, exception expire.
+- Ye sirf one-time exception hai, holiday mode ya permanent rule change NAHI hai.
