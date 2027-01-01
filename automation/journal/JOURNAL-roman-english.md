@@ -10082,3 +10082,60 @@ Random combo 12 setups (GS-016, GS-023, GS-024, GS-051, GS-052, GS-057, GS-060, 
 - Max-2: nayi open max 0, limit cross nahi. Daily stop -$50 hit nahi (realized EUR 0).
 - PREMIUM alag: aaj 0 trades net EUR 0; cumulative Mon 2026-12-28 se 2 trades 0W/2L net EUR -29.08 / -1.35R.
 - Lesson: clean trigger na mile to no-trade hi sahi trade hai. Aaj raat 23:30 PKT one-time New Year close-out baqi (open 0), halal 02:30 backup, Fri 2027-01-01 entry nahi.
+
+## 2026-12-31 One-time New Year close-out 23:30 PKT (Muhammad tap 08:51 PKT)
+- Session active, Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil; top-up alag EUR 673.82). Close-only run, nayi entry nahi kholi.
+- Band ki positions: 0 — account pehle se flat tha, aaj nayi executed trades 0 theen (Daily Bias LIVE day 1, gold sell-only, silver ranging). Pending orders cancel: 0.
+- Close-out net: EUR 0. Koi close nahi hua.
+- PREMIUM alag: is close-out mein premium band 0, net EUR 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R unchanged.
+- Flat verify: HAAN — final get_positions=0, get_pending_orders=0, balance/equity EUR 60,673.82.
+- Note: us ke baad nayi entry NAHI, Fri 2027-01-01 koi entry NAHI, weekend flat, Mon 2027-01-04 ~04:00 PKT plan waisa hi resume, exception expire. Halal 02:30 PKT backup rahega. One-time exception, holiday mode/permanent NAHI.
+
+## 2027-01-01 Halal close-all 02:30 PKT (New Year close-out backup)
+- Session active, Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil; top-up alag EUR 673.82). Close-only run, nayi entry nahi kholi.
+- Band ki positions: 0 — Thu 23:30 PKT one-time New Year close-out ke baad account pehle se flat tha. Pending cancel: 0. Halal close net EUR 0.
+- PREMIUM alag: premium band 0, net EUR 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R unchanged.
+- Flat verify: HAAN — get_positions=0, get_pending_orders=0, balance/equity EUR 60,673.82, 02:45 PKT se pehle.
+- Shadow finalize: Thu tamam decisions actual se finalize, pending 0; flip-closer would-be 0, saved/lost EUR 0.
+- Fri 2027-01-01 koi entry NAHI, weekend flat, Mon 2027-01-04 ~04:00 PKT resume.
+
+## 2027-01-01 Morning scan 09:34 PKT — New Year exception, flat verify
+- Session active, Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil; top-up alag EUR 673.82), open 0, pending 0, flat verify HAAN.
+- Breakeven: open koi nahi, amend nahi. Flip-closer shadow would-be 0, live close nahi.
+- Nayi entry 0: Fri one-time New Year exception, bias-pending setup record-as-trade nahi. Aaj executed 0, net EUR 0.
+- PREMIUM alag: is run 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R unchanged.
+- Weekend flat, Mon 2027-01-04 ~04:00 PKT resume, exception expire.
+
+## 2027-01-01 London scan 13:27 PKT — New Year exception, flat verify
+- Session active, Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil; top-up alag EUR 673.82), open 0, pending 0, flat verify HAAN.
+- Breakeven: open koi nahi, amend nahi. Flip-closer shadow would-be 0, live close nahi.
+- Nayi entry 0: Fri one-time New Year exception, bias se entry allow NAHI. Aaj executed 0, net EUR 0. Open 0/2, daily stop hit nahi.
+- PREMIUM alag: is run 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R unchanged.
+- Weekend flat, Mon 2027-01-04 ~04:00 PKT resume, exception expire.
+
+## 2027-01-01 Afternoon scan 16:58 PKT — New Year exception, flat verify
+- Session active, Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil; top-up alag EUR 673.82), open 0, pending 0, flat verify HAAN.
+- Breakeven: open koi nahi, amend nahi. Flip-closer shadow would-be 0, live close nahi.
+- Nayi entry 0: Fri one-time New Year exception, bias se entry allow NAHI. Aaj executed 0, net EUR 0. Open 0/2, daily stop hit nahi.
+- PREMIUM alag: is run 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R unchanged.
+- Weekend flat, Mon 2027-01-04 ~04:00 PKT resume, exception expire.
+
+## 2027-01-01 New York / Friday close-out 18:23 PKT — New Year exception, flat verify
+- Session active, Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil; top-up alag EUR 673.82), open 0, pending 0, flat verify HAAN.
+- Breakeven: open koi nahi, amend nahi. Flip-closer shadow would-be 0, live close nahi.
+- Friday close-out band 0, pending cancel 0, net EUR 0. Nayi entry 0: Fri one-time New Year exception, bias se entry allow NAHI. Aaj executed 0, net EUR 0. Open 0/2, daily stop hit nahi.
+- PREMIUM alag: is run 0, net EUR 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R unchanged.
+- Weekend flat, Mon 2027-01-04 ~04:00 PKT resume, exception expire.
+
+## 2027-01-01 Evening scan 20:55 PKT — New Year exception, flat verify
+- Session active, Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (EUR 60,000 top-up shamil; top-up alag EUR 673.82), open 0, pending 0, flat verify HAAN.
+- Breakeven: open koi nahi, amend nahi. Flip-closer shadow would-be 0, live close nahi.
+- Nayi entry 0: Fri one-time New Year exception, bias se entry allow NAHI. Aaj executed 0, net EUR 0. Open 0/2, daily stop hit nahi.
+- PREMIUM alag: is run 0, net EUR 0; cumulative 2 trades 0W/2L net EUR -29.08 / -1.35R unchanged.
+- Weekend flat, Mon 2027-01-04 ~04:00 PKT resume, exception expire. Halal close-all tonight 02:30 PKT reminder (open 0).
+
+## 2027-01-01 Evening report 21:52 PKT + Friday weekly summary
+- Session active Spotware Demo 5944336, balance/equity/free margin EUR 60,673.82 (top-up alag EUR 673.82), open 0, pending 0, flat verify HAAN. Aaj deals/orders 0 — Fri exception compliance saaf, violation koi nahi. Executed 0, net EUR 0, max-2 ok, daily stop hit nahi, flip would-close 0.
+- PREMIUM alag: aaj 0; cumulative/week 2 trades 0W/2L net EUR -29.08 / -1.35R.
+- Week Mon 28 Dec–Fri 1 Jan: Live 21 trades 4W/15L/2BE net EUR -197.93 (Mon -115.80, Tue -129.35, Wed +47.22, Thu 0, Fri 0) | Flip-closer hota to wahi, farq EUR 0. Thu Daily Bias LIVE day1 violation 0. Lesson: ranging din entries sab se bara nuqsan, clean trend din profit.
+- Halal close tonight 02:30 PKT open 0 expected. Weekend flat, Mon 2027-01-04 ~04:00 PKT resume, exception expire.
